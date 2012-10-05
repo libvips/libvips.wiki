@@ -42,7 +42,6 @@ This defines a function which prepends a directory to all the standard environme
 export VIPSHOME=$HOME/vips
 # export VIPSHOME=$HOME/vips-7.30
 
-add_tree /usr/local
 add_tree $VIPSHOME
 ```
 
