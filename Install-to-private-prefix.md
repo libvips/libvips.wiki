@@ -22,3 +22,28 @@ rm -rf ~/vips
 ```
 
 no uninstalling to do, and you can be certain everything has been nuked. 
+
+You can actually go a step further. I have this in my .bashrc:
+
+```
+add_tree () {
+  tree=$1
+  export PATH=$tree/bin:"${PATH}"
+  export MANPATH=$tree/share/man:"${MANPATH}"
+  export LD_LIBRARY_PATH=$tree/lib:"${LD_LIBRARY_PATH}"
+  export PKG_CONFIG_PATH=$tree/lib/pkgconfig:"${PKG_CONFIG_PATH}"
+  export PYTHONPATH=$tree/lib/python2.7/site-packages:"${PYTHONPATH}"
+}
+```
+
+This defines a function which prepends a directory to all the standard environment variables. Now after that you can put:
+
+```bash
+export VIPSHOME=$HOME/vips
+# export VIPSHOME=$HOME/vips-7.30
+
+add_tree /usr/local
+add_tree $VIPSHOME
+```
+
+and it's very easy to switch between different vips versions for testing. 
