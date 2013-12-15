@@ -51,6 +51,7 @@ See also:
 * [Development and use of the VIPS image processing system](http://libvips.blogspot.com/2011/05/image-annotation-with-libvips-and.html)
 * [VIPS Wiki: Python Examples](http://www.vips.ecs.soton.ac.uk/index.php?title=Python_Examples)
 * [Tutorial for common image adjustments?](https://github.com/jcupitt/libvips/issues/59)
+* [EXQUIRES Image Comparison](http://pydoc.net/Python/exquires/0.9.9/exquires.compare/)
 
 There's a lot more examples for the Ruby libs, they may be useful:
 * [ruby-vips Examples](https://github.com/jcupitt/ruby-vips/wiki/Examples)
