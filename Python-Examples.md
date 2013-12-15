@@ -9,6 +9,13 @@ Including the library:
 from vipsCC import *
 ```
 
+Get image dimensions:
+
+```python
+x = im.Xsize()
+y = im.Ysize()
+```
+
 Extracting/cropping a 500x400px image area 200px to the left and 100px down:
 
 ```python
