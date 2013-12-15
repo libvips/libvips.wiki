@@ -9,7 +9,7 @@ Including the library:
 from vipsCC import *
 ```
 
-Extracting a 500x400px image area 200px to the left and 100px down:
+Extracting/cropping a 500x400px image area 200px to the left and 100px down:
 
 ```python
 x_offset = 200
