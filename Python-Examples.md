@@ -1,5 +1,7 @@
 Documentation and examples for libvips, and the Python binding in particular is pretty sparse/arcane. Hopefully this will help.
 
+The Python lib is SWIG'd from the C API: http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/index.html
+
 
 Including the library:
 
