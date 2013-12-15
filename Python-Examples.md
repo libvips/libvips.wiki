@@ -9,6 +9,11 @@ Including the library:
 from vipsCC import *
 ```
 
+Load an image:
+
+```python
+im = VImage.VImage('example.jpg')
+```
 Get image dimensions:
 
 ```python
