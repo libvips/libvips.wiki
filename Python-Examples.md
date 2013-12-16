@@ -2,11 +2,9 @@ Documentation and examples for libvips, and the Python binding in particular is 
 
 The Python lib is SWIG'd from the [vips7 C++ API](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/vipsmanual/vipsmanualch1.html#x5-40001). The [vips8 C API](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/index.html) is very close, it might be helpful. The [Python page on the main vips wiki](http://www.vips.ecs.soton.ac.uk/index.php?title=Python) has some more links and notes. 
 
-Including the library:
-
-
 ## Loading libvips
 
+Including the library:
 ```python
 from vipsCC import *
 ```
