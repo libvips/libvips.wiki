@@ -14,9 +14,13 @@ There are two Ruby bindings, both with severe memory leaks due to problems with 
 
 [ruby-vips](https://rubygems.org/gems/ruby-vips) is a complete, reliable, leak-free binding written by hand and based on vips7. The vips8 ones above should be even better, once they work, but for now this is the best thing for Ruby.
 
+vips8 still includes the vips7 C, C++ and Python bindings. 
+
 # Partial bindings
 
 [sharp](https://github.com/lovell/sharp) is a libvips binding for node.js specialising in image resizing. It doesn't expose the whole of vips: it aims to be a good tool for one job.
 
 [vips](https://github.com/DAddYE/vips) is very similar to sharp, but for the Go language.
+
+[bimg](https://github.com/h2non/bimg) is a sharp-like binding for Go, still in beta.
 
