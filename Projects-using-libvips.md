@@ -1,0 +1,25 @@
+This page quickly lists projects other than language bindings which make use of libvips. The [Language bidings](https://github.com/jcupitt/libvips/wiki/Language-bindings) page lists projects whose aim is to make libvips useable from various languages. 
+
+### [nip2](https://github.com/jcupitt/nip2)
+
+The official libvips GUI. A very eccentric combination of a spreadsheet and a photo editor. Based on vips7 and gtk2 it needs updating, but is complete, fast and documented. 
+
+### [PhotoFlow](https://github.com/aferrero2707/PhotoFlow)
+
+A somewhat Darktable-like RAW processor and photo editor.
+
+### [IIPImage](http://iipimage.sourceforge.net), [OpenSlide](http://openslide.org/), [OpenSeadragon](https://openseadragon.github.io/)
+
+All suggest using vips to make image pyramids. 
+
+### [PARSEC](http://parsec.cs.princeton.edu)
+
+A benchmark suite for parallel systems. It uses vips as one of its test cases.
+
+### [libfvs](http://sourceforge.net/projects/libfvs) 
+
+A content-based retrieval package, uses VIPS.
+
+### Lots of EU projects
+
+libvips has been used as the image-processing engine of a lot of EU-funded research projects, including [VASARI](http://www.ecs.soton.ac.uk/~km/projs/vasari), [MARC](http://www.ecs.soton.ac.uk/~km/projs/marc), [VISEUM](http://www.ecs.soton.ac.uk/~km/projs/viseum), [ACOHIR](http://www.ecs.soton.ac.uk/~km/projs/acohir), [CRISATEL](http://www.crisatel.jussieu.fr CRISATEL), [ARTISTE](http://www.ecs.soton.ac.uk/~km/projs/artiste) and [MUSA](http://www.ecs.soton.ac.uk/~km/projs/vasari/musa.html). 
