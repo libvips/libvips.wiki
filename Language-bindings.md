@@ -1,4 +1,4 @@
-These are just some quick notes linking to the most popular bindings, please add more.
+These are just some quick notes linking to the most popular bindings, please add more. The [projects using libvips] page lists libvips users other than language bindings.
 
 # Complete vips8 bindings
 
@@ -10,12 +10,6 @@ There are two Ruby bindings, both with severe memory leaks due to problems with 
 
 [nip2 has a full vips8 binding](https://github.com/jcupitt/nip2) as well, also using gobject-introspection.
 
-# Complete vips7 bindings
-
-[ruby-vips](https://rubygems.org/gems/ruby-vips) is a complete, reliable, leak-free binding written by hand and based on vips7. The vips8 ones above should be even better, once they work, but for now this is the best thing for Ruby.
-
-vips8 still includes the vips7 C, C++ and Python bindings. 
-
 # Partial bindings
 
 [sharp](https://github.com/lovell/sharp) is a libvips binding for node.js specialising in image resizing. It doesn't expose the whole of vips: it aims to be a good tool for one job.
@@ -23,4 +17,10 @@ vips8 still includes the vips7 C, C++ and Python bindings.
 [vips](https://github.com/DAddYE/vips) is very similar to sharp, but for the Go language.
 
 [bimg](https://github.com/h2non/bimg) is a sharp-like binding for Go, still in beta.
+
+# Complete vips7 bindings
+
+[ruby-vips](https://rubygems.org/gems/ruby-vips) is a complete, reliable, leak-free binding written by hand and based on vips7. The vips8 ones above should be even better, once they work, but for now this is the best thing for Ruby.
+
+vips8 still includes the vips7 C, C++ and Python bindings. 
 
