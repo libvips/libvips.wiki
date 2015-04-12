@@ -1,4 +1,4 @@
-This page quickly lists projects other than language bindings which make use of libvips. I'm sure I've missed plenty, please add more. 
+This page tries to list projects other than language bindings which make use of libvips. Please add more.
 
 The [Language bidings](https://github.com/jcupitt/libvips/wiki/Language-bindings) page lists projects whose aim is to make libvips useable from various languages. 
 
