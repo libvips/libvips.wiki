@@ -22,6 +22,10 @@ A benchmark suite for parallel systems. It uses vips as one of its test cases.
 
 A content-based retrieval package, uses VIPS.
 
+### [imaginary](https://github.com/h2non/imaginary)
+
+Simple and fast image processing solution as HTTP service
+
 ### Lots of EU projects
 
 libvips has been used as the image-processing engine of a lot of EU-funded research projects, including [VASARI](http://www.ecs.soton.ac.uk/~km/projs/vasari), [MARC](http://www.ecs.soton.ac.uk/~km/projs/marc), [VISEUM](http://www.ecs.soton.ac.uk/~km/projs/viseum), [ACOHIR](http://www.ecs.soton.ac.uk/~km/projs/acohir), [CRISATEL](http://www.crisatel.jussieu.fr CRISATEL), [ARTISTE](http://www.ecs.soton.ac.uk/~km/projs/artiste) and [MUSA](http://www.ecs.soton.ac.uk/~km/projs/vasari/musa.html). 
