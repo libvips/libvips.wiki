@@ -24,7 +24,7 @@ A content-based retrieval package, uses VIPS.
 
 ### [imaginary](https://github.com/h2non/imaginary)
 
-Simple and fast image processing solution as HTTP service
+Simple and fast HTTP microservice for image resizing and format conversion
 
 ### Lots of EU projects
 
