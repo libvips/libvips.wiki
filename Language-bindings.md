@@ -16,7 +16,7 @@ libvips includes a [command-line interface](http://www.vips.ecs.soton.ac.uk/supp
 
 [vips](https://github.com/DAddYE/vips) is very similar to sharp, but for the Go language.
 
-[bimg](https://github.com/h2non/bimg) is a sharp-like binding for Go, still in beta.
+[bimg](https://github.com/h2non/bimg) is a sharp-like binding for Go
 
 ### Javascript
 
