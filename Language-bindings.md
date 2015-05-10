@@ -1,4 +1,4 @@
-These are just some quick notes linking to the most popular bindings, please add more. The [projects using libvips](https://github.com/jcupitt/libvips/wiki/Projects-using-libvips) page lists libvips users other than language bindings.
+These are just some quick notes linking to the most popular bindings, please add more. The [projects using libvips](https://github.com/jcupitt/libvips/wiki/Projects-using-libvips) page lists libvips users other than language bindings. The libvips manual has [a chapter on how to write bindings](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/binding.html).
 
 ### C/C++
 
