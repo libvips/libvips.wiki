@@ -2,7 +2,7 @@ This page attempts to give best-practice guidelines for image resizing with libv
 
 ## Opening images
 
-Many image formats support some sort of resize-on-load. This is generally much faster than shrinking in vips, so it's a good idea to exploit this if you can. `vipsthumbnail` does shrink-on-load for the following formats:
+Many image formats support some sort of resize-on-load. This is generally much faster than shrinking in libvips, so it's a good idea to exploit this if you can. `vipsthumbnail` does shrink-on-load for the following formats:
 
 * libjpeg (and libjpeg-turbo) can quickly produce a 1/8, 1/4 or 1/2 size image during decode. 
 
@@ -40,7 +40,7 @@ After loading the image, you need to move it to a processing colourspace. libvip
 
 ## Premultiply
 
-If the image has an alpha channel, you need to premultiply before shrinking. See vips_premultiply().
+If the image has an alpha channel, you need to premultiply before shrinking. See `vips_premultiply()`.
 
 ## Block shrink
 
@@ -66,4 +66,6 @@ When libvips opens an image, it attaches any colour profile embedded in the imag
 
 Some images will have orientation tags giving the camera angle when the photo was taken. You can save transmitting this metadata by baking the orientation into the image, see `vips_autorot_get_angle()` and `vips_rot()`.
 
+## Delete metadata
 
+You can save a lot of space by deleting metadata. See `vips_image_remove()`. Image savers also all support a `strip` option which will remove all metadata. 
