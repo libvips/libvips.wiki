@@ -1,0 +1,69 @@
+This page attempts to give best-practice guidelines for image resizing with libvips. The `vipsthumbnail` tool that ships with libvips is supposed to embody this, so [read along](https://github.com/jcupitt/libvips/blob/master/tools/vipsthumbnail.c) to see how this advice can be implemented. 
+
+## Opening images
+
+Many image formats support some sort of resize-on-load. This is generally much faster than shrinking in vips, so it's a good idea to exploit this if you can. `vipsthumbnail` does shrink-on-load for the following formats:
+
+* libjpeg (and libjpeg-turbo) can quickly produce a 1/8, 1/4 or 1/2 size image during decode. 
+
+  This down-sampled image is produced by something like a block shrink (each pixel is the simple average of the corresponding 2x2, 4x4 or 8x8 block), and can have rather bad aliasing. It's best to use jpeg shrink-on-load to make an image about 2x larger than your final output size, and then do a further shrink with something more sophisticated.
+
+* Vector formats like PDF and SVG can be rendered directly at the required size. Do this and don't do anything else. 
+
+* libwebp supports a rather general shrink-on-load feature. Again, keep a x2 headroom for later resizing. 
+
+* Pyramidal formats like openslide and TIFF pyramids can have layers which contain subsampled versions of the image. As with libjpeg, to avoid aliasing it's best to extract a layer 2x larger than the target and do a further shrink with something else.
+
+  `vipsthumbnail` does not currently try to do anything clever with these openslide or TIFF, it probably should. 
+
+## Linear light
+
+If you mix two image samples, it's like mixing two sources of light. Or it should be; in fact, most image formats do not deal in values which are related to the amount of light, mostly they deal in perception, that is, how bright a point would appear to a human observer.
+
+If you want to resize an image, you really ought to translate the image to a linear light colourspace first. @nathanaeljones has a nice example of the difference this makes. If you resample in a perceptual space you see this:
+
+![](https://cloud.githubusercontent.com/assets/107935/13997633/a30d90a2-f0f8-11e5-8705-9e603a00e1a0.png)
+
+If you resample in a linear space you see this:
+
+![](https://cloud.githubusercontent.com/assets/107935/13997660/bd07d116-f0f8-11e5-98d8-dab05f40b220.png)
+
+Obviously the snowflakes are more visible in linear light. 
+
+Unfortunately, this translation is not cheap, and things like shrink-on-load, essential for good performance, do not support linear light. For now, linear light resampling is a luxury. 
+
+If you want to do linear-light resampling in libvips, you must not do any of the shrink-on-load tricks, and you need to go to a linear-light space immediately after loading the image. If there's an attached ICC profile, use `vips_icc_import()` to import the image to XYZ PCS. If there's no profile, use `vips_colourspace()` to transform the image to CIEXYZ.  
+
+## Processing colourspace
+
+After loading the image, you need to move it to a processing colourspace. libvips supports a large number of colourspaces, with sRGB being the most common. If you are not doing linear light resampling, use `vips_colourspace()` to move to sRGB. 
+
+## Premultiply
+
+If the image has an alpha channel, you need to premultiply before shrinking. See vips_premultiply().
+
+## Block shrink
+
+libvips has a very fast block shrink, `vips_shrink()`. Use this to get to 2x above your final target size. 
+
+## Resize to target
+
+For the final resize, use `vips_reduce()`. This uses a pair of high-quality 1D lanczos3 kernels to get the image to the exact dimensions you need. You can pick other kernels if you wish. 
+
+`vips_resize()` combines the block-shrink and lanczos3 in a single step. If you'll be doing exactly those calls, use `vips_resize()` instead.
+
+## Unpremultiply
+
+If you have an alpha, now's the time to call `vips_unpremultiply()`. 
+
+## Colour management
+
+Most image viewer, including web browsers, will show an image with no embedded colour profile as sRGB. You can therefore save the storage and transmission costs of the profile by writing the output image as sRGB and removing any profile data. 
+
+When libvips opens an image, it attaches any colour profile embedded in the image as metadata. You can use this with `vips_icc_transform()` to move the image to sRGB using an sRGB profile. If you are doing linear light resampling, use `vips_colourspace()` to transform directly to sRGB. 
+
+## Autorotate
+
+Some images will have orientation tags giving the camera angle when the photo was taken. You can save transmitting this metadata by baking the orientation into the image, see `vips_autorot_get_angle()` and `vips_rot()`.
+
+
