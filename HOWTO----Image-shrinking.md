@@ -6,7 +6,7 @@ Many image formats support some sort of resize-on-load. This is generally much f
 
 * libjpeg (and libjpeg-turbo) can quickly produce a 1/8, 1/4 or 1/2 size image during decode. 
 
-  This down-sampled image is produced by the equivalent of a block shrink (each pixel is the simple average of the corresponding 2x2, 4x4 or 8x8 block), and the hard edges of these square blocks can cause rather bad aliasing in the final image. It's best to use jpeg shrink-on-load to make an image about 2x larger than your final output size, and then do a further shrink with something more sophisticated.
+  This down-sampled image is produced by the equivalent of a block shrink (each pixel is the simple average of the corresponding 2x2, 4x4 or 8x8 block), and the hard edges of these square blocks can cause rather bad aliasing in the final image. It's best to use jpeg shrink-on-load to make an image about 2x larger than your final output size, and then do a further shrink with something more sophisticated. See the **Block shrink** section below.
 
 * Vector formats like PDF and SVG can be rendered directly at the required size. Do this and don't do anything else. 
 
@@ -45,6 +45,16 @@ If the image has an alpha channel, you need to premultiply before shrinking. See
 ## Block shrink
 
 libvips has a very fast block shrink, `vips_shrink()`. Use this to get to 2x above your final target size. 
+
+The x2 headroom is necessary to prevent aliasing. Here's a 800x600 JPEG image shrink to 400x300 with a 2x2 block shrink (in fact, with libjpeg's shrink-on-load feature):
+
+![](images/block.png)
+
+And here's the same image, but shrink from 800x600 to 400x300 with lanczos3:
+
+![](images/lanczos3.png)
+
+If you look at the roof you'll see nasty aliasing artifacts. To fix these, you have to block shrink to a size above your target and then use something better to get to the final target size. 
 
 ## Resize to target
 
