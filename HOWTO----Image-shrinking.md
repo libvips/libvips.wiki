@@ -18,7 +18,7 @@ Many image formats support some sort of resize-on-load. This is generally much f
 
   `vipsthumbnail` does not currently try to do anything clever with these openslide or TIFF images, it probably should. 
 
-libvips supports file and memory input. See [`vips_image_new_from_file()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-VipsImage.html#vips-image-new-from-file) and [`vips_image_new_from_buffer()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-VipsImage.html#vips-image-new-from-buffer). You can also make images from simple memory arrays; useful if you've used some other library to decode the image. See [`vips_image_new_from_memory()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-VipsImage.html#vips-image-new-from-memory)
+libvips supports file and memory input. See [`vips_image_new_from_file()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-VipsImage.html#vips-image-new-from-file) and [`vips_image_new_from_buffer()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-VipsImage.html#vips-image-new-from-buffer). You can also make images from simple memory arrays; useful if you've used some other library to decode the image. See [`vips_image_new_from_memory()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-VipsImage.html#vips-image-new-from-memory). 
 
 ## Linear light
 
