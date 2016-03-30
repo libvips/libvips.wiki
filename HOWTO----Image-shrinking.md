@@ -46,7 +46,7 @@ If the image has an alpha channel, you need to premultiply before shrinking. See
 
 libvips has a very fast block shrink, [`vips_shrink()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-resample.html#vips-shrink), where each output pixel is the simple average of the square nxn block of pixels in the source. Use this to get to 2x above your final target size. 
 
-The x2 headroom is necessary to prevent aliasing. Here's a 800x600 JPEG image shrink to 400x300 with a 2x2 block shrink (in fact, with libjpeg's shrink-on-load feature):
+The x2 headroom is necessary to prevent aliasing. Here's a 800x600 JPEG image shrunk to 400x300 with a 2x2 block shrink (in fact, with libjpeg's shrink-on-load feature):
 
 ![](images/block.png)
 
