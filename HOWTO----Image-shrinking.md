@@ -6,7 +6,7 @@ Many image formats support some sort of resize-on-load. This is generally much f
 
 * libjpeg (and libjpeg-turbo) can quickly produce a 1/8, 1/4 or 1/2 size image during decode. 
 
-  This down-sampled image is produced by the equivalent of a block shrink (each pixel is the simple average of the corresponding 2x2, 4x4 or 8x8 block), and the hard edges of these square blocks can cause rather bad aliasing in the final image. It's best to use jpeg shrink-on-load to make an image about 2x larger than your final output size, and then do a further shrink with something more sophisticated. See the **Block shrink** section below.
+  This down-sampled image is produced by the equivalent of a block shrink (each pixel is the simple average of the corresponding 2x2, 4x4 or 8x8 block), and the hard edges of these square blocks can cause rather bad aliasing in the final image. It's best to use jpeg shrink-on-load to make an image about 2x larger than your final output size, and then do a further shrink with something more sophisticated. See the [**Block shrink**](https://github.com/jcupitt/libvips/wiki/HOWTO----Image-shrinking#block-shrink) section below.
 
 * Vector formats like PDF and SVG can be rendered directly at the required size. Do this and don't do anything else. 
 
@@ -32,19 +32,19 @@ Obviously the snowflakes are more visible in linear light.
 
 Unfortunately this translation is not cheap and things like shrink-on-load, essential for good performance, do not support linear light. For now, linear light resampling is a luxury. 
 
-If you want to do linear-light resampling in libvips you must not do any of the shrink-on-load tricks and you need to go to a linear-light space immediately after loading the image. If there's an attached ICC profile, use [`vips_icc_import()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-colour.html#vips-icc-import) to import the image to XYZ PCS. If there's no profile, use `vips_colourspace()` to transform the image to CIEXYZ.  
+If you want to do linear-light resampling in libvips you must not do any of the shrink-on-load tricks and you need to go to a linear-light space immediately after loading the image. If there's an attached ICC profile, use [`vips_icc_import()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-colour.html#vips-icc-import) to import the image to XYZ PCS. If there's no profile, use [`vips_colourspace()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-colour.html#vips-colourspace) to transform the image to CIEXYZ.  
 
 ## Processing colourspace
 
-After loading the image, you need to move it to a processing colourspace. libvips supports a large number of colourspaces, with sRGB being the most common. If you are not doing linear light resampling, use `vips_colourspace()` to move to sRGB. 
+After loading the image, you need to move it to a processing colourspace. libvips supports a large number of colourspaces, with sRGB being the most common. If you are not doing linear light resampling, use [`vips_colourspace()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-colour.html#vips-colourspace) to move to sRGB. 
 
 ## Premultiply
 
-If the image has an alpha channel, you need to premultiply before shrinking. See `vips_premultiply()`.
+If the image has an alpha channel, you need to premultiply before shrinking. See [`vips_premultiply()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-conversion.html#vips-premultiply).
 
 ## Block shrink
 
-libvips has a very fast block shrink, `vips_shrink()`, where each output pixel is the simple average of the square nxn block of pixels in the source. Use this to get to 2x above your final target size. 
+libvips has a very fast block shrink, [`vips_shrink()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-resample.html#vips-shrink), where each output pixel is the simple average of the square nxn block of pixels in the source. Use this to get to 2x above your final target size. 
 
 The x2 headroom is necessary to prevent aliasing. Here's a 800x600 JPEG image shrink to 400x300 with a 2x2 block shrink (in fact, with libjpeg's shrink-on-load feature):
 
@@ -58,28 +58,28 @@ If you look at the roof of the block-shrink version you'll see nasty aliasing ar
 
 ## Resize to target
 
-For the final resize, use `vips_reduce()`. This uses a pair of high-quality 1D lanczos3 kernels to get the image to the exact dimensions you need. You can pick other kernels if you wish. 
+For the final resize, use [`vips_reduce()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-resample.html#vips-reduce). This uses a pair of high-quality 1D lanczos3 kernels to get the image to the exact dimensions you need. You can pick other kernels if you wish. 
 
-`vips_resize()` combines the block-shrink and lanczos3 in a single operation. If you'll be doing exactly those calls, use `vips_resize()` instead.
+[`vips_resize()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-resample.html#vips-resize) combines the block-shrink and lanczos3 in a single operation. If you'll be doing exactly those calls, use [`vips_resize()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-resample.html#vips-resize) instead.
 
 ## Unpremultiply
 
-If you have an alpha, now's the time to call `vips_unpremultiply()`. 
+If you have an alpha, now's the time to call [`vips_unpremultiply()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-conversion.html#vips-unpremultiply). 
 
 ## Colour management
 
 Most image viewers, including web browsers, will show an image with no embedded colour profile as sRGB. You can therefore save the storage and transmission costs of the profile by writing the output image as sRGB and removing any profile data. 
 
-When libvips opens an image, it attaches any colour profile embedded in the image as metadata. You can use this with `vips_icc_transform()` to move the image to sRGB using an sRGB profile. If you are doing linear light resampling, use `vips_colourspace()` to transform directly to sRGB. 
+When libvips opens an image, it attaches any colour profile embedded in the image as metadata. You can use this with [http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-conversion.html#vips-unpremultiply](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-colour.html#vips-icc-transform) to move the image to sRGB using an sRGB profile. If you are doing linear light resampling, use [``vips_colourspace()``](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-colour.html#vips-colourspace) to transform directly to sRGB. 
 
 ## Autorotate
 
-Some images will have orientation tags giving the camera angle when the photo was taken. You can save transmitting this metadata by baking the orientation into the image, see `vips_autorot_get_angle()` and `vips_rot()`.
+Some images will have orientation tags giving the camera angle when the photo was taken. You can save transmitting this metadata by baking the orientation into the image, see [`vips_autorot()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-conversion.html#vips-autorot).
 
 ## Delete metadata
 
-You can save a lot of space by deleting metadata. See `vips_image_remove()`. Image savers also all support a `strip` option which will remove all metadata. 
+You can save a lot of space by deleting metadata. See [`vips_image_remove()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-header.html#vips-image-remove). Image savers also all support a `strip` option which will remove all metadata. 
 
 ## Final write
 
-libvips supports some of mozjpeg's output options. You can get a smaller final image by adjusting these controls. See the documentation for `vips_jpegsave()`. 
+libvips supports some of mozjpeg's output options. You can get a smaller final image by adjusting these controls. See the documentation for [`vips_jpegsave()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-VipsForeignSave.html#vips-jpegsave). 
