@@ -1,4 +1,4 @@
-This page attempts to give best-practice guidelines for image resizing with libvips. The `vipsthumbnail` tool that ships with libvips is supposed to embody this, so [read along in the source code](https://github.com/jcupitt/libvips/blob/master/tools/vipsthumbnail.c) to see how this advice can be implemented. 
+This page attempts to give best-practice guidelines for image resizing with libvips. The `vipsthumbnail` tool that ships with libvips is supposed to embody this, so [read along in the source code](https://github.com/jcupitt/libvips/blob/master/tools/vipsthumbnail.c) to see how these ideas can be implemented. 
 
 When downsizing an image, you need to follow approximately these steps:
 
