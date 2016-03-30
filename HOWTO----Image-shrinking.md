@@ -30,9 +30,9 @@ If you resample in a linear space you see this:
 
 Obviously the snowflakes are more visible in linear light. 
 
-Unfortunately, this translation is not cheap, and things like shrink-on-load, essential for good performance, do not support linear light. For now, linear light resampling is a luxury. 
+Unfortunately this translation is not cheap and things like shrink-on-load, essential for good performance, do not support linear light. For now, linear light resampling is a luxury. 
 
-If you want to do linear-light resampling in libvips, you must not do any of the shrink-on-load tricks, and you need to go to a linear-light space immediately after loading the image. If there's an attached ICC profile, use `vips_icc_import()` to import the image to XYZ PCS. If there's no profile, use `vips_colourspace()` to transform the image to CIEXYZ.  
+If you want to do linear-light resampling in libvips you must not do any of the shrink-on-load tricks and you need to go to a linear-light space immediately after loading the image. If there's an attached ICC profile, use [`vips_icc_import()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-colour.html#vips-icc-import) to import the image to XYZ PCS. If there's no profile, use `vips_colourspace()` to transform the image to CIEXYZ.  
 
 ## Processing colourspace
 
