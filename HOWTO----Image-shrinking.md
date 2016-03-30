@@ -6,15 +6,15 @@ Many image formats support some sort of resize-on-load. This is generally much f
 
 * libjpeg (and libjpeg-turbo) can quickly produce a 1/8, 1/4 or 1/2 size image during decode. 
 
-  This down-sampled image is produced by something like a block shrink (each pixel is the simple average of the corresponding 2x2, 4x4 or 8x8 block), and can have rather bad aliasing. It's best to use jpeg shrink-on-load to make an image about 2x larger than your final output size, and then do a further shrink with something more sophisticated.
+  This down-sampled image is produced by the equivalent of a block shrink (each pixel is the simple average of the corresponding 2x2, 4x4 or 8x8 block), and the hard edges of these square blocks can cause rather bad aliasing in the final image. It's best to use jpeg shrink-on-load to make an image about 2x larger than your final output size, and then do a further shrink with something more sophisticated.
 
 * Vector formats like PDF and SVG can be rendered directly at the required size. Do this and don't do anything else. 
 
-* libwebp supports a rather general shrink-on-load feature. Again, keep a x2 headroom for later resizing. 
+* libwebp supports a rather general shrink-on-load feature. Again, keep at least x2 headroom for the final resize. 
 
 * Pyramidal formats like openslide and TIFF pyramids can have layers which contain subsampled versions of the image. As with libjpeg, to avoid aliasing it's best to extract a layer 2x larger than the target and do a further shrink with something else.
 
-  `vipsthumbnail` does not currently try to do anything clever with these openslide or TIFF, it probably should. 
+  `vipsthumbnail` does not currently try to do anything clever with these openslide or TIFF images, it probably should. 
 
 ## Linear light
 
