@@ -74,7 +74,7 @@ If you have an alpha, now's the time to call [`vips_unpremultiply()`](http://www
 
 Most image viewers, including web browsers, will show an image with no embedded colour profile as sRGB. You can therefore save the storage and transmission costs of the profile by writing the output image as sRGB and removing any profile data. 
 
-When libvips opens an image, it attaches any colour profile embedded in the image as metadata. You can use this with [http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-conversion.html#vips-unpremultiply](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-colour.html#vips-icc-transform) to move the image to sRGB using an sRGB profile. If you are doing linear light resampling, use [``vips_colourspace()``](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-colour.html#vips-colourspace) to transform directly to sRGB. 
+When libvips opens an image, it attaches any colour profile embedded in the image as metadata. You can use this with [`vips_icc_transform()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-colour.html#vips-icc-transform) to move the image to sRGB using an sRGB profile. If you are doing linear light resampling, use [`vips_colourspace()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-colour.html#vips-colourspace) to transform directly to sRGB. 
 
 ## Autorotate
 
