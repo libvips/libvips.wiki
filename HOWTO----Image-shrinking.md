@@ -1,5 +1,7 @@
 This page attempts to give best-practice guidelines for image resizing with libvips. The `vipsthumbnail` tool that ships with libvips is supposed to embody this, so [read along in the source code](https://github.com/jcupitt/libvips/blob/master/tools/vipsthumbnail.c) to see how this advice can be implemented. 
 
+When downsizing an image, you need to follow approximately these steps:
+
 ## Opening images
 
 Many image formats support some sort of resize-on-load. This is generally much faster than shrinking in libvips, so it's a good idea to exploit this if you can. `vipsthumbnail` does shrink-on-load for the following formats:
@@ -15,6 +17,8 @@ Many image formats support some sort of resize-on-load. This is generally much f
 * Pyramidal formats like openslide and TIFF pyramids can have layers which contain subsampled versions of the image. As with libjpeg, to avoid aliasing it's best to extract a layer 2x larger than the target and do a further shrink with something else.
 
   `vipsthumbnail` does not currently try to do anything clever with these openslide or TIFF images, it probably should. 
+
+libvips supports file and memory input. See [`vips_image_new_from_file()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-VipsImage.html#vips-image-new-from-file) and [`vips_image_new_from_buffer()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-VipsImage.html#vips-image-new-from-buffer). You can also make images from simple memory arrays; useful if you've used some other library to decode the image. See [`vips_image_new_from_memory()`](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/libvips-VipsImage.html#vips-image-new-from-memory)
 
 ## Linear light
 
