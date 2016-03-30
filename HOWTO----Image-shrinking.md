@@ -44,23 +44,23 @@ If the image has an alpha channel, you need to premultiply before shrinking. See
 
 ## Block shrink
 
-libvips has a very fast block shrink, `vips_shrink()`. Use this to get to 2x above your final target size. 
+libvips has a very fast block shrink, `vips_shrink()`, where each output pixel is the simple average of the square nxn block of pixels in the source. Use this to get to 2x above your final target size. 
 
 The x2 headroom is necessary to prevent aliasing. Here's a 800x600 JPEG image shrink to 400x300 with a 2x2 block shrink (in fact, with libjpeg's shrink-on-load feature):
 
 ![](images/block.png)
 
-And here's the same image, but shrink from 800x600 to 400x300 with lanczos3:
+And here's the same image, but shrunk from 800x600 to 400x300 with lanczos3:
 
 ![](images/lanczos3.png)
 
-If you look at the roof you'll see nasty aliasing artifacts. To fix these, you have to block shrink to a size above your target and then use something better to get to the final target size. 
+If you look at the roof of the block-shrink version you'll see nasty aliasing artifacts. To fix these, you have to block shrink to a size above your target and then use something better to get to the final target size. 
 
 ## Resize to target
 
 For the final resize, use `vips_reduce()`. This uses a pair of high-quality 1D lanczos3 kernels to get the image to the exact dimensions you need. You can pick other kernels if you wish. 
 
-`vips_resize()` combines the block-shrink and lanczos3 in a single step. If you'll be doing exactly those calls, use `vips_resize()` instead.
+`vips_resize()` combines the block-shrink and lanczos3 in a single operation. If you'll be doing exactly those calls, use `vips_resize()` instead.
 
 ## Unpremultiply
 
@@ -68,7 +68,7 @@ If you have an alpha, now's the time to call `vips_unpremultiply()`.
 
 ## Colour management
 
-Most image viewer, including web browsers, will show an image with no embedded colour profile as sRGB. You can therefore save the storage and transmission costs of the profile by writing the output image as sRGB and removing any profile data. 
+Most image viewers, including web browsers, will show an image with no embedded colour profile as sRGB. You can therefore save the storage and transmission costs of the profile by writing the output image as sRGB and removing any profile data. 
 
 When libvips opens an image, it attaches any colour profile embedded in the image as metadata. You can use this with `vips_icc_transform()` to move the image to sRGB using an sRGB profile. If you are doing linear light resampling, use `vips_colourspace()` to transform directly to sRGB. 
 
@@ -79,3 +79,7 @@ Some images will have orientation tags giving the camera angle when the photo wa
 ## Delete metadata
 
 You can save a lot of space by deleting metadata. See `vips_image_remove()`. Image savers also all support a `strip` option which will remove all metadata. 
+
+## Final write
+
+libvips supports some of mozjpeg's output options. You can get a smaller final image by adjusting these controls. See the documentation for `vips_jpegsave()`. 
