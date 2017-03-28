@@ -449,7 +449,7 @@ gm convert $1 \
         $2
 ```
 
-### [http://www.exactcode.com/site/open_source/exactimage/ ExactImage] 
+### [ExactImage](http://www.exactcode.com/site/open_source/exactimage) 
 
 ```bash
 #!/bin/bash
