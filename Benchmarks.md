@@ -1030,8 +1030,7 @@ So about a 40 x speedup for 64 CPUs.
 
 If you graph these numbers you get:
 
-http://www.vips.ecs.soton.ac.uk/images/Vips-smp.png
-[[Image:Vips-smp.png]]
+![](images/Vips-smp.png)
 
 So it's pretty much linear up to about 30 CPUs (with a 27x speedup). The image being processed is 1.3GB so perhaps we are starting to see IO bandwidth limits.
 
@@ -1039,5 +1038,5 @@ So it's pretty much linear up to about 30 CPUs (with a 27x speedup). The image b
 
 A 2011 dual 6 core server is fairly linear up to 12 threads, then improves more slowly for the next 12 hyperthreaded cores.
 
-[[Image:12core-VIPS.png]]
+![](images/675px-12core-VIPS.png)
 
