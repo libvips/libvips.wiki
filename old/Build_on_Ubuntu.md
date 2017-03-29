@@ -4,7 +4,8 @@ permalink: /Build_on_Ubuntu/
 ---
 ## Installing standard packages
 use:
- `apt-get install vips`
+
+ `sudo apt-get install vips`
 
 ## From source
 
