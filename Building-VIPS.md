@@ -1,0 +1,1 @@
+* [installing or building on Ubuntu](https://github.com/jcupitt/libvips/wiki/Build_on_Ubuntu)
