@@ -1,5 +1,5 @@
 ---
-title: Build on Ubuntu
+Build on Ubuntu
 permalink: /Build_on_Ubuntu/
 ---
 ## Installing standard packages
