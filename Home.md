@@ -1,1 +1,7 @@
 libvips wiki intro page
+
+* Quickstart guide to NIP2
+* Quickstart guide to VIPS
+* Building VIPS
+* VIPS documentation
+* NIP2 documentation
