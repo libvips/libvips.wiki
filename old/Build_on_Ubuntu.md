@@ -3,7 +3,8 @@ title: Build on Ubuntu
 permalink: /Build_on_Ubuntu/
 ---
 ## Installing standard packages
-you can just do `apt-get` `install` `vips` on Ubuntu
+use:
+ `apt-get install vips`
 
 ## From source
 
