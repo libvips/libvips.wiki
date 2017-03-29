@@ -1,56 +1,87 @@
 ---
 title: Beginning to work with Nip2
-permalink: /Beginning_to_work_with_Nip2/
+permalink: Beginning_to_work_with_Nip2
 ---
 
-Origin
-------
+## Origin
 
-This page has been written as part of the [NIP2 Beginners Guide](/NIP2_Beginners_Guide "wikilink").
+This page has been written as part of the [[NIP2 Beginners Guide]].
 
-Introduction
-------------
+## Introduction
 
-This chapter runs through how to use the `nip2`'s user-interface, explaining how it works and some of the more general image processing functions available in the software. Before you can begin using `nip2` you will need to ensure the software has be installed correctly as describe in chapter \[\#chap:install 4\]chap:install. If installed correctly `nip2` can be started either by clicking on the `nip2` icon or from a command line. When opened the `nip2` window will appear similar to figure \[\#fg:empty_workspace 5.1\]fg:empty_workspace. The exact appearance of the `nip2` window will depend on which operating system is being used and what display preferences have been set within the operating system. However, even though the window can be displayed in different ways the basic buttons and menu options will all be the same.
+This chapter runs through how to use the `nip2`'s user-interface,
+explaining how it works and some of the more general image processing
+functions available in the software. Before you can begin using `nip2` you
+will need to ensure the software has be installed correctly as describe
+in chapter \[\#chap:install 4\]chap:install. If installed correctly
+`nip2` can be started either by clicking on the `nip2` icon or from a
+command line. When opened the `nip2` window will appear similar to figure
+\[\#fg:empty_workspace 5.1\]fg:empty_workspace. The exact appearance of the
+`nip2` window will depend on which operating system is being used and what
+display preferences have been set within the operating system. However,
+even though the window can be displayed in different ways the basic buttons
+and menu options will all be the same.
 
 > <div class="center">
->
-> ------------------------------------------------------------------------
->
-> </div>
-> <div class="center">
-> [Image:nipbeginguide010.png](/Image:nipbeginguide010.png "wikilink")
->
+> ![](images/7.28-snapshot1.png)
 > </div>
 >
 > <div class="center">
 > Figure 5.1: An empty `nip2` workspace with one empty column, (untitled: column A), as displayed when the software starts up.
 >
 > </div>
-> fg:empty_workspace
->
-> <div class="center">
->
-> ------------------------------------------------------------------------
->
-> </div>
 
-Getting started: workspaces, columns, buttons etc.
---------------------------------------------------
+## Getting started: workspaces, columns, buttons etc.
 
-This section will describe the basics of how the `nip2` software works and how to open and save files. The details of the `nip2` main user interface window can be seen in figure \[\#fg:empty_workspace 5.1\]fg:empty_workspace. The standard menus, textbfFile, Edit, View and **Help** contain the more general options and the **Toolkits** menu contains all of the image processing functions. This document will not describe all of the menu options and functions included in the `nip2`, for further informations please consult the resources supplied on the vips website.
+This section will describe the basics of how the `nip2` software works and how
+to open and save files. The details of the `nip2` main user interface window
+can be seen in figure \[\#fg:empty_workspace 5.1\]fg:empty_workspace. The
+standard menus, textbfFile, Edit, View and **Help** contain the more general
+options and the **Toolkits** menu contains all of the image processing
+functions. This document will not describe all of the menu options and
+functions included in the `nip2`, for further informations please consult
+the resources supplied on the vips website.
 
 ### Workspaces
 
-A combination of all of the information displayed in the main `nip2` window, all of the columns, images etc is referred to as your workspace. In addition to saving new images that are produced with `nip2` workspaces can also be saved. Workspaces are saved as small text files that just record which images have been loaded in and what commands have been performed on them, therefore if you open an old saved workspace you can continue working exactly where you left off. If you are performing many different functions on one image you will not need to save the result of each process, just the completed workspace, then all of the functions can be performed again simply by reloading the workspace.
+A combination of all of the information displayed in the main `nip2`
+window, all of the columns, images etc is referred to as your workspace. In
+addition to saving new images that are produced with `nip2` workspaces can
+also be saved. Workspaces are saved as small text files that just record
+which images have been loaded in and what commands have been performed on
+them, therefore if you open an old saved workspace you can continue working
+exactly where you left off. If you are performing many different functions
+on one image you will not need to save the result of each process, just
+the completed workspace, then all of the functions can be performed again
+simply by reloading the workspace.
 
 ### Columns
 
-In order to organise your work, while using the `nip2` software, the programmer has designed a column system. All information that the program is considering, images , numbers , etc. are listed in smaller special windows called columns. The columns produced by this program are each defined by a letter, the first column being 'A', the next 'B' and so on<sup>\[\#note38\\ 1\]</sup>. Objects entered into these columns, such as images, mosaicing instructions, etc. are defined by an alphanumeric code, (composed of the column letter and the object number), which is displayed in the object tag, (a retangular button positioned to the left of the object details), see figure \[\#fg:column_im1 5.2\]fg:column_im1. If you have more than one column in your workspace then title bar of the currently selected column will be highlighted in green and will be a column command line at the bottom of the column. Columns can be deleted by **CLMB** on the **"X"** on the left of the title bar and can be closed/opened by **CLMB** on the down/up arrow on the right, if you **HLMB** anywhere else on the tile bar the column can be moved around the workspace. If you are working with a large number of columns it is good pratice to plan how the columns are named and positioned. New columns can be produced by **CLMB** on the **\[New\]** column icon, see figure \[\#fg:empty_workspace 5.1\]fg:empty_workspace.
+In order to organise your work, while using the `nip2` software, the
+programmer has designed a column system. All information that the program is
+considering, images , numbers , etc. are listed in smaller special windows
+called columns. The columns produced by this program are each defined by a
+letter, the first column being 'A', the next 'B' and so on<sup>\[\#note38\\
+1\]</sup>. Objects entered into these columns, such as images, mosaicing
+instructions, etc. are defined by an alphanumeric code, (composed of the
+column letter and the object number), which is displayed in the object tag,
+(a retangular button positioned to the left of the object details), see
+figure \[\#fg:column_im1 5.2\]fg:column_im1. If you have more than one
+column in your workspace then title bar of the currently selected column
+will be highlighted in green and will be a column command line at the
+bottom of the column. Columns can be deleted by **CLMB** on the **"X"**
+on the left of the title bar and can be closed/opened by **CLMB** on the
+down/up arrow on the right, if you **HLMB** anywhere else on the tile bar
+the column can be moved around the workspace. If you are working with a
+large number of columns it is good pratice to plan how the columns are named
+and positioned. New columns can be produced by **CLMB** on the **\[New\]**
+column icon, see figure \[\#fg:empty_workspace 5.1\]fg:empty_workspace.
 
 #### Column Titles
 
-When they are created each column has a default title, **untitled**. You do not need to change the title of your columns, but if you would like to you can do so as follows:
+When they are created each column has a default title, **untitled**. You
+do not need to change the title of your columns, but if you would like to
+you can do so as follows:
 
 1.  Select the column: by **CLMB** on the top of the column.
 2.  Select the title: by **DLMB** on the current title.
@@ -102,41 +133,85 @@ When they are created each column has a default title, **untitled**. You do not 
 
 #### Column Command Line
 
-sec:col_command The column command line is a white text box that appears at the bottom of the currently selected column. This command line allows the user to perform text based functions and commands on existing objects or to create new objects, in addition to the functions that are available the standard menus. For example:
+sec:col_command The column command line is a white text box that appears
+at the bottom of the currently selected column. This command line allows
+the user to perform text based functions and commands on existing objects
+or to create new objects, in addition to the functions that are available
+the standard menus. For example:
 
 -   A simple number object can be created just by typing in the number and hitting **\[Return\]**.
 -   `nip2` can be used as a calculator; typing in `25` `*` `4` and hitting **\[Return\]** will produce a new object with a value of 100.
 
-A large variety of other functions can be directly applied using this column command line. Where it is used to perform a specific operation in this document further information will be given explaining exactly what needs to be typed in.
+A large variety of other functions can be directly applied using this
+column command line. Where it is used to perform a specific operation in
+this document further information will be given explaining exactly what
+needs to be typed in.
 
 ### Objects: Images, numbers, etc.
 
-All images, points, regions, the results of functions, etc that are defined or used within `nip2` are all entered into columns, all of these entries will be referred to in this document as **objects**. All new objects will be added to the bottom of the currently selected column. The title bar at the top of the currently selected column will normally appear be green.
+All images, points, regions, the results of functions, etc that are defined
+or used within `nip2` are all entered into columns, all of these entries
+will be referred to in this document as **objects**. All new objects will
+be added to the bottom of the currently selected column. The title bar at
+the top of the currently selected column will normally appear be green.
 
 #### Selecting objects
 
-sec:selectob
-Selecting objects in your columns can be done simply by **CLMB** over the tag associated with the particular object. When you have selected an entry the button will become green. In order to select more than one object at the same time you will need to hold down the **shift** or **ctrl** key while you **CLMB** on different object tags, again each of the selected tags will turn green.
-When using menu commands, within `nip2`, which use or act on existing objects, the program will initially look for the right number of specifically selected objects, from all of the columns. If no entries are selected, the program will then automatically try to use the last few entries listed in the currently selected column. Please note that if the program finds the wrong number of selected entries, or the wrong type of entries at the bottom of the selected column an error message will be produced. This is a very common error, caused by accidently selecting objects and can be solved by just selecting the correct objects.
+Selecting objects in your columns can be done simply by **CLMB** over the
+tag associated with the particular object. When you have selected an entry
+the button will become green. In order to select more than one object at
+the same time you will need to hold down the **shift** or **ctrl** key
+while you **CLMB** on different object tags, again each of the selected
+tags will turn green.  When using menu commands, within `nip2`, which use
+or act on existing objects, the program will initially look for the right
+number of specifically selected objects, from all of the columns. If no
+entries are selected, the program will then automatically try to use the
+last few entries listed in the currently selected column. Please note that
+if the program finds the wrong number of selected entries, or the wrong
+type of entries at the bottom of the selected column an error message will
+be produced. This is a very common error, caused by accidently selecting
+objects and can be solved by just selecting the correct objects.
 
 #### De-selecting objects
 
-If an object is selected and you **CLMB** on a different object the original object will be de-selected and the new object selected. To de-selected all objects **CLMB** on any blank area of your workspace.
+If an object is selected and you **CLMB** on a different object the original
+object will be de-selected and the new object selected. To de-selected all
+objects **CLMB** on any blank area of your workspace.
 
 #### Complex objects
 
-sec:complexobjects
-Simple objects such as numbers, see object B1 in figure \[\#fg:column_im2 5.3\]fg:column_im2 just contain their value, in this case 123, and details of how the number was produced, for example; "123", "100 + 23", "23 + (5 \* 20)", etc. Complex objects, such as images, can contain much more information, such as image path, width, height, etc. All complex objects have two small arrows to the left of the object tag. **CLMB** on the up arrow will close up the object, displaying less information, and **CLMB** on the down arrow will open up the object, displaying more information, in the form of further simple and complex objects. The effect of opening up some objects can be seen by comparing figure \[\#fg:column_im2 5.3\]fg:column_im2 with figure \[\#fg:column_im1 5.2\]fg:column_im1. For most processes in `nip2` all of the required object information will be displayed automatically and accessing the hidden information will only really be required for more complex operations.
+Simple objects such as numbers, see object B1 in figure \[\#fg:column_im2
+5.3\]fg:column_im2 just contain their value, in this case 123, and details
+of how the number was produced, for example; "123", "100 + 23", "23 + (5 \*
+20)", etc. Complex objects, such as images, can contain much more information,
+such as image path, width, height, etc. All complex objects have two small
+arrows to the left of the object tag. **CLMB** on the up arrow will close
+up the object, displaying less information, and **CLMB** on the down arrow
+will open up the object, displaying more information, in the form of further
+simple and complex objects. The effect of opening up some objects can be
+seen by comparing figure \[\#fg:column_im2 5.3\]fg:column_im2 with figure
+\[\#fg:column_im1 5.2\]fg:column_im1. For most processes in `nip2` all of the
+required object information will be displayed automatically and accessing the
+hidden information will only really be required for more complex operations.
 
 #### Image objects
 
-Images opened with `nip2` are entered into the current column as an object with the image details<sup>\[\#note39\\ 2\]</sup> and a small thumbnail. The full size image can be viewed by **DLMB** on the thumbnail, or the object tag, this will open the image in a separate window, for further information on the image view window see section \[\#sec:im_view 5.6\]sec:im_view.
+Images opened with `nip2` are entered into the current column as an object
+with the image details<sup>\[\#note39\\ 2\]</sup> and a small thumbnail. The
+full size image can be viewed by **DLMB** on the thumbnail, or the object
+tag, this will open the image in a separate window, for further information
+on the image view window see section \[\#sec:im_view 5.6\]sec:im_view.
 
-Open File Windows
------------------
+## Open File Windows
 
-sec:load
-The "open file window" will be displayed if you select **\[File\]:\[Open\]** from the menus, or **CLMB** on the **\[Open\]** icon in the main `nip2` window, see figure \[\#fg:open 5.4\]fg:open. This window is used to load all files into `nip2`, including images , workspace files and matrices. There is also a **\[File\]:\[Open Recent\]** to quickly reload recently accessed files. On most computers<sup>\[\#note40\\ 3\]</sup> you can also drag files from your file-manager directly into `nip2`'s main window to open them into the software. The open file window options include the following features:
+The "open file window" will be displayed if you select **\[File\]:\[Open\]**
+from the menus, or **CLMB** on the **\[Open\]** icon in the main `nip2`
+window, see figure \[\#fg:open 5.4\]fg:open. This window is used to load all
+files into `nip2`, including images , workspace files and matrices. There
+is also a **\[File\]:\[Open Recent\]** to quickly reload recently accessed
+files. On most computers<sup>\[\#note40\\ 3\]</sup> you can also drag files
+from your file-manager directly into `nip2`'s main window to open them into
+the software. The open file window options include the following features:
 
 > <div class="center">
 >
@@ -161,7 +236,9 @@ The "open file window" will be displayed if you select **\[File\]:\[Open\]** fro
 > </div>
 
 **Location**
-When the `nip2` "open file window" opens it will normally display the contents of the directory in which the software was started from. The `nip2`"open file window" offers four different options to move to different directories:
+When the `nip2` "open file window" opens it will normally display the contents
+of the directory in which the software was started from. The `nip2`"open
+file window" offers four different options to move to different directories:
 
 1.  You can move directly into any of the directories listed on the left-hand side of the window by **DLMB** on the name of the directory.
 2.  You can move into directories within the current directory, i.e. those listed in the list on the right-hand side of the window, by **DLMB** on the name of the directory.
@@ -169,16 +246,30 @@ When the `nip2` "open file window" opens it will normally display the contents o
 4.  Finally, if you press **\[Ctrl\]+\[L\]** you are given the option to type (or copy-paste) the address to a specific directory.
 
 **Bookmark Controls**
-The directory list on the left-hand side of the window lists a standard set of commonly used directories. The current directory, being displayed by the open window, can be added to the list or bookmarked by **CLMB** on the **\[Add\]** button. Any of these bookmarked directories can be subsequently removed from the list by **CLMB** on the **\[Remove\]** button. an exact location.
+The directory list on the left-hand side of the window lists a standard set of
+commonly used directories. The current directory, being displayed by the open
+window, can be added to the list or bookmarked by **CLMB** on the **\[Add\]**
+button. Any of these bookmarked directories can be subsequently removed
+from the list by **CLMB** on the **\[Remove\]** button. an exact location.
 
 **Pin up option**
-Normally the open/save file window closes after you have opened or saved something. If this option is checked, the window will stay up instead — this is useful if you want to load or save a series of objects.
+Normally the open/save file window closes after you have opened or saved
+something. If this option is checked, the window will stay up instead —
+this is useful if you want to load or save a series of objects.
 
 **File type filter**
-Below the main file list on the right-hand side of the open window is a drop-down option which controls what type of files the window will list. This option can be helpful when sorting through many files for a particular file or image type. By default this option is set to **JPEG image files ...**, but there's a preference option to alter the default format. In addition to the listed, TIFF, JPEG, PNG and PBM/PGM/PPM image formats `nip2` can open most standard image types and these can be listed by changing the file type filter to **All files (\*)**.
+Below the main file list on the right-hand side of the open window is a
+drop-down option which controls what type of files the window will list. This
+option can be helpful when sorting through many files for a particular file
+or image type. By default this option is set to **JPEG image files ...**,
+but there's a preference option to alter the default format. In addition to
+the listed, TIFF, JPEG, PNG and PBM/PGM/PPM image formats `nip2` can open
+most standard image types and these can be listed by changing the file type
+filter to **All files (\*)**.
 
 **Show thumbnails**
-Pressing this button pops up a window which shows thumbnail-sized images for all the image files listed in the current directory.
+Pressing this button pops up a window which shows thumbnail-sized images
+for all the image files listed in the current directory.
 
 > <div class="center">
 >
