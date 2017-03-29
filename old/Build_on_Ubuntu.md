@@ -8,7 +8,7 @@ use:
  `sudo apt-get install vips`
 
 ## From source
-
+Get any packages you may have missing:
 ``` bash
  sudo apt-get install build-essential  libxml2-dev libfftw3-dev \
 libmagickwand-dev libopenexr-dev liborc-0.4-0 gobject-introspection libgsf-1-dev
