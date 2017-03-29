@@ -2,8 +2,10 @@
 title: Build on Ubuntu
 permalink: /Build_on_Ubuntu/
 ---
+## Installing standard packages
+you can just do `apt-get` `install` `vips` on Ubuntu
 
-Although you can just do `apt-get` `install` `vips` on Ubuntu, sometimes you need a development version. A fresh install of Ubuntu does not have a lot of development packages installed. This will install the packages you need to build from source (tested on 14.x and 15.04):
+## From source
 
 ``` bash
  sudo apt-get install build-essential  libxml2-dev libfftw3-dev \
