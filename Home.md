@@ -2,9 +2,9 @@
 
 ## Building and installing
 
-We have pages running through [[Build-for-Windows]] and [[Build-for-macOS]].
+We have pages running through [[Build for Windows]] and [[Build for macOS]].
 
-The [[Building-VIPS]] page gives sample build lines for helgrind, valgrind,
+The [[Building VIPS]] page gives sample build lines for helgrind, valgrind,
 threadsanitizer and so on.
 
 ## Technical background
@@ -14,7 +14,7 @@ shrinking with libvips.
 
 ## Related projects
 
-[[Projects-using-libvips]] lists related projects. 
+[[Projects using libvips]] lists related projects. 
 
 ## Benchmarks
 
