@@ -2,7 +2,7 @@
 
 ## Building and installing
 
-We have pages running through [[Build-for-Windows]] and [[Build-on-OS-X]].
+We have pages running through [[Build-for-Windows]] and [[Build-for-macOS]].
 
 The [[Building-VIPS]] page gives sample build lines for helgrind, valgrind,
 threadsanitizer and so on.
