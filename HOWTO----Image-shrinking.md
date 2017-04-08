@@ -1,8 +1,26 @@
-This page attempts to give best-practice guidelines for image
-resizing with libvips. The `vipsthumbnail` tool that ships with
-libvips is supposed to embody this, so [read along in the source
-code](https://github.com/jcupitt/libvips/blob/master/tools/vipsthumbnail.c)
-to see how these ideas can be implemented.
+This page attempts to give best-practice guidelines
+for image resizing with libvips.  They are implemented in the
+[`vips_thumbnail()`](http://jcupitt.github.io/libvips/API/current/libvips-resample.html#vips-thumbnail)
+and
+[`vips_thumbnail_buffer()`](http://jcupitt.github.io/libvips/API/current/libvips-resample.html#vips-thumbnail-buffer)
+operations, so [read along in the source
+code](https://github.com/jcupitt/libvips/blob/master/libvips/resample/thumbnail.c)
+if you're curious.
+
+You can call these operations from any language with a libvips binding,
+so just use (for example):
+
+```php
+$filename = ...;
+$image = Vips\Image::thumbnail($filename, 200, ["height" => 200]);
+$image->writeToFile("my-thumbnail.jpg");
+```
+
+And everything listed here will be done for you. 
+
+The `vipsthumbnail` command-line tool gives a handy interface to these
+operations, [see the docs for an
+introduction](http://jcupitt.github.io/libvips/API/current/Using-vipsthumbnail.md.html).
 
 When downsizing an image you need to follow approximately these steps:
 
@@ -21,7 +39,7 @@ if you can. `vipsthumbnail` does shrink-on-load for the following formats:
   bad aliasing in the final image. It's best to use jpeg shrink-on-load
   to make an image about 2x larger than your final output size and then
   do a further shrink with something more sophisticated. See the [**Block
-  shrink**](https://github.com/jcupitt/libvips/wiki/HOWTO----Image-shrinking#block-shrink)
+  shrink**](#block-shrink)
   section below.
 
 * Vector formats like PDF and SVG can be rendered directly at the required
