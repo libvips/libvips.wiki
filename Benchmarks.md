@@ -1,7 +1,3 @@
---
-title: VIPS SMP benchmark 
---
-
 This benchmark is useful for testing the VIPS SMP system, for comparing host
 systems SMP implementations, and for testing for performance regressions or
 improvements between versions of VIPS. We have a separate set of benchmarks

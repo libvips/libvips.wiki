@@ -1,7 +1,3 @@
---
-title: Speed and memory use
---
-
 We've written programs using number of different image processing system
 to load a TIFF image, crop 100 pixels off every edge, shrink by 10% with
 bilinear interpolation, sharpen with a 3x3 convolution and save again. It's

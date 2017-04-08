@@ -1,7 +1,3 @@
---
-title: Projects using libvips
---
-
 This page tries to list projects other than language bindings which make
 use of libvips. Please add more.
 

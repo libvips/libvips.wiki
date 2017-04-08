@@ -1,9 +1,3 @@
----
-title: Build on OS X
----
-
-### gtk-osx
-
 We've been using [gtk-osx](https://live.gnome.org/GTK+/OSX/Building)
 to make the OS X binaries in the [nip2 release 
 area](https://github.com/jcupitt/nip2/releases).

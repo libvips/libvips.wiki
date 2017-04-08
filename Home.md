@@ -1,7 +1,3 @@
---
-title: Home
---
-
 ## Building and installing
 
 We have pages running through [[Build for Windows]] and [[Build for macOS]].

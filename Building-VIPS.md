@@ -1,5 +1,3 @@
-* [installing or building on Ubuntu](https://github.com/jcupitt/libvips/wiki/Build_on_Ubuntu)
-
 Debug build:
 
 	$ CFLAGS="-g -Wall" CXXFLAGS="-g -Wall" \

@@ -1,10 +1,3 @@
----
-title: Build for Windows
----
-
-Building VIPS and nip2 for Windows
-----------------------------------
-
 We have a containerized build system for 64-bit Windows based on Docker.
 
 <https://github.com/jcupitt/build-win64>
