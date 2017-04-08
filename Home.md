@@ -1,4 +1,6 @@
-# libvips wiki 
+--
+title: Home
+--
 
 ## Building and installing
 

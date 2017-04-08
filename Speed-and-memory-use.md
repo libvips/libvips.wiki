@@ -1,3 +1,7 @@
+--
+title: Speed and memory use
+--
+
 We've written programs using number of different image processing system
 to load a TIFF image, crop 100 pixels off every edge, shrink by 10% with
 bilinear interpolation, sharpen with a 3x3 convolution and save again. It's
@@ -121,7 +125,9 @@ test the library.
 
 ### Why is VIPS quick 
 
-We have a [[How it works]] page which goes into some detail, but briefly:
+We have a [How it
+works page](http://jcupitt.github.io/libvips/API/current/How-it-works.md.html) 
+which goes into some detail, but briefly:
 
 * Threaded image input-output (IO) system: Most image processing libraries
 have threaded operations. Each operation has code, generally using a framework
