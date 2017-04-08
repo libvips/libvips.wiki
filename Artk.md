@@ -1,15 +1,12 @@
----
-title: Artk
-permalink: /Artk/
----
-
-### artk video input plugins
-
 <http://vips.svn.sourceforge.net/viewvc/vips/vips7/plugins/artk-plugin>
 
-This package provides video input plugins for VIPS. It uses the video libraries from the [ARToolKit](http://www.hitl.washington.edu/artoolkit/) and supports dc1394 firewire cameras and V4L 2 cameras.
+This package provides video input plugins for VIPS. It uses the video
+libraries from the [ARToolKit](http://www.hitl.washington.edu/artoolkit/)
+and supports dc1394 firewire cameras and V4L 2 cameras.
 
-There is also a DSVL version for win32 machines. However due to library linking limitations on this platform (two DLLs cannot reference each other), this will not work as a separate plugin.
+There is also a DSVL version for win32 machines. However due to library
+linking limitations on this platform (two DLLs cannot reference each other),
+this will not work as a separate plugin.
 
 Orangemicro iBot firewire camera. Logitech Webcam Pro 5000. (linux-uvc)
 
