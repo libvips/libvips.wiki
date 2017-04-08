@@ -1,10 +1,15 @@
-This page tries to list projects other than language bindings which make use of libvips. Please add more.
+This page tries to list projects other than language bindings which make
+use of libvips. Please add more.
 
-The [Language bidings](https://github.com/jcupitt/libvips/wiki/Language-bindings) page lists projects whose aim is to make libvips useable from various languages. 
+The [Language
+bidings](https://github.com/jcupitt/libvips/wiki/Language-bindings) page
+lists projects whose aim is to make libvips useable from various languages.
 
 ### [nip2](https://github.com/jcupitt/nip2)
 
-The official libvips GUI. A very eccentric combination of a spreadsheet and a photo editor. Based on vips7 and gtk2 it needs updating, but is complete, fast and documented. 
+The official libvips GUI. A very eccentric combination of a spreadsheet and
+a photo editor. Based on vips7 and gtk2 it needs updating, but is complete,
+fast and documented.
 
 ### [PhotoFlow](https://github.com/aferrero2707/PhotoFlow)
 
@@ -28,4 +33,12 @@ Simple and fast HTTP microservice for image resizing and format conversion
 
 ### Lots of EU projects
 
-libvips has been used as the image-processing engine of a lot of EU-funded research projects, including [VASARI](http://www.ecs.soton.ac.uk/~km/projs/vasari), [MARC](http://www.ecs.soton.ac.uk/~km/projs/marc), [VISEUM](http://www.ecs.soton.ac.uk/~km/projs/viseum), [ACOHIR](http://www.ecs.soton.ac.uk/~km/projs/acohir), [CRISATEL](http://www.crisatel.jussieu.fr CRISATEL), [ARTISTE](http://www.ecs.soton.ac.uk/~km/projs/artiste) and [MUSA](http://www.ecs.soton.ac.uk/~km/projs/vasari/musa.html). 
+libvips has been used as the image-processing engine
+of a lot of EU-funded research projects, including
+[VASARI](http://www.ecs.soton.ac.uk/~km/projs/vasari),
+[MARC](http://www.ecs.soton.ac.uk/~km/projs/marc),
+[VISEUM](http://www.ecs.soton.ac.uk/~km/projs/viseum),
+[ACOHIR](http://www.ecs.soton.ac.uk/~km/projs/acohir),
+[CRISATEL](http://www.crisatel.jussieu.fr CRISATEL),
+[ARTISTE](http://www.ecs.soton.ac.uk/~km/projs/artiste) and
+[MUSA](http://www.ecs.soton.ac.uk/~km/projs/vasari/musa.html).
