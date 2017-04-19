@@ -46,4 +46,4 @@ To build nip2 from a fresh install of Ubuntu you typically need:
 
 	sudo apt-get install gtk+-dev flex bison
 
-*tested on Ubuntu 10.04/10 and 11.04, 12.10, 14.04 15.x 16.04*
+*tested on Ubuntu 10.04/10 and 11.04, 12.10, 14.04 15.x 16.04*, 17.04
