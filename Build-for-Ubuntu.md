@@ -19,7 +19,8 @@ If this fails you probably have an old Ubuntu (pre 14.04) and may need more:
 		libmagickwand-dev libopenexr-dev libcfitsio3-dev \
 		gobject-introspection 
 
-Get the latest tarball, unpack it, ./configure make install and you're done!
+Get the latest [tarball](http://www.vips.ecs.soton.ac.uk/supported/current/),
+unpack it, ./configure make install and you're done!
 
 For a full build from the git sources, you need more packages:
 
