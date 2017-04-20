@@ -30,7 +30,7 @@ And see results for your system.
 
 ## Results summary 
 
-Processor | Clock (GHz) | Cores | Time (secs real) | Speedup
+Processor | Clock (GHz) | Cores | Real Time (s) | Speedup
 --------- | ----------- | ----- | ---------------- | -------
 E5-2695V3 dual  | 2.3 | 28 (56 ht) | 0.56 | 10.4 x
 i7-3930K | 3.2 | 6 (12 ht) | 0.79 | 5.9 x
