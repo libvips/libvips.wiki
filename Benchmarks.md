@@ -19,6 +19,7 @@ code](https://github.com/jcupitt/libvips/blob/master/libvips/deprecated/im_bench
 This thing was originally processing images off a remote server over a 100
 MBit network. No attempt was made to make it quick (there was no point);
 you could make `im_benchmark()` a lot faster very easily if that was your aim.
+Interesting things to learn from these include the fact that a slightly slower CPU with more cores is better (also less complex to keep cool!) for example the i7 6700K overclocked is slower than the 6 core 3930K. Also that Hyperthreading is not very useful for compute-intensive tasks such as this.
 
 After building and installing vips, try:
 
