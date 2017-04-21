@@ -13,32 +13,33 @@ timings on a variety of machines.
 
 Software | Run time<br/>(secs real) | Memory<br/>(peak RSS MB) | Times slower
 -------- | -------------------- | -------------------- | ------------
-tiffcp -s | 0.19 | 148 | 
-VIPS C/C++ 8.4 | 0.17 | 43 | 1.0
-Python VIPS 8.4 | 0.26 | 51 | 1.5
-VIPS C/C++ 8.4, JPEG images | 0.33 | 61 | 1.9
-VIPS command-line 8.4 | 0.47 | 40 | 2.8
-ymagine git master 15/12/15 *see 2* | 1.06 | 2.9 | 3.2 *compared to vips-c JPEG*
-GraphicsMagick 1.3.23 | 0.6 | 491 | 3.5
+tiffcp -s | 0.14 | 148 | 
+VIPS C/C++ 8.5 | 0.16 | 39 | 1.0
+Python VIPS 8.5 | 0.21 | 45 | 1.3
+VIPS C/C++ 8.5, JPEG images | 0.32 | 51 | 2
+VIPS command-line 8.5 | 0.46 | 32 | 2.9
+ymagine git master 15/12/15 *see 2* | 1.06 | 2.9 | 3.3 *compared to vips-c JPEG*
+GraphicsMagick 1.3.25 | 0.57 | 491 | 3.6
 sips 10.4.4 *see 6* | 0.7 *est.* | 268 | 4.1
-NetPBM 10.0-15.3 | 0.84 | 74 | 4.4
-ImageMagick 6.8.9-9 | 0.75 | 485 | 4.5
-VIPS C/C++ 8.4, one thread | 0.77 | 32 | 4.5
-VIPS nip2 8.4 | 0.79 | 85 | 4.6
-RMagick 2.15.2 *ImageMagick 6.8.9* | 0.86 | 682 | 5.1
-Pillow 3.1.2 *see 1* | 0.94 | 207 | 5.6
-OpenCV 2.4.9.1 | 1.13 | 215 | 6.7
-libgd 2.1.1 *see 2* | 2.31 | 186 | 7 *compared to vips-c JPEG*
-ExactImage 0.9.1 *see 3* | 1.39 | 129 | 8.2
-Imlib2 1.4.7 *see 9* | 1.53 | 241 | 9
-FreeImage 3.17 *see 7* | 1.59 | 185 | 9.2
+VIPS C/C++ 8.5, one thread | 0.69 | 31 | 4.3
+VIPS nip2 8.5 | 0.77 | 80 | 4.8
+NetPBM 10.0-15.3 | 0.78 | 74 | 4.9
+Pillow 4.0.0-4 *see 1* | 0.94 | 207 | 5.9
+OpenCV 2.4.9.1 | 1.18 | 215 | 7.4
+ImageMagick 6.9.7-4 | 1.2 | 485 | 7.4
+libgd 2.2.4-2 *see 2* | 2.53 | 186 | 7.9 *compared to vips-c JPEG*
+ExactImage 0.9.1 *see 3* | 1.38 | 127 | 8.6
+Imlib2 1.4.7 *see 9* | 1.43 | 232 | 8.9
 ImageMagick 7.0.2-5 *see 11* | 1.57 | 733 | 9.2 
-ImageScience 1.3.0 *based on FreeImage 3.17, see 7, 8* | 1.81 | 360 | 10.6
-gmic 1.6.2 | 1.9 | 724 | 11.2
-pike 8.0 | 2.28 | 342 | 13.4
-OpenImageIO 1.6.11 *see 10* | 3.07 | 578 | 18.1
+FreeImage 3.17 *see 7* | 1.59 | 185 | 10
+ImageScience 1.3.0 *based on FreeImage 3.17, see 7, 8* | 1.62 | 435 | 10.3
+OpenImageIO 1.6.11 *see 10* | 1.77 | 581 | 11
+gmic 1.7.9 | 1.8 | 727 | 11.3
+pike 8.0 | 2.23 | 329 | 13.9
+imagej 1.51 | 2.97 | 850 | 19
+RMagick 2.16.0 *ImageMagick 6.9.7-4* | 7.91 | 577 | 49
 GEGL 0.3.8 / BABL 0.1.18 *see 4* | 12.4 | 851 | 73
-Octave 4.0 *see 5* | 15.48 | 6155 | 91
+Octave 4.0.3-3 *see 5* | 15.26 | 6157 | 95
 
 ### Notes
 
@@ -58,7 +59,7 @@ factor. The peak memory column was found by sampling RES with `ps`
 using [this 
 script](https://github.com/jcupitt/vips-bench/blob/master/benchmark.sh). 
 I used the systems as packaged for Ubuntu unless otherwise
-indicated. I last ran these tests on 13 September 2016 and used the current
+indicated. I last ran these tests on 21 April 2017 and used the current
 stable version of every package except where otherwise noted. [Tracker was
 disabled](https://wiki.ubuntu.com/Tracker).
 
@@ -73,7 +74,7 @@ will still use a separate write-behind thread.
 This test does a lot of file IO and relatively little processing, which
 flatters libvips.
 
-Some systems, like ImageScience, GEGL and nip2, have relatively long start-up
+Some systems, like ImageScience, ImageJ, GEGL and nip2, have relatively long start-up
 times and this hurts their position in the table.
 
 The VIPS command-line version generates a huge amount of disc traffic which
@@ -613,6 +614,16 @@ kernel = [-1, -1, -1, -1, 16, -1, -1, -1, -1]
 im = im.convolve(3, kernel)
                    
 im.write(ARGV[1])
+```
+
+### ImageJ
+
+```
+makeRectangle(100, 100, 4800, 4800);
+run("Crop");
+run("Size...", "width=4320 height=4271 constrain average interpolation=Bilinear");
+run("Convolve...", "text1=[-1 -1 -1\n-1 16 -1\n-1 -1 -1\n] normalize");
+saveAs("tiff", "tmp/x2.tif");
 ```
 
 ### OpenCV 
