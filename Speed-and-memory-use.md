@@ -36,7 +36,7 @@ ImageScience 1.3.0 *based on FreeImage 3.17, see 7, 8* | 1.62 | 435 | 10.3
 OpenImageIO 1.6.11 *see 10* | 1.77 | 581 | 11
 gmic 1.7.9 | 1.8 | 727 | 11.3
 pike 8.0 | 2.23 | 329 | 13.9
-imagej 1.51 | 2.97 | 850 | 19
+ImageJ 1.51 | 2.97 | 850 | 19
 RMagick 2.16.0 *ImageMagick 6.9.7-4* | 7.91 | 577 | 49
 GEGL 0.3.8 / BABL 0.1.18 *see 4* | 12.4 | 851 | 73
 Octave 4.0.3-3 *see 5* | 15.26 | 6157 | 95
