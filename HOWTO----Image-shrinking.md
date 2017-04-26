@@ -182,4 +182,4 @@ Image savers also all support a `strip` option which will remove all metadata.
 
 libvips supports some of mozjpeg's output options. You can get a smaller
 final image by adjusting these controls. See the documentation for
-[`vips_jpegsave()`](http://jcupitt.github.io/libvips/API/current/libvips-VipsForeignSave.html#vips-jpegsave).
+[`vips_jpegsave()`](http://jcupitt.github.io/libvips/API/current/VipsForeignSave.html#vips-jpegsave).
