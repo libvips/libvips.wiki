@@ -5,7 +5,7 @@ a trivial test, but it does give some idea of the speed and memory behaviour
 of these libraries (and it's also quite fun to compare the code).
 
 See also our main [[Benchmarks]] page for a more complex benchmark and
-timings on a variety of machines. The [[Why is VIPS quick]] page tries to
+timings on a variety of machines. The [[Why is libvips quick]] page tries to
 explain why libvips does well on this test. 
 
 ## Results
