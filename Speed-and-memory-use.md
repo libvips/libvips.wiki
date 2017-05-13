@@ -25,7 +25,7 @@ sips 10.4.4 *see 6* | 0.7 *est.* | 268 | 4.1
 VIPS C/C++ 8.5, one thread | 0.69 | 31 | 4.3
 VIPS nip2 8.5 | 0.77 | 80 | 4.8
 NetPBM 10.0-15.3 | 0.78 | 74 | 4.9
-Pillow 4.0.0-4 *see 1* | 0.94 | 207 | 5.9
+Pillow-SIMD 4.0.0-4 *see 1* | 0.94 | 207 | 5.9
 OpenCV 2.4.9.1 | 1.18 | 215 | 7.4
 ImageMagick 6.9.7-4 | 1.2 | 485 | 7.4
 libgd 2.2.4-2 *see 2* | 2.53 | 186 | 7.9 *compared to vips-c JPEG*
@@ -100,11 +100,10 @@ The VIPS command-line version generates a huge amount of disc traffic which
 makes it unsuitable for certain applications. This is not really considered
 in this table.
 
-1) Pillow uses a high-quality resizing technique based on adaptive
-convolution. This hurts its speed on this test as the other systems here
-are using a simple affine transform plus a bilinear interpolator. I've set
+1) Pillow uses Lanczos. This hurts its speed on this test as the other systems here
+are using a simple bilinear interpolator. I've set
 it to use NEAREST for this benchmark, which is probably closest to what
-everyone else is doing.
+everyone else is doing. Pillow and Pillow-SIMD perform about the same on this benchmark. Pillow is also single-threaded, of course. 
 
 2) libgd and ymagine will not read tiff, so I used jpeg. Their "times slower"
 column is against vips with a jpeg source. A lot of time is therefore being
