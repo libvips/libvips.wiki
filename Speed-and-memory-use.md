@@ -100,10 +100,9 @@ The VIPS command-line version generates a huge amount of disc traffic which
 makes it unsuitable for certain applications. This is not really considered
 in this table.
 
-1) Pillow uses Lanczos. This hurts its speed on this test as the other systems here
-are using a simple bilinear interpolator. I've set
-it to use NEAREST for this benchmark, which is probably closest to what
-everyone else is doing. Pillow and Pillow-SIMD perform about the same on this benchmark. Pillow is also single-threaded, of course. 
+1) I've set
+pillow to use NEAREST for this benchmark, which is probably closest to what
+everyone else is doing. Pillow is single-threaded, so the fairest comparison for raw processing speed would be against vips-1thread. 
 
 2) libgd and ymagine will not read tiff, so I used jpeg. Their "times slower"
 column is against vips with a jpeg source. A lot of time is therefore being
