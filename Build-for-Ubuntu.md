@@ -35,14 +35,18 @@ development, read on.
 
 Get any packages you may have missing:
 
-	sudo apt-get install build-essential  libxml2-dev libfftw3-dev \
+	sudo apt-get install build-essential libxml2-dev libfftw3-dev \
 		libmagickwand-dev libopenexr-dev liborc-0.4-0 \
 		gobject-introspection libgsf-1-dev \
-		libglib2.0-dev 
+		libglib2.0-dev liborc-dev
+
+For the Python bindings, also install these:
+
+    sudo apt-get install python-gi-dev libgirepository1.0-dev
 
 If this fails you probably have an old Ubuntu (pre 14.04) and may need more:
 
-	sudo apt-get install build-essential  libxml2-dev libfftw3-dev  \
+	sudo apt-get install build-essential libxml2-dev libfftw3-dev  \
 		gettext libgtk2.0-dev python-dev liblcms1-dev liboil-dev \
 		libmagickwand-dev libopenexr-dev libcfitsio3-dev \
 		gobject-introspection 
