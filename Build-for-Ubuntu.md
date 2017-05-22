@@ -1,6 +1,34 @@
+## Installing the binary packages
+
 You won't usually need to build on Ubuntu, just use the standard package:
 
-	sudo apt-get install libvips
+    sudo apt-get install libvips
+
+If you also need the `vips` and `vipsthumbnail` command line tools:
+
+    sudo apt-get install libvips-tools
+
+If you need the Python 3.x typelib bindings and overrides (based on gobject-introspection):
+
+    # Python 3 gi library and vips typelib
+    sudo apt-get install python3-gi gir1.2-vips-8.0
+    # download and install typelib "overrides"
+    sudo su
+    wget https://raw.githubusercontent.com/jcupitt/libvips/8.4/python/packages/gi/overrides/Vips.py \
+        -O /usr/lib/python3/dist-packages/gi/overrides/Vips.py
+    exit
+
+Or for Python 2.7:
+
+    # Python 2 gi library and vips typelib
+    sudo apt-get install python-gi gir1.2-vips-8.0
+    # download and install typelib "overrides"
+    sudo su
+    wget https://raw.githubusercontent.com/jcupitt/libvips/8.4/python/packages/gi/overrides/Vips.py \
+        -O /usr/lib/python2.7/dist-packages/gi/overrides/Vips.py
+    exit
+
+## Building from source
 
 If you do need to build yourself, perhaps to get a more recent version or for
 development, read on.
