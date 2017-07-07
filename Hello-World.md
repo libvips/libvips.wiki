@@ -50,6 +50,25 @@ You should see:
 	Hello World!
 	Pixel average of /home/john/pics/fred.jpg is 67.0741
 
+You can compile for Windows with mingw using something like:
+
+```
+i686-w64-mingw32-gcc \
+    -mms-bitfields -march=i686 \
+    -I/home/john/GIT/build-win32/7.32/inst/include \
+    -I/home/john/GIT/build-win32/7.32/inst/include/glib-2.0 \
+    -I/home/john/GIT/build-win32/7.32/inst/lib/glib-2.0/include \
+    myprog.c \
+    -L/home/john/GIT/build-win32/7.32/inst/lib \
+    -lvips -lz -ljpeg -lstdc++ -lxml2 -lfftw3 -lm -lMagickWand -llcms2 \
+    -lopenslide -lcfitsio -lpangoft2-1.0 -ltiff -lpng14 -lexif \
+    -lMagickCore -lpango-1.0 -lfreetype -lfontconfig -lgobject-2.0 \
+    -lgmodule-2.0 -lgthread-2.0 -lglib-2.0 -lintl \
+    -o myprog.exe
+```
+
+You'll need to change it about for MSVC, but the list of libraries might be helpful.
+
 ## libvips Hello World in C++
 
 This program loads an image and finds the average pixel value. 
