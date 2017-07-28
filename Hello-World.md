@@ -50,11 +50,10 @@ You should see:
 	Hello World!
 	Pixel average of /home/john/pics/fred.jpg is 67.0741
 
-You can compile for Windows with mingw using something like:
+You can compile for 32-bit Windows with mingw using something like:
 
 ```
-i686-w64-mingw32-gcc \
-    -mms-bitfields -march=i686 \
+i686-w64-mingw32-gcc -mms-bitfields -march=i686 \
     -I/home/john/GIT/build-win32/7.32/inst/include \
     -I/home/john/GIT/build-win32/7.32/inst/include/glib-2.0 \
     -I/home/john/GIT/build-win32/7.32/inst/lib/glib-2.0/include \
@@ -65,6 +64,12 @@ i686-w64-mingw32-gcc \
     -lMagickCore -lpango-1.0 -lfreetype -lfontconfig -lgobject-2.0 \
     -lgmodule-2.0 -lgthread-2.0 -lglib-2.0 -lintl \
     -o myprog.exe
+```
+
+For 64-bit Windows, try changing the first line to be:
+
+```
+x86_64-w64-mingw32-gcc-win32 -mms-bitfields \
 ```
 
 You'll need to change it about for MSVC, but the list of libraries might be helpful.
