@@ -1,5 +1,6 @@
-OpenEmbedded is the flavour of Linux on gumstix computers. You need to
+OpenEmbedded is a flavour of Linux used on some embedded computers. You need to
 cross-compile for the platform, having built the compiler.
+These notes are very old !
 
 #### Arm Packages for OpenEmbedded
 
