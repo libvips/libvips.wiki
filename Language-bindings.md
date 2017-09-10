@@ -15,6 +15,7 @@ There are partial bindings, which use libvips to implement things like image
 resizing services:
 
 * [sharp (on node.js)](https://www.npmjs.org/package/sharp)
+* [imaginary](https://github.com/h2non/imaginary)
 * [bimg](https://github.com/h2non/bimg)
 * [sharp (on Go)](https://github.com/DAddYE/vips)
 
