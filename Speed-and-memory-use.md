@@ -144,14 +144,12 @@ import pyvips
 
 im = pyvips.Image.new_from_file(sys.argv[1], access='sequential')
 im = im.crop(100, 100, im.width - 200, im.height - 200)
-im = im.similarity(scale = 0.9, 
-                   interpolate = pyvips.Interpolate.new('bilinear'))
+im = im.reduce(1.0 / 0.9, 1.0 / 0.9, kernel='linear')
 mask = pyvips.Image.new_from_array([[-1, -1,  -1], 
                                     [-1,  16, -1], 
                                     [-1, -1,  -1]], scale=8)
 im = im.conv(mask, precision='integer')
 im.write_to_file(sys.argv[2])
-
 ```
 
 ### ruby-vips 
@@ -187,20 +185,16 @@ $im->writeToFile($argv[2]);
 ### lua-vips
 
 ```lua
-#!/usr/bin/luajit
-
 local vips = require("vips")
 
-image = vips.Image.new_from_file(arg[1])
-
+image = vips.Image.new_from_file(arg[1], {access = "sequential"})
 image = image:crop(100, 100, image:width() - 200, image:height() - 200)
-image = image:similarity{scale = 0.9}
+image = image:reduce(1.0 / 0.9, 1.0 / 0.9, {kernel = "linear"})
 mask = vips.Image.new_from_array(
-    {{-1,  -1, -1},
-     {-1,  16, -1},
+    {{-1,  -1, -1}, 
+     {-1,  16, -1}, 
      {-1,  -1, -1}}, 8)
 image = image:conv(mask, {precision = "integer"})
-
 image:write_to_file(arg[2]);
 ```
 
@@ -231,7 +225,7 @@ width=$((width - 200))
 height=$((height - 200))
 
 vips crop $1 t1.v 100 100 $width $height
-vips similarity t1.v t2.v --scale 0.9 --interpolate bilinear
+vips reduce t1.v t2.v 1.111 1.111 --kernel linear
 
 cat > mask.con <<EOF
 3 3 8 0
@@ -257,16 +251,19 @@ main( int argc, char **argv )
         if( VIPS_INIT( argv[0] ) )
                 return( -1 );
 
-        VImage in = VImage::new_from_file( argv[1] );
+        VImage in = VImage::new_from_file( argv[1], 
+		VImage::option()-> set( "access", VIPS_ACCESS_SEQUENTIAL ) );
 
-        VImage mask = VImage::new_matrixv( 3, 3,
+        VImage mask = VImage::new_matrixv( 3, 3, 
                 -1, -1, -1, -1, 16, -1, -1, -1, -1 );
-        mask.set( "scale", 8 );
+	mask.set( "scale", 8 ); 
 
         in.
-                crop( 100, 100, in.width() - 200, in.height() - 200 ).
-                similarity( VImage::option()->set( "scale", 0.9 ) ).
-                conv( mask ).
+                extract_area( 100, 100, in.width() - 200, in.height() - 200 ).
+		reduce( 1.0 / 0.9, 1.0 / 0.9, VImage::option()->
+			set( "kernel", VIPS_KERNEL_LINEAR ) ).
+                conv( mask, VImage::option()->
+			set( "precision", VIPS_PRECISION_INTEGER ) ). 
                 write_to_file( argv[2] );
 
         return( 0 );
@@ -293,7 +290,8 @@ main( int argc, char **argv )
         global = vips_image_new();
         t = (VipsImage **) vips_object_local_array( VIPS_OBJECT( global ), 5 );
 
-        if( !(t[0] = vips_image_new_from_file( argv[1], NULL )) )
+        if( !(t[0] = vips_image_new_from_file( argv[1], 
+		"access", VIPS_ACCESS_SEQUENTIAL, NULL )) )
                 vips_error_exit( NULL );
 
         t[1] = vips_image_new_matrixv( 3, 3, 
@@ -302,10 +300,14 @@ main( int argc, char **argv )
                 -1.0, -1.0, -1.0 );
         vips_image_set_double( t[1], "scale", 8 );
 
-        if( vips_extract_area( t[0], &t[2], 
+        if( vips_crop( t[0], &t[2], 
                 100, 100, t[0]->Xsize - 200, t[0]->Ysize - 200, NULL ) ||
-                vips_similarity( t[2], &t[3], "scale", 0.9, NULL ) ||
-                vips_conv( t[3], &t[4], t[1], NULL ) ||
+		vips_reduce( t[2], &t[3], 1.0 / 0.9, 1.0 / 0.9, 
+			"kernel", VIPS_KERNEL_LINEAR,
+			NULL ) ||
+                vips_conv( t[3], &t[4], t[1], 
+			"precision", VIPS_PRECISION_INTEGER,
+			NULL ) ||
                 vips_image_write_to_file( t[4], argv[2], NULL ) )
                 vips_error_exit( NULL ); 
 
@@ -318,43 +320,23 @@ main( int argc, char **argv )
 ### PIL (and Pillow) 
 
 ```python
-#!/usr/bin/python
-
 import sys
-from PIL import Image, ImageFilter, PILLOW_VERSION
-
-# just to confirm we are getting the right version 
-# print("pillow.py: PILLOW_VERSION =", PILLOW_VERSION)
+from PIL import Image, ImageFilter
 
 im = Image.open(sys.argv[1])
-
-# Crop 100 pixels off all edges.
-im = im.crop((100, 100, im.size[0] - 100, im.size[1] - 100))
-
-# Shrink by 10%
-
-# starting with 2.7, Pillow uses a high-quality convolution-based resize for 
-# BILINEAR ... the other systems in this benchmark are using affine + bilinear,
-# so this is rather unfair. Use NEAREST instead, it gets closest to what
-# everyone else is doing
-im = im.resize((int (im.size[0] * 0.9), int (im.size[1] * 0.9)), Image.NEAREST)
-
-# sharpen
+im = im.crop((100, 100, im.width - 100, im.height - 100))
+im = im.resize((int(im.width * 0.9), int(im.height * 0.9)), Image.BILINEAR)
 filter = ImageFilter.Kernel((3, 3),
-          (-1, -1, -1,
-           -1, 16, -1,
-           -1, -1, -1))
+	      (-1, -1, -1,
+	       -1, 16, -1,
+	       -1, -1, -1))
 im = im.filter(filter)
-
-# write back again
 im.save(sys.argv[2])
 ```
 
 ### Octave 
 
 ```
-#!/usr/bin/octave -qf
-
 pkg load image
 
 im = imread(argv(){1});
@@ -362,10 +344,10 @@ im = im(101:end-100, 101:end-100);        % Crop
 im = imresize(im, 0.9, 'linear');         % Shrink    
 myFilter = [-1 -1 -1
             -1 16 -1
-            -1 -1 -1]; 
+	    -1 -1 -1]; 
 im = conv2(double(im), myFilter);         % Sharpen
 im = max(0, im ./ (max(max(im)) / 255));  % Renormalize
-imwrite(argv(){2}, uint8(im));           % Write back again
+imwrite(uint8(im), argv(){2}); 		  % write back
 ```
 
 ### ImageMagick 
