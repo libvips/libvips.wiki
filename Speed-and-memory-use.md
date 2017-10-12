@@ -14,33 +14,33 @@ explain why libvips does well on this test.
 
 Software | Run time<br/>(secs real) | Memory<br/>(peak RSS MB) | Times slower
 -------- | -------------------- | -------------------- | ------------
-tiffcp -s | 0.14 | 148 | 
-VIPS C/C++ 8.5 | 0.16 | 39 | 1.0
-Python VIPS 8.5 | 0.21 | 45 | 1.3
-VIPS C/C++ 8.5, JPEG images | 0.32 | 51 | 2
-VIPS command-line 8.5 | 0.46 | 32 | 2.9
-ymagine git master 15/12/15 *see 2* | 1.06 | 2.9 | 3.3 *compared to vips-c JPEG*
-GraphicsMagick 1.3.25 | 0.57 | 491 | 3.6
+tiffcp -s | 0.08 | 72 | 
+VIPS C/C++ 8.6 | 0.20 | 59 | 1.0
+VIPS C/C++ 8.5, JPEG images | 0.33 | 56 | 1.6
+Python VIPS 8.5 | 0.39 | 74 | 1.9
+Pillow-SIMD 4.3 *see 1* | 0.40 | 230 | 1.9
+VIPS command-line 8.5 | 0.43 | 42 | 2.1
+GraphicsMagick 1.3.25 | 0.57 | 493 | 2.9
+VIPS C/C++ 8.5, one thread | 0.64 | 38 | 3.1
+ymagine git master 15/12/15 *see 2* | 1.06 | 2.9 | 3.2 *compared to vips-c JPEG*
+NetPBM 10.0-15.3 | 0.82 | 74 | 3.9
 sips 10.4.4 *see 6* | 0.7 *est.* | 268 | 4.1
-VIPS C/C++ 8.5, one thread | 0.69 | 31 | 4.3
-VIPS nip2 8.5 | 0.77 | 80 | 4.8
-NetPBM 10.0-15.3 | 0.78 | 74 | 4.9
-Pillow-SIMD 4.0.0-4 *see 1* | 0.94 | 207 | 5.9
-OpenCV 2.4.9.1 | 1.18 | 215 | 7.4
-ImageMagick 6.9.7-4 | 1.2 | 485 | 7.4
-libgd 2.2.4-2 *see 2* | 2.53 | 186 | 7.9 *compared to vips-c JPEG*
-ExactImage 0.9.1 *see 3* | 1.38 | 127 | 8.6
-Imlib2 1.4.7 *see 9* | 1.43 | 232 | 8.9
+ImageMagick 6.9.7-4 | 0.86 | 485 | 4.1
+RMagick 2.16.0 *ImageMagick 6.9.7-4* | 0.85 | 720 | 4.1
+VIPS nip2 8.5 | 0.89 | 2821 | 4.2
+OpenCV 2.4.9.1 | 1.18 | 215 | 5.5
+ExactImage 0.9.1 *see 3* | 1.47 | 115 | 7
+Imlib2 1.4.7 *see 9* | 1.53 | 220 | 7.3
+FreeImage 3.17 *see 7* | 1.59 | 185 | 7.5
+libgd 2.2.4-2 *see 2* | 2.53 | 186 | 8.3 *compared to vips-c JPEG*
+ImageScience 1.3.0 *based on FreeImage 3.17, see 7, 8* | 1.79 | 435 | 8.5
+OpenImageIO 1.6.17 *see 10* | 1.92 | 847 | 9.1
 ImageMagick 7.0.2-5 *see 11* | 1.57 | 733 | 9.2 
-FreeImage 3.17 *see 7* | 1.59 | 185 | 10
-ImageScience 1.3.0 *based on FreeImage 3.17, see 7, 8* | 1.62 | 435 | 10.3
-OpenImageIO 1.6.11 *see 10* | 1.77 | 581 | 11
-gmic 1.7.9 | 1.8 | 727 | 11.3
-pike 8.0 | 2.23 | 329 | 13.9
-ImageJ 1.51 | 2.97 | 850 | 19
-RMagick 2.16.0 *ImageMagick 6.9.7-4* | 7.91 | 577 | 49
-GEGL 0.3.8 / BABL 0.1.18 *see 4* | 12.4 | 851 | 73
-Octave 4.0.3-3 *see 5* | 15.26 | 6157 | 95
+gmic 1.7.9 | 1.9 | 727 | 9.24
+pike 8.0.388 | 2.23 | 329 | 10.7
+ImageJ 1.51 | 3.08 | 850 | 14.7
+GEGL 0.3.8 / BABL 0.1.18 *see 4* | 11.9 | 676 | 57
+Octave 4.0.3-3 *see 5* | 15.2 | 6146 | 72
 
 ### Graphically 
 
@@ -67,26 +67,25 @@ The benchmarks plus a simple driver program are in a
 for details.
 
 Except where noted, all timings are for a 5,000 by 5,000 pixel 8-bit RGB
-image in uncompressed tiled TIFF format, 128 by 128 pixel tiles. Each test
+image in uncompressed strip TIFF format. Each test
 was run with something like:
 
 	time ./vips.sh tmp/x.tif tmp/x2.tif
 
-On a quiet system with the quickest real time of three runs recorded. There's
+On a quiet system with the quickest real time of five runs recorded. There's
 no attempt to clear the disc cache, so disc speed should not be a
 factor. The peak memory column was found by sampling RES with `ps`
 using [this 
 script](https://github.com/jcupitt/vips-bench/blob/master/benchmark.sh). 
 I used the systems as packaged for Ubuntu unless otherwise
-indicated. I last ran these tests on 21 April 2017 and used the current
+indicated. I last ran these tests on 12 October 2017 and used the current
 stable version of every package except where otherwise noted. [Tracker was
 disabled](https://wiki.ubuntu.com/Tracker).
 
-The benchmark hardware has six hyperthreaded cores, so systems like ymagine,
+The benchmark hardware has six hyperthreaded cores, so systems like Pillow, ymagine,
 OpenCV and ImageScience, which do not thread automatically, are lower in
 the table than they should be. On a single-core machine the table would
-look quite different. When OpenCV3 finally hits Ubuntu it should make a
-big difference. There's a separate entry for libvips with a single worker
+look quite different. There's a separate entry for libvips with a single worker
 thread for comparison, although even running with just a single worker vips
 will still use a separate write-behind thread.
 
@@ -100,9 +99,7 @@ The VIPS command-line version generates a huge amount of disc traffic which
 makes it unsuitable for certain applications. This is not really considered
 in this table.
 
-1) I've set
-pillow to use NEAREST for this benchmark, which is probably closest to what
-everyone else is doing. Pillow is single-threaded, so the fairest comparison for raw processing speed would be against vips-1thread. 
+1) Pillow is single-threaded, so the fairest comparison for raw processing speed would be against vips-1thread. 
 
 2) libgd and ymagine will not read tiff, so I used jpeg. Their "times slower"
 column is against vips with a jpeg source. A lot of time is therefore being
@@ -139,67 +136,51 @@ test the library.
 
 ## Implementations 
 
-### VIPS8 Python 
+### VIPS Python 
 
 ```python
-#!/usr/bin/python
-
 import sys
+import pyvips
 
-from gi.repository import Vips
-
-im = Vips.Image.new_from_file(sys.argv[1])
-
+im = pyvips.Image.new_from_file(sys.argv[1], access='sequential')
 im = im.crop(100, 100, im.width - 200, im.height - 200)
-im = im.similarity(scale = 0.9)
-mask = Vips.Image.new_from_array([[-1, -1,  -1],
-                                  [-1,  16, -1],
-                                  [-1, -1,  -1]], scale = 8)
-im = im.conv(mask)
-
+im = im.similarity(scale = 0.9, 
+                   interpolate = pyvips.Interpolate.new('bilinear'))
+mask = pyvips.Image.new_from_array([[-1, -1,  -1], 
+                                    [-1,  16, -1], 
+                                    [-1, -1,  -1]], scale=8)
+im = im.conv(mask, precision='integer')
 im.write_to_file(sys.argv[2])
+
 ```
 
 ### ruby-vips 
 
 ```ruby
-#!/usr/bin/ruby
-
 require 'vips'
 
 im = Vips::Image.new_from_file ARGV[0]
-
 im = im.crop 100, 100, im.width - 200, im.height - 200
 im = im.similarity scale: 0.9
 mask = Vips::Image.new_from_array [
 	[-1, -1,  -1], 
 	[-1,  16, -1],
 	[-1, -1,  -1]], 8
-im = im.conv mask, precision: :integer
-
+im = im.conv mask, precision: "integer"
 im.write_to_file ARGV[1]
 ```
 
 ### php-vips 
 
 ```php
-#!/usr/bin/env php
-<?php
-
-require __DIR__ . '/vendor/autoload.php';
-
-use Jcupitt\Vips;
-
-$im = Vips\Image::newFromFile($argv[1]);
-
+$im = Vips\Image::newFromFile($argv[1], ["access" => "sequential"]);
 $im = $im->crop(100, 100, $im->width - 200, $im->height - 200);
-$im = $im->similarity(["scale" => 0.9]);
+$im = $im->reduce(1.0 / 0.9, 1.0 / 0.9, ["kernel" => "linear"]);
 $mask = Vips\Image::newFromArray(
-                  [[-1,  -1, -1],
-                   [-1,  16, -1],
-                   [-1,  -1, -1]], 8);
-$im = $im->conv($mask);
-
+		  [[-1,  -1, -1], 
+		   [-1,  16, -1], 
+		   [-1,  -1, -1]], 8);
+$im = $im->conv($mask, ["precision" => "integer"]);
 $im->writeToFile($argv[2]);
 ```
 
