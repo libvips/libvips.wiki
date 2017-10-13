@@ -2,7 +2,7 @@
 
 You won't usually need to build on Ubuntu, just use the standard package:
 
-    sudo apt-get install libvips
+    sudo apt-get install libvips libvips-dev
 
 If you also need the `vips` and `vipsthumbnail` command line tools:
 
