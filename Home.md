@@ -1,12 +1,11 @@
 ## Building and installing
 
-We have pages running through [[Build for Windows]], [[Build for macOS]],
-[[Build for OpenEmbedded]], [[Build for Ubuntu]], [[Build for Cygwin]].
+We have pages running through [[Build for Ubuntu]], [[Build for macOS]], [[Build for Windows]], [[Build for Cygwin]].
+
+The [[Hello World]] page has some sample code you can use to test builds.
 
 The [[Debugging]] page gives sample build lines for helgrind, valgrind,
 threadsanitizer and so on.
-
-The [[Hello World]] page has some sample code you can use to test builds. 
 
 ## Technical background
 
