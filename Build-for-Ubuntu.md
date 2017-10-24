@@ -35,7 +35,7 @@ development, read on.
 
 Get any packages you may have missing:
 
-	sudo apt-get install build-essential libxml2-dev libfftw3-dev \
+	sudo apt-get install git build-essential libxml2-dev libfftw3-dev \
 		libmagickwand-dev libopenexr-dev liborc-0.4-0 \
 		gobject-introspection libgsf-1-dev \
 		libglib2.0-dev liborc-0.4-dev
@@ -51,18 +51,17 @@ If this fails you probably have an old Ubuntu (pre 14.04) and may need more:
 		libmagickwand-dev libopenexr-dev libcfitsio3-dev \
 		gobject-introspection 
 
-Get the latest [tarball](https://github.com/jcupitt/libvips/releases),
-unpack it, ./configure make install and you're done!
-
 For a full build from the git sources, you need more packages:
 
 	sudo apt-get install automake libtool swig gtk-doc-tools 
 
 now you can build vips:
 
-	./autogen.sh
-	make
-	sudo make install
+    git clone https://github.com/jcupitt/libvips.git
+    cd libvips
+    ./autogen.sh
+    make
+    sudo make install
 
 Now you need to set up your environment or the things in `/usr/local`
 won't be found This can be added to the end of your `.bashrc` in your home area:
