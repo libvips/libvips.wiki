@@ -1,12 +1,12 @@
 ## Installing the binary packages
 
-You won't usually need to build on Ubuntu, just use the standard package:
+You won't usually need to build VIPS from source on Ubuntu, just install the standard packages:
 
-    sudo apt-get install libvips libvips-dev
+    sudo apt install libvips libvips-dev
 
 If you also need the `vips` and `vipsthumbnail` command line tools:
 
-    sudo apt-get install libvips-tools
+    sudo apt install libvips-tools
 
 If you need the Python 3.x typelib bindings and overrides (based on gobject-introspection):
 
@@ -30,7 +30,7 @@ Or for Python 2.7:
 
 ## Building from source
 
-If you do need to build yourself, perhaps to get a more recent version or for
+If you do need/want to build from source yourself, perhaps to get a more recent version or for
 development, read on.
 
 Get any packages you may have missing:
@@ -64,7 +64,7 @@ now you can build vips:
     sudo make install
 
 Now you need to set up your environment or the things in `/usr/local`
-won't be found This can be added to the end of your `.bashrc` in your home area:
+won't be found. This can be added to the end of your `.bashrc` in your home area:
 
 	export VIPSHOME=/usr/local
 	export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$VIPSHOME/lib
