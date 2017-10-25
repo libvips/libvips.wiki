@@ -1,12 +1,11 @@
-This page has code for some minimal programs in VIPS and nip. They don't do
-anything useful, but they are handy for checking that your install is working.
+This page has code for some minimal programs in VIPS and nip. They don't do anything particularly useful, but they are handy for checking that your install is working and getting used to the build environment.
 
 ## libvips Hello World in C
 
 ```C
 /* compile with
  *
- * gcc -Wall hello8.c `pkg-config vips --cflags --libs`
+ * gcc -Wall vipsavg.c `pkg-config vips --cflags --libs`
  */
 
 #include <stdio.h>
@@ -39,11 +38,11 @@ main (int argc, char **argv)
 
 Compile this program on Linux or OS X with:
 
-	gcc -Wall try5.c `pkg-config vips --cflags --libs`
+	gcc -Wall vipsavg.c -o vipsavg `pkg-config vips --cflags --libs`
 
 And run with:
 
-	./a.out ~/pics/fred.jpg
+	./vipsavg ~/pics/fred.jpg
 
 You should see:
 
