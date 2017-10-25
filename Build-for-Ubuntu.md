@@ -1,6 +1,6 @@
-## Installing the binary packages
+## Installing the maintained ubuntu/debian binary packages
 
-You won't usually need to build VIPS from source on Ubuntu, just install the standard packages:
+You won't usually need to build VIPS from source on Ubuntu, just install the standard packages (and you won't need to add environment lines to your .bashrc either!):
 
     sudo apt install libvips libvips-dev
 
@@ -77,4 +77,4 @@ To build nip2 from a fresh install of Ubuntu you typically need:
 
 	sudo apt-get install gtk+-dev flex bison
 
-*tested on Ubuntu 10.04/10 and 11.04, 12.10, 14.04 15.x 16.04*, 17.04
+*tested on Ubuntu 10.04/10 and 11.04, 12.10, 14.04 15.x 16.04*, 17.04, 17.10
