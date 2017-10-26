@@ -14,6 +14,9 @@ fast and documented.
 
 A somewhat Darktable-like RAW processor and photo editor.
 
+### [AWSlabs serverless image resizing](https://github.com/awslabs/serverless-image-resizing)
+
+
 ### [IIPImage](http://iipimage.sourceforge.net), [OpenSlide](http://openslide.org/), [OpenSeadragon](https://openseadragon.github.io/)
 
 All suggest using vips to make image pyramids. 
