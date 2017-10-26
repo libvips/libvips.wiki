@@ -10,7 +10,7 @@ The official libvips GUI. A very eccentric combination of a spreadsheet and
 a photo editor. Based on vips7 and gtk2 it needs updating, but is complete,
 fast and documented.
 
-## [MediaWiki](https://www.mediawiki.org/wiki/Extension:VipsScaler)
+### [MediaWiki](https://www.mediawiki.org/wiki/Extension:VipsScaler) in its VipsScaler extension
 
 ### [PhotoFlow](https://github.com/aferrero2707/PhotoFlow)
 
