@@ -19,7 +19,8 @@ code](https://github.com/jcupitt/libvips/blob/master/libvips/deprecated/im_bench
 This thing was originally processing images off a remote server over a 100
 MBit network. No attempt was made to make it quick (there was no point);
 you could make `im_benchmark()` a lot faster very easily if that was your aim.
-Interesting things to learn from these include the fact that a slightly slower CPU with more cores is better (also less complex to keep cool!) for example the i7 6700K overclocked is slower than the 6 core 3930K. Also that Hyperthreading is not very useful for compute-intensive tasks such as this.
+
+Interesting things to learn from these include the fact that a slightly slower CPU with more cores is better (also less complex to keep cool!) -- for example the i7 6700K is slower than the 6 core 3930K. Also that Hyperthreading is not very useful for float-intensive tasks such as this.
 
 After building and installing vips, try:
 
@@ -37,27 +38,27 @@ E5-2695V3 dual  | 2.3 | 28 (56 ht) | 0.56 | 10.4 x
 i7-3930K | 3.2 | 6 (12 ht) | 0.79 | 5.9 x
 dual E5649 6core | 2.5 | 12 (24 ht) | 0.80  | 10.8 x
 E5-1650 | 3.2 | 6 (12 ht) | 0.87 | 5.94 x
-i7 6700K  | 4.5 | 4 (8 ht) | 0.99  | 3.6 x
+i7 6700K  | 3.2 | 4 (8 ht) | 0.89  | 3.3 x
 Xeon X5560 | 2.8 | 8 (16 ht) | 1.08  | 13 x
 Itanium2 | ? | 64 | 1.1 (est.) | 39.4 x
-Intel i7 MacBook Pro | 2.6 | 4 (8HT) | 1.31 | 3.67
+Intel i7 MacBook Pro | 2.6 | 4 (8HT) | 1.31 | 3.7 x
 i5-3470S (iMac 27") | 2.9 | 4 | 1.47 | 3.1 x
-Xeon E5402 (64 bit) | 2.0 | 8 | 1.88 | 7.34 x
-Opteron 8220 (64 bit) | 3.0 | 8 | 1.96 | 7.63 x
+Xeon E5402 (64 bit) | 2.0 | 8 | 1.88 | 7.3 x
+Opteron 8220 (64 bit) | 3.0 | 8 | 1.96 | 7.6 x
 Phenom II X6 | 3.2 | 6 | 2.39 | 4 x
-i7-3540m laptop (64b) | 3.0 | 2 (4ht) | 2.58 | 2.24 x
+i7-3540m laptop (64b) | 3.0 | 2 (4ht) | 2.58 | 2.2 x
 Dual quad-core intel (64 bit) | 3.0 | 8 | 2.8 | 7 x
-i5-3210M | 2.5 | 2 (4 ht) | 3.51 | 1.83 x
-Core 2 Extreme Quad (32 bit) | 2.66  | 4 | 3.69 | 3.78 x
-i5-5200U | 2.20 | 2 (4 ht) | 3.75 | 1.85 x
+i5-3210M | 2.5 | 2 (4 ht) | 3.51 | 1.8 x
+Core 2 Extreme Quad (32 bit) | 2.66  | 4 | 3.69 | 3.8 x
+i5-5200U | 2.20 | 2 (4 ht) | 3.75 | 1.9 x
 Opteron 850 (HP server) | 2.4  | 4 | 4.25 | 3.7 x
-Core 2 Duo (MacBook) | 2.26 | 2 | 5.81 | 1.85 x
+Core 2 Duo (MacBook) | 2.26 | 2 | 5.81 | 1.9 x
 Opteron 254 (HP workstation) | 2.7  | 2 | 6.14 | 1.9 x
 P4 Xeon (64 bit) | 3.6 | 2 (4 ht) | 7 | 2.4 x
 Core Duo (iMac) | 2.0  | 2 | 11.5 | 1.85 x
 ARM A15 [Exynos 5 Chromebook](http://en.wikipedia.org/wiki/Exynos_%28system_on_chip%29) | 1.7 | 2 | 12.6 | 1.7 x
 P4 Xeon (32 bit) | 3.0  | 2 (4 ht) | 19.7 | 1.6 x
-ARM Exynos 5420 (-O0)| 1.8-9 or 1.3 | 8 (4 big + 4 little) | 21.31 | 2.23x
+ARM Exynos 5420 (-O0)| 1.8-9 or 1.3 | 8 (4 big + 4 little) | 21.31 | 2.2x
 ARM A7 quad core Raspberry Pi 2 B (32 bit) | 1 | 4 | 21.6 | 3.9 x
 PM (HP laptop) | 1.8  | 1 | 31.8 | --
 P4 (Dell desktop) | 2.4  | 1 | 36.6 | --
@@ -72,6 +73,35 @@ rather than just one. When we say CPUs - these days that really means "cores".
 The results we've collected. Please paste more here.
 
 For each one we've noted `uname -a`, `gcc --version` and `vips --version`.
+
+### i7-6700, 3.2 GHz
+
+```
+$ ./benchmarkn.sh 
+Linux yingna 4.13.0-25-generic #29-Ubuntu SMP Mon Jan 8 21:14:41 UTC 2018 x86_64 x86_64 x86_64 GNU/Linux
+gcc (Ubuntu 7.2.0-8ubuntu3) 7.2.0
+Copyright (C) 2017 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+vips-8.7.0-Fri Jan  5 16:29:51 UTC 2018
+building test image ...
+tile=13
+test image is 3770 by 5746 pixels
+max cpus = 8
+starting benchmark ...
+/usr/bin/time -f %e vips --vips-concurrency=xx im_benchmarkn temp.v temp2.v 1
+reported real-time is best of three runs
+cpus real-time
+1 2.90
+2 1.53
+3 1.16
+4 0.89
+5 0.95
+6 0.84
+7 0.93
+8 0.91
+```
 
 ### i7-3930K, 3.20 GHz 
 
