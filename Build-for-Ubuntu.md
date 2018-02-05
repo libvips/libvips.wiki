@@ -75,7 +75,13 @@ won't be found. This can be added to the end of your `.bashrc` in your home area
 
 To build nip2 from a fresh install of Ubuntu you typically need:
 
-	sudo apt-get install gtk+-dev flex bison
+	sudo apt-get install gtk+-2.0dev flex bison
+        git clone https://github.com/jcupitt/nip2.git
+        cd nip2
+        ./autogen.sh
+        ./configure
+        make
+        sudo make install
 
 Note that if you build libVips from source - the nip2 debian package may not work well with it (so build nip from src or use both as packages)
 
