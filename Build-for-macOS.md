@@ -9,13 +9,12 @@ on jhbuild that automates the whole process. Check the README.
 
 VIPS is on [homebrew](https://brew.sh/). Install homebrew and type:
 
-    $ brew tap homebrew/science
     $ brew install vips
 
 To verify your vips install, try:
 
-    $ vips --version
-    vips-7.32.1-Mon May 20 10:01:38 BST 2013
+    $ vips --version$ vips --version
+    vips-8.6.3-Thu Mar  8 15:18:35 UTC 2018
 
 This is a good way to get libvips on your system, not so great for nip2.
 
