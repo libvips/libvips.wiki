@@ -13,7 +13,7 @@ VIPS is on [homebrew](https://brew.sh/). Install homebrew and type:
 
 To verify your vips install, try:
 
-    $ vips --version$ vips --version
+    $ vips --version
     vips-8.6.3-Thu Mar  8 15:18:35 UTC 2018
 
 This is a good way to get libvips on your system, not so great for nip2.
