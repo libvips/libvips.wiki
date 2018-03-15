@@ -34,8 +34,9 @@ And see results for your system.
 
 Processor | Clock (GHz) | Cores | Real Time (s) | Speedup
 --------- | ----------- | ----- | ---------------- | -------
+E5-2630 dual| 2.4 | 2x8 (32ht)| 0.44 |  8.4 x|
 E5-2695V3 dual  | 2.3 | 28 (56 ht) | 0.56 | 10.4 x
-i7-6700K| 4.4 | 4 (8ht)| 0.7 |  4 x|
+i7-6700K| 4.4 | 4 (8 ht)| 0.7 |  4 x|
 i7-3930K | 3.2 | 6 (12 ht) | 0.79 | 5.9 x
 dual E5649 6core | 2.5 | 12 (24 ht) | 0.80  | 10.8 x
 E5-1650 | 3.2 | 6 (12 ht) | 0.87 | 5.94 x
