@@ -75,7 +75,7 @@ won't be found. This can be added to the end of your `.bashrc` in your home area
 
 To build nip2 from a fresh install of Ubuntu you typically need:
 
-	sudo apt-get install gtk+-2.0dev flex bison
+	sudo apt-get install libgtk2.0-dev flex bison
         git clone https://github.com/jcupitt/nip2.git
         cd nip2
         ./autogen.sh
