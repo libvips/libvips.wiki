@@ -13,6 +13,7 @@ Results
 ### E5-1650 @ 3.20GHz (HP workstation), Ubuntu 16.04
 
 <center>
+
 | Software                                               | Run time (secs real) | Memory (peak RSS MB) | Times slower                  |
 |--------------------------------------------------------|----------------------|----------------------|-------------------------------|
 | tiffcp -s                                              | 0.19                 | 148                  |                               |
