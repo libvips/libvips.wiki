@@ -1,6 +1,6 @@
 ## Building and installing
 
-We have pages running through [[Build for Ubuntu]], [[Build for macOS]], [[Build for Windows]], [[Build for Cygwin]].
+We have pages running through [[Build for Ubuntu]], [Build for Debian](https://renchap.com/blog/post/building_recent_libvips_on_debian/), [[Build for macOS]], [[Build for Windows]], [[Build for Cygwin]].
 
 The [[Hello World]] page has some sample code you can use to test builds.
 
@@ -23,4 +23,3 @@ processing systems and compares the run time and memory use in each case.
 
 The [[Benchmarks]] page lists timings for the standard libvips benchmark
 on a variety of machines, from Chromebooks to supercomputers.
-
