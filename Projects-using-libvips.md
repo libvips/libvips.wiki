@@ -1,7 +1,7 @@
 This page tries to list projects other than language bindings which make
 use of libvips. Please add more.
 
-The [[Language bidings]] page
+The [[Language bindings]] page
 lists projects whose aim is to make libvips useable from various languages.
 
 ### [nip2](https://github.com/jcupitt/nip2)
@@ -35,6 +35,10 @@ A content-based retrieval package, uses VIPS.
 
 Simple and fast HTTP microservice for image resizing and format conversion
 
+### [imagesweserv](https://github.com/andrieslouw/imagesweserv)
+
+Source code of images.weserv.nl, to be used on your own server(s). 
+
 ### Lots of EU projects
 
 libvips has been used as the image-processing engine
@@ -43,6 +47,6 @@ of a lot of EU-funded research projects, including
 [MARC](http://www.ecs.soton.ac.uk/~km/projs/marc),
 [VISEUM](http://www.ecs.soton.ac.uk/~km/projs/viseum),
 [ACOHIR](http://www.ecs.soton.ac.uk/~km/projs/acohir),
-[CRISATEL](http://www.crisatel.jussieu.fr CRISATEL),
+[CRISATEL](http://www.crisatel.jussieu.fr),
 [ARTISTE](http://www.ecs.soton.ac.uk/~km/projs/artiste) and
 [MUSA](http://www.ecs.soton.ac.uk/~km/projs/vasari/musa.html).
