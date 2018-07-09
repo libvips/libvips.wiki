@@ -26,4 +26,4 @@ There are libvips plugins for various generic image resizers:
 
 * [carrierwave-vips](https://github.com/eltiare/carrierwave-vips)
 * [mediawiki](http://www.mediawiki.org/wiki/Extension:VipsScaler)
-
+* [image_processing](https://github.com/janko-m/image_processing)
