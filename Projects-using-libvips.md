@@ -37,7 +37,11 @@ Simple and fast HTTP microservice for image resizing and format conversion
 
 ### [imagesweserv](https://github.com/andrieslouw/imagesweserv)
 
-Source code of images.weserv.nl, to be used on your own server(s). 
+Source code of images.weserv.nl, to be used on your own server(s).
+
+### [imgproxy](https://github.com/DarthSim/imgproxy)
+
+Fast and secure standalone server for resizing and converting remote images
 
 ### Lots of EU projects
 
