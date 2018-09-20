@@ -1,4 +1,4 @@
-libvips comes with four bindings:
+libvips comes with three bindings:
 
 * [C](https://jcupitt.github.io/libvips/API/current/using-from-c.html)
 * [C++](https://jcupitt.github.io/libvips/API/current/using-from-cpp.html)
