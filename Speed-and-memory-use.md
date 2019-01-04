@@ -47,7 +47,7 @@ Octave 4.0.3-3 *see 5* | 15.2 | 6146 | 72
 ![](images/Speed_mem.png)
 
 This graph was made by running `ps` very quickly and piping the output to [a
-simple script](https://github.com/jcupitt/vips-bench/blob/master/parse-ps.rb)
+simple script](https://github.com/libvips/vips-bench/blob/master/parse-ps.rb)
 that calculated total RSS for all processes associated with a task.
 
 ![](images/Memtrace.png)
@@ -63,7 +63,7 @@ some more detail on how this was made.
 ### Notes
 
 The benchmarks plus a simple driver program are in a 
-[github repository](https://github.com/jcupitt/vips-bench). See the README
+[github repository](https://github.com/libvips/vips-bench). See the README
 for details.
 
 Except where noted, all timings are for a 5,000 by 5,000 pixel 8-bit RGB
@@ -76,7 +76,7 @@ On a quiet system with the quickest real time of five runs recorded. There's
 no attempt to clear the disc cache, so disc speed should not be a
 factor. The peak memory column was found by sampling RES with `ps`
 using [this 
-script](https://github.com/jcupitt/vips-bench/blob/master/benchmark.sh). 
+script](https://github.com/libvips/vips-bench/blob/master/benchmark.sh). 
 I used the systems as packaged for Ubuntu unless otherwise
 indicated. I last ran these tests on 12 October 2017 and used the current
 stable version of every package except where otherwise noted. [Tracker was
