@@ -1,4 +1,4 @@
-VIPS has its roots in the early days of Image Processing C libraries. It used ideas from software from 1987/8 and was seriously developed since the VASARI projhect started in July 1989.
+VIPS has its roots in the early days of Image Processing C libraries. It started with ideas from my PhD software from 1986 onwards and was seriously developed since the VASARI project started in July 1989 and creative programming by John Cupitt.
 
 I found an old guidelines document I wrote in 1990 which had the following tips we were guided by:
 > avoid floating point arithmetic, eg by scaling: (1024 * value)/1024
