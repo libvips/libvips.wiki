@@ -16,6 +16,10 @@ shrinking with libvips.
 
 [[Projects using libvips]] lists related projects. 
 
+## VIPS History
+
+[[VIPS History]] - some interesting background on its 30 years of development
+
 ## Benchmarks
 
 The [[Speed and memory use]] page implements the same task in a range of image
