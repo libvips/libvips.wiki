@@ -54,10 +54,11 @@ If this fails you probably have an old Ubuntu (pre 14.04) and may need more:
 For a full build from the git sources, you need more packages:
 
 	sudo apt-get install automake libtool swig gtk-doc-tools 
+Optionally: libopenslide-dev libmatio-dev libgif-dev libwebp-dev
 
 now you can build vips:
 
-    git clone https://github.com/jcupitt/libvips.git
+    git clone https://github.com/libvips/libvips.git
     cd libvips
     ./autogen.sh
     make
