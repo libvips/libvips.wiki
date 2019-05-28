@@ -22,3 +22,5 @@ We eventually wrote our first paper on VIPS: Cupitt, J. and Martinez, K. (1996) 
 More details are available on [Wikipedia](https://en.wikipedia.org/wiki/VIPS_(software))
 
 Here is an ancient promo video we made with SUN on [Youtube](https://youtu.be/agCDd9oOPgE?t=9)
+
+We were fortunate enough to be funded continuously by EU-research programmes which covered imaging, image printing, search and retrieval, 3D imaging and retrieval and Web-viewing. This continuous funding was allowed libVIPS to evolve to its current level.
