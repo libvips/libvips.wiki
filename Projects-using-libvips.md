@@ -53,4 +53,5 @@ of a lot of EU-funded research projects, including
 [ACOHIR](http://www.ecs.soton.ac.uk/~km/projs/acohir),
 [CRISATEL](http://www.crisatel.jussieu.fr),
 [ARTISTE](http://www.ecs.soton.ac.uk/~km/projs/artiste) and
-[MUSA](http://www.ecs.soton.ac.uk/~km/projs/vasari/musa.html).
+[MUSA](http://www.ecs.soton.ac.uk/~km/projs/vasari/musa.html)
+SCULPTEUR, eCHASE, ARCOMEM.
