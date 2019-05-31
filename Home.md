@@ -8,6 +8,7 @@ The [[Debugging]] page gives sample build lines for helgrind, valgrind,
 threadsanitizer and so on.
 
 ## Technical background
+[[vips terminology]]
 
 The [[HOWTO----Image-shrinking]] page runs through best practice for image
 shrinking with libvips.
