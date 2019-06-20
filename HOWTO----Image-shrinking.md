@@ -64,6 +64,12 @@ You can also make images from simple memory arrays; useful
 if you've used some other library to decode the image. See
 [`vips_image_new_from_memory()`](http://jcupitt.github.io/libvips/API/current/libvips-VipsImage.html#vips-image-new-from-memory).
 
+## Streaming
+
+libvips supports streaming -- instead of performing operations as a set of separate steps, images can be streamed through a pipeline of operations in a series of small regions. This lets all stages run in parallel, including load and save, and can give a good drop in runtime, as well as a significant improvement in processing speed.
+
+Use the `access: sequential` option to `vips_image_new_from_file()`.
+
 ## Linear light
 
 If you mix two image samples, it's like mixing two sources of light. Or
@@ -171,6 +177,8 @@ Some images will have orientation tags giving the camera
 angle when the photo was taken. You can save transmitting
 this metadata by baking the orientation into the image, see
 [`vips_autorot()`](http://jcupitt.github.io/libvips/API/current/libvips-conversion.html#vips-autorot).
+
+If you are streaming the source image, you will need to copy the thumbnail to a memory buffer before rotating it.
 
 ## Delete metadata
 
