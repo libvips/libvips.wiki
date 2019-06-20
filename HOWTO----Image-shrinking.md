@@ -93,7 +93,7 @@ immediately after loading the image. If there's an attached ICC profile, use
 [`vips_icc_import()`](http://jcupitt.github.io/libvips/API/current/libvips-colour.html#vips-icc-import)
 to import the image to XYZ PCS. If there's no profile, use
 [`vips_colourspace()`](http://jcupitt.github.io/libvips/API/current/libvips-colour.html#vips-colourspace)
-to transform the image to CIEXYZ.
+to transform the image to CIEXYZ. The `--linear` flag to `vipsthumbnail` enables this.
 
 ## Processing colourspace
 
