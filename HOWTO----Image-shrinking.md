@@ -53,8 +53,8 @@ if you can. `vipsthumbnail` does shrink-on-load for the following formats:
   it's best to extract a layer 2x larger than the target and do a further
   shrink with something else.
 
-  `vipsthumbnail` does not currently try to do anything clever with these
-  openslide or TIFF images, it probably should.
+* HEIC embeds a thumbnail, and the thumbnail is a good representation of the 
+  image (unlike the EXIF thumbnail in JPEG). Use that if you can.
 
 libvips supports file and memory input. See
 [`vips_image_new_from_file()`](http://jcupitt.github.io/libvips/API/current/libvips-VipsImage.html#vips-image-new-from-file)
