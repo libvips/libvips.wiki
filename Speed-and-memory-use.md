@@ -10,7 +10,7 @@ explain why libvips does well on this test.
 
 ## Results
 
-### 17-6700 @ 3.4GHz (HP workstation), Ubuntu 18.10
+### i7-6700 @ 3.4GHz (HP workstation), Ubuntu 18.10
 
 Software | Run time<br/>(secs real) | Memory<br/>(peak RSS MB) | Times slower
 -------- | -------------------- | -------------------- | ------------
