@@ -88,7 +88,7 @@ ymagine, OpenCV and ImageScience, which do not thread automatically, are
 lower in the table than they should be. On a single-core machine the table
 would look quite different. There's a separate entry for libvips with a
 single worker thread for comparison, although even when running with just
-a single worker vips will still use a separate write-behind thread.
+a single worker libvips will still use a separate write-behind thread.
 
 This test does a lot of file IO and relatively little processing, which
 flatters libvips.
@@ -96,7 +96,7 @@ flatters libvips.
 Some systems, like ImageScience, ImageJ, GEGL and nip2, have relatively
 long start-up times and this hurts their position in the table.
 
-The VIPS command-line version generates a huge amount of disc traffic which
+The libvips command-line version generates a huge amount of disc traffic which
 makes it unsuitable for certain applications. This is not really considered
 in this table.
 
@@ -104,7 +104,7 @@ in this table.
 speed would be against vips-1thread.
 
 2) libgd and ymagine will not read tiff, so I used jpeg. Their "times slower"
-column is against vips with a jpeg source. A lot of time is therefore being
+column is against libvips with a jpeg source. A lot of time is therefore being
 spent in libjpeg, which is slightly unfair to libvips.
 
 3) ExactImage will not read tiled tiff, so the benchmark uses a strip tiff
