@@ -12,7 +12,7 @@ The [libvips](/libvips "wikilink") page has a bullet-point overview of the featu
 -   Various [Hello World](/Hello_World "wikilink") programs
 -   [gtkdisp](http://www.vips.ecs.soton.ac.uk/supported/7.16), a tiny demo program that displays a VIPS image pipeline in a window.
 -   [The vips blog](http://libvips.blogspot.com/) has posts about using vips and the development of the system.
--   <https://github.com/jcupitt/libvips> and <https://github.com/jcupitt/nip2> : All of the sourcecode, and the build systems.
+-   <https://github.com/libvips/libvips> and <https://github.com/jcupitt/nip2> : All of the sourcecode, and the build systems.
 
 nip2 documentation
 ------------------
