@@ -1,4 +1,4 @@
-VIPS has its roots in the early days of Image Processing C libraries. It started with ideas from my PhD software from 1986 onwards and was seriously developed since the [VASARI](http://www.southampton.ac.uk/~km2/projs/vasari/) project started in July 1989 and creative programming by John Cupitt.
+VIPS has its roots in the early days of Image Processing C libraries. It started with ideas from Kirk's PhD software from 1986 onwards and was seriously developed since the [VASARI](http://www.southampton.ac.uk/~km2/projs/vasari/) project started in July 1989 and creative programming by John Cupitt.
 
 I found an old guidelines document I wrote in 1990 which had the following tips we were guided by:
 >avoid floating point arithmetic, eg by scaling: (1024 * value)/1024
@@ -23,4 +23,4 @@ More details are available on [Wikipedia](https://en.wikipedia.org/wiki/VIPS_(so
 
 Here is an ancient promo video we made with SUN on [Youtube](https://youtu.be/agCDd9oOPgE?t=9)
 
-We were fortunate enough to be funded continuously by EU-research programmes which covered imaging, image printing, search and retrieval, 3D imaging and retrieval and Web-viewing. This continuous funding was allowed libVIPS to evolve to its current level.
+We were fortunate enough to be funded continuously by EU-research programmes which covered imaging, image printing, search and retrieval, 3D imaging and retrieval and Web-viewing. This continuous funding allowed libVIPS to evolve. The open source community has since helped with stability and features to bring it to its current level.
