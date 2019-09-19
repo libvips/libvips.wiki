@@ -8,7 +8,7 @@ libvips documentation
 
 The [libvips](/libvips "wikilink") page has a bullet-point overview of the features. We have the following detailed guides:
 
--   [API documentation](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/index.html)
+-   [API documentation](https://libvips.github.io/libvips/API/current/)
 -   Various [Hello World](/Hello_World "wikilink") programs
 -   [gtkdisp](http://www.vips.ecs.soton.ac.uk/supported/7.16), a tiny demo program that displays a VIPS image pipeline in a window.
 -   [The vips blog](http://libvips.blogspot.com/) has posts about using vips and the development of the system.
