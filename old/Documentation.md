@@ -19,7 +19,7 @@ nip2 documentation
 
 ### nip2 quickstart
 
-Here are some quick guides to introduce [nip2](/nip2 "wikilink"). These guides are part of the nip2 manual: click `Help` `/` `Contents` to view the guide while using the program.
+Here are some quick guides to introduce [https://github.com/libvips/nip2](/nip2 "wikilink"). These guides are part of the nip2 manual: click `Help` `/` `Contents` to view the guide while using the program.
 
 [Quick interface tour](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/nipguide/nipguidese1.html) : Runs quickly though some easy stuff to show how the interface works.
 
