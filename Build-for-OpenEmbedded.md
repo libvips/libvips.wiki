@@ -1,6 +1,6 @@
 OpenEmbedded is a flavour of Linux used on some embedded computers. You need to
 cross-compile for the platform, having built the compiler.
-These notes are very old !
+_**These notes are very old !**_
 
 #### Arm Packages for OpenEmbedded
 
