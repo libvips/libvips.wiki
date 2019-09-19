@@ -6,7 +6,7 @@ permalink: /Python/
 Introduction
 ------------
 
-VIPS has two Python interfaces. There's an older vips7 interface which is now deprecated, and a fancy new one based on [pygobject](https://wiki.gnome.org/action/show/Projects/PyGObject?action=show). It works with python2.7 and python3.4 (and probably others) on Linux, OS X and Windows. There's a [section in the libvips manual](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/using-from-python.html) about it, with notes on installing and running it.
+VIPS has two Python interfaces. There's an older vips7 interface which is now deprecated, and a fancy new one based on [pygobject](https://wiki.gnome.org/action/show/Projects/PyGObject?action=show). It works with python2.7 and python3.4 (and probably others) on Linux, OS X and Windows. There's a [section in the libvips manual](https://libvips.github.io/libvips/install.html) about it, with notes on installing and running it.
 
 The usual Python imaging library is [PIL](http://www.pythonware.com/products/pil/). See the [Speed and Memory Use](http://www.vips.ecs.soton.ac.uk/index.php?title=Speed_and_Memory_Use) page for details, but on that benchmark at least, VIPS is 5 times faster and needs only 10% of the memory to run.
 
