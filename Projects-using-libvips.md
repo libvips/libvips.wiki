@@ -43,10 +43,8 @@ Source code of images.weserv.nl, to be used on your own server(s).
 
 Fast and secure standalone server for resizing and converting remote images
 
-### Lots of EU projects
+### Lots of EU projects we were involved in - which helped to grow VIPS
 
-libvips has been used as the image-processing engine
-of a lot of EU-funded research projects, including
 [VASARI](http://www.ecs.soton.ac.uk/~km/projs/vasari),
 [MARC](http://www.ecs.soton.ac.uk/~km/projs/marc),
 [VISEUM](http://www.ecs.soton.ac.uk/~km/projs/viseum),
@@ -54,4 +52,5 @@ of a lot of EU-funded research projects, including
 [CRISATEL](http://www.crisatel.jussieu.fr),
 [ARTISTE](http://www.ecs.soton.ac.uk/~km/projs/artiste) and
 [MUSA](http://www.ecs.soton.ac.uk/~km/projs/vasari/musa.html)
-SCULPTEUR, eCHASE, ARCOMEM.
+SCULPTEUR, [eCHASE](https://eprints.soton.ac.uk/264265/), 
+[ARCOMEM](https://cordis.europa.eu/project/rcn/97303/factsheet/en)
