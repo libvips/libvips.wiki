@@ -35,6 +35,7 @@ And see results for your system.
 Processor | Clock (GHz) | Cores | Real Time (s) | Speedup
 --------- | ----------- | ----- | ---------------- | -------
 E5-2630V3 dual| 2.4 | 2x8 (32ht)| 0.44 |  8.4 x|
+Ryzen 7 3700X| 3.6 | 8 | 0.44 | 5.6 |
 E5-2695V3 dual  | 2.3 | 28 (56 ht) | 0.56 | 10.4 x
 i7-6700K| 4.4 | 4 (8 ht)| 0.7 |  4 x|
 i7-3930K | 3.2 | 6 (12 ht) | 0.79 | 5.9 x
