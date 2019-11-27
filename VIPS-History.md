@@ -17,7 +17,7 @@ I found an old guidelines document I wrote in 1990 which had the following tips 
 
 >use	a good algorithm!
 
-We eventually wrote our first paper on VIPS: Cupitt, J. and Martinez, K. (1996) VIPS: An image processing system for large images, Proc. SPIE, vol. 2663, pp. 19--28. [PDF](https://eprints.soton.ac.uk/252227/)
+We eventually wrote our first paper on VIPS: Cupitt, J. and Martinez, K. (1996) VIPS: An image processing system for large images, Proc. SPIE, vol. 2663, pp. 19--28. [PDF](https://eprints.soton.ac.uk/252227/) with a later paper in 2005: 
 
 More details are available on [Wikipedia](https://en.wikipedia.org/wiki/VIPS_(software))
 
