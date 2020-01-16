@@ -65,7 +65,9 @@ now you can build vips:
     sudo make install
 
 Now you need to set up your environment or the things in `/usr/local`
-won't be found. This can be added to the end of your `.bashrc` in your home area:
+won't be found. This can be added to the end of your `~/.bashrc` file in your home folder:
+
+For Python 2.7:
 
 	export VIPSHOME=/usr/local
 	export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$VIPSHOME/lib
@@ -73,6 +75,17 @@ won't be found. This can be added to the end of your `.bashrc` in your home area
 	export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:$VIPSHOME/lib/pkgconfig
 	export MANPATH=$MANPATH:$VIPSHOME/man
 	export PYTHONPATH=$VIPSHOME/lib/python2.7/site-packages
+
+For Python 3.6:
+
+	export VIPSHOME=/usr/local
+	export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$VIPSHOME/lib
+	export PATH=$PATH:$VIPSHOME/bin
+	export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:$VIPSHOME/lib/pkgconfig
+	export MANPATH=$MANPATH:$VIPSHOME/man
+	export PYTHONPATH=$VIPSHOME/lib/python3.6/site-packages
+
+Run `source ~/.bashrc` after adding the exports
 
 To build nip2 from a fresh install of Ubuntu you typically need:
 
