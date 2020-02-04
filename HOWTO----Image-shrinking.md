@@ -1,10 +1,10 @@
 This page attempts to give best-practice guidelines
 for image resizing with libvips.  They are implemented in the
-[`vips_thumbnail()`](http://jcupitt.github.io/libvips/API/current/libvips-resample.html#vips-thumbnail)
+[`vips_thumbnail()`](http://libvips.github.io/libvips/API/current/libvips-resample.html#vips-thumbnail)
 and
-[`vips_thumbnail_buffer()`](http://jcupitt.github.io/libvips/API/current/libvips-resample.html#vips-thumbnail-buffer)
+[`vips_thumbnail_buffer()`](http://libvips.github.io/libvips/API/current/libvips-resample.html#vips-thumbnail-buffer)
 operations, so [read along in the source
-code](https://github.com/jcupitt/libvips/blob/master/libvips/resample/thumbnail.c)
+code](https://github.com/libvips/libvips/blob/master/libvips/resample/thumbnail.c)
 if you're curious.
 
 You can call these operations from any language with a libvips binding,
@@ -20,7 +20,7 @@ And everything listed here will be done for you.
 
 The `vipsthumbnail` command-line tool gives a handy interface to these
 operations, [see the docs for an
-introduction](http://jcupitt.github.io/libvips/API/current/Using-vipsthumbnail.md.html).
+introduction](http://libvips.github.io/libvips/API/current/Using-vipsthumbnail.md.html).
 
 When downsizing an image you need to follow approximately these steps:
 
@@ -57,12 +57,12 @@ if you can. `vipsthumbnail` does shrink-on-load for the following formats:
   image (unlike the EXIF thumbnail in JPEG). Use that if you can.
 
 libvips supports file and memory input. See
-[`vips_image_new_from_file()`](http://jcupitt.github.io/libvips/API/current/libvips-VipsImage.html#vips-image-new-from-file)
+[`vips_image_new_from_file()`](https://libvips.github.io/libvips/API/current/VipsImage.html#vips-image-new-from-file)
 and
-[`vips_image_new_from_buffer()`](http://jcupitt.github.io/libvips/API/current/libvips-VipsImage.html#vips-image-new-from-buffer).
+[`vips_image_new_from_buffer()`](https://libvips.github.io/libvips/API/current/VipsImage.html#vips-image-new-from-buffer).
 You can also make images from simple memory arrays; useful
 if you've used some other library to decode the image. See
-[`vips_image_new_from_memory()`](http://jcupitt.github.io/libvips/API/current/libvips-VipsImage.html#vips-image-new-from-memory).
+[`vips_image_new_from_memory()`](https://libvips.github.io/libvips/API/current/VipsImage.html#vips-image-new-from-memory).
 
 ## Streaming
 
@@ -96,9 +96,9 @@ linear light resampling is a luxury.
 If you want to do linear-light resampling in libvips you must not do any
 of the shrink-on-load tricks and you need to go to a linear-light space
 immediately after loading the image. If there's an attached ICC profile, use
-[`vips_icc_import()`](http://jcupitt.github.io/libvips/API/current/libvips-colour.html#vips-icc-import)
+[`vips_icc_import()`](http://libvips.github.io/libvips/API/current/libvips-colour.html#vips-icc-import)
 to import the image to XYZ PCS. If there's no profile, use
-[`vips_colourspace()`](http://jcupitt.github.io/libvips/API/current/libvips-colour.html#vips-colourspace)
+[`vips_colourspace()`](http://libvips.github.io/libvips/API/current/libvips-colour.html#vips-colourspace)
 to transform the image to CIEXYZ. The `--linear` flag to `vipsthumbnail` enables this.
 
 ## Processing colourspace
@@ -106,19 +106,19 @@ to transform the image to CIEXYZ. The `--linear` flag to `vipsthumbnail` enables
 After loading the image, you need to move it to a processing
 colourspace. libvips supports a large number of colourspaces, with
 sRGB being the most common. If you are not doing linear light resampling, use
-[`vips_colourspace()`](http://jcupitt.github.io/libvips/API/current/libvips-colour.html#vips-colourspace)
+[`vips_colourspace()`](http://libvips.github.io/libvips/API/current/libvips-colour.html#vips-colourspace)
 to move to sRGB.
 
 ## Premultiply
 
 If the image has an alpha channel, you
 need to premultiply before shrinking. See
-[`vips_premultiply()`](http://jcupitt.github.io/libvips/API/current/libvips-conversion.html#vips-premultiply).
+[`vips_premultiply()`](http://libvips.github.io/libvips/API/current/libvips-conversion.html#vips-premultiply).
 
 ## Block shrink
 
 libvips has a very fast block shrink,
-[`vips_shrink()`](http://jcupitt.github.io/libvips/API/current/libvips-resample.html#vips-shrink),
+[`vips_shrink()`](http://libvips.github.io/libvips/API/current/libvips-resample.html#vips-shrink),
 where each output pixel is the simple average of the square nxn block of
 pixels in the source. Use this to get to 2x above your final target size.
 
@@ -139,20 +139,20 @@ your target and then use something better to get to the final target size.
 ## Resize to target
 
 For the final resize, use
-[`vips_reduce()`](http://jcupitt.github.io/libvips/API/current/libvips-resample.html#vips-reduce).
+[`vips_reduce()`](http://libvips.github.io/libvips/API/current/libvips-resample.html#vips-reduce).
 This uses a pair of high-quality 1D lanczos3 kernels to get the image to
 the exact dimensions you need. You can pick other kernels if you wish.
 
-[`vips_resize()`](http://jcupitt.github.io/libvips/API/current/libvips-resample.html#vips-resize)
+[`vips_resize()`](http://libvips.github.io/libvips/API/current/libvips-resample.html#vips-resize)
 combines the block-shrink and lanczos3 in a
 single operation. If you'll be doing exactly those calls, use
-[`vips_resize()`](http://jcupitt.github.io/libvips/API/current/libvips-resample.html#vips-resize)
+[`vips_resize()`](http://libvips.github.io/libvips/API/current/libvips-resample.html#vips-resize)
 instead.
 
 ## Unpremultiply
 
 If you have an alpha, now's the time to call
-[`vips_unpremultiply()`](http://jcupitt.github.io/libvips/API/current/libvips-conversion.html#vips-unpremultiply).
+[`vips_unpremultiply()`](http://libvips.github.io/libvips/API/current/libvips-conversion.html#vips-unpremultiply).
 
 ## Colour management
 
@@ -163,12 +163,12 @@ removing any profile data.
 
 When libvips opens an image, it attaches any colour
 profile embedded in the image as metadata. You can use this with
-[`vips_icc_transform()`](http://jcupitt.github.io/libvips/API/current/libvips-colour.html#vips-icc-transform)
+[`vips_icc_transform()`](http://libvips.github.io/libvips/API/current/libvips-colour.html#vips-icc-transform)
 to move the image to sRGB using an sRGB
 profile. If you are doing linear light resampling, use
-[`vips_colourspace()`](http://jcupitt.github.io/libvips/API/current/libvips-colour.html#vips-colourspace)
+[`vips_colourspace()`](http://libvips.github.io/libvips/API/current/libvips-colour.html#vips-colourspace)
 to transform directly to sRGB or
-[`vips_icc_export()`](http://jcupitt.github.io/libvips/API/current/libvips-colour.html#vips-icc-export)
+[`vips_icc_export()`](http://libvips.github.io/libvips/API/current/libvips-colour.html#vips-icc-export)
 with XYZ PCS if you used `vips_icc_import()` to convert to XYZ colourspace.
 
 ## Autorotate
@@ -176,18 +176,18 @@ with XYZ PCS if you used `vips_icc_import()` to convert to XYZ colourspace.
 Some images will have orientation tags giving the camera
 angle when the photo was taken. You can save transmitting
 this metadata by baking the orientation into the image, see
-[`vips_autorot()`](http://jcupitt.github.io/libvips/API/current/libvips-conversion.html#vips-autorot).
+[`vips_autorot()`](http://libvips.github.io/libvips/API/current/libvips-conversion.html#vips-autorot).
 
 If you are streaming the source image, you will need to copy the thumbnail to a memory buffer before rotating it.
 
 ## Delete metadata
 
 You can save a lot of space by deleting metadata. See
-[`vips_image_remove()`](http://jcupitt.github.io/libvips/API/current/libvips-header.html#vips-image-remove).
+[`vips_image_remove()`](http://libvips.github.io/libvips/API/current/libvips-header.html#vips-image-remove).
 Image savers also all support a `strip` option which will remove all metadata.
 
 ## Final write
 
 libvips supports some of mozjpeg's output options. You can get a smaller
 final image by adjusting these controls. See the documentation for
-[`vips_jpegsave()`](http://jcupitt.github.io/libvips/API/current/VipsForeignSave.html#vips-jpegsave).
+[`vips_jpegsave()`](http://libvips.github.io/libvips/API/current/VipsForeignSave.html#vips-jpegsave).
