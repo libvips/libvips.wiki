@@ -1,10 +1,9 @@
-This benchmark is useful for testing the VIPS SMP system, for comparing host
-systems SMP implementations, and for testing for performance regressions or
+This benchmark is useful for testing the VIPS multi-threading system, for comparing processor's
+SMP implementations, and for testing for performance regressions or
 improvements between versions of VIPS. We have a separate set of benchmarks
 comparing VIPS to other image processing systems on the [[Speed-and-memory-use]] page.
 
-VIPS (from version 7.11.12) includes a benchmark for testing
-SMP systems. This benchmark is adapted from the system used
+VIPS (from version 7.11.12) includes a benchmark adapted from the system used
 to generate images for The National Gallery's [Print on Demand
 service](http://www.nationalgallery.co.uk/printondemand).  The [PARSEC
 Benchmark Suite](http://parsec.cs.princeton.edu) includes this benchmark
