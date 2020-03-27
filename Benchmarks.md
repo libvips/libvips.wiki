@@ -34,7 +34,7 @@ And see results for your system.
 
 Processor | Clock (GHz) | Cores | Real Time (s) | Speedup
 --------- | ----------- | ----- | ---------------- | -------
-Threadripper 3970x| 3.7 | 32 (64ht)| 0.21 | 9.9 |
+Ryzen Threadripper 3970x| 3.7 | 32 (64ht)| 0.21 | 9.9 |
 E5-2630V3 dual| 2.4 | 2x8 (32ht)| 0.44 |  8.4 x|
 Ryzen 7 3700X| 3.6 | 8 | 0.44 | 5.6 |
 E5-2695V3 dual  | 2.3 | 28 (56 ht) | 0.56 | 10.4 x
