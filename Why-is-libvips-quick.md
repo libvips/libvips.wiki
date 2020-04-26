@@ -1,5 +1,5 @@
 We have a [How it
-works page](http://jcupitt.github.io/libvips/API/current/How-it-works.md.html) 
+works page](http://libvips.github.io/libvips/API/current/How-it-works.md.html) 
 which goes into some detail, but briefly:
 
 * Fully demand-driven: libvips doesn't process entire images in memory, instead
