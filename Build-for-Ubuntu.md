@@ -99,4 +99,4 @@ To build nip2 from a fresh install of Ubuntu you typically need:
 
 Note that if you build libVips from source - the nip2 debian package may not work well with it (so build nip from src or use both as packages)
 
-*tested on Ubuntu 10.04/10 and 11.04, 12.10, 14.04 15.x 16.04*, 17.04, 17.10, 18.04, 19.04
+*tested on Ubuntu 16.04, 18.04, 20.04
