@@ -6,12 +6,12 @@ permalink: /Documentation/
 libvips documentation
 ---------------------
 
-The [libvips](/libvips "wikilink") page has a bullet-point overview of the features. We have the following detailed guides:
+The [[libvips]] page has a bullet-point overview of the features. We have the following detailed guides:
 
 -   [API documentation](https://libvips.github.io/libvips/API/current/)
 -   Various [[Hello-World]] programs
--   [gtkdisp](http://www.vips.ecs.soton.ac.uk/supported/7.16), a tiny demo program that displays a VIPS image pipeline in a window.
--   [The vips blog](http://libvips.blogspot.com/) has posts about using vips and the development of the system.
+-   [gtkdisp](https://github.com/libvips/vipsdisp-tiny), a tiny demo program that displays a VIPS image pipeline in a window.
+-   [The news section of the website](https://libvips.github.io/libvips/#news) has posts about using vips and the development of the system.
 -   <https://github.com/libvips/libvips> and <https://github.com/libvips/nip2> : All of the sourcecode, and the build systems.
 
 nip2 documentation
