@@ -10,7 +10,7 @@ The [[libvips]] page has a bullet-point overview of the features. We have the fo
 
 -   [API documentation](https://libvips.github.io/libvips/API/current/)
 -   Various [[Hello-World]] programs
--   [gtkdisp](https://github.com/libvips/vipsdisp-tiny), a tiny demo program that displays a VIPS image pipeline in a window.
+-   [vipsdisp-tiny](https://github.com/libvips/vipsdisp-tiny), a tiny demo program that displays a VIPS image pipeline in a window.
 -   [The news section of the website](https://libvips.github.io/libvips/#news) has posts about using vips and the development of the system.
 -   <https://github.com/libvips/libvips> and <https://github.com/libvips/nip2> : All of the sourcecode, and the build systems.
 
