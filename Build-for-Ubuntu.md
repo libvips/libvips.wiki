@@ -45,10 +45,10 @@ For the Python bindings, also install these:
     sudo apt-get install python-gi-dev libgirepository1.0-dev
 
 For a full build from the git sources, you probably need these packages:
-`
+
 	sudo apt-get install automake libtool swig gtk-doc-tools libopenslide-dev \
 libmatio-dev libgif-dev libwebp-dev libjpeg-turbo8-dev libexpat1-dev gtk-doc-tools
-`
+
 now you can build vips:
 
     git clone https://github.com/libvips/libvips.git
