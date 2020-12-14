@@ -1,5 +1,5 @@
-This benchmark is useful for testing the VIPS multi-threading system, for comparing processor's
-SMP implementations, and for testing for performance regressions or
+This benchmark is useful for testing the VIPS multi-threading system, for comparing generations of processors
+and for testing for performance regressions or
 improvements between versions of VIPS. We have a separate set of benchmarks
 comparing VIPS to other image processing systems on the [[Speed-and-memory-use]] page.
 
@@ -11,15 +11,18 @@ as one of their tests. There's a description of the benchmark, including
 some detail on application and performance, in the [PARSEC Tecnical
 Report](http://parsec.cs.princeton.edu/doc/parsec-report.pdf).
 
-Images from a 10k by 10k studio digital camera are colour
+In this benchmark images from a 10k by 10k studio digital camera are colour
 processed, resized, cropped and sharpened. You can see the
 exact sequence of operations the benchmark performs in the [source
 code](https://github.com/jcupitt/libvips/blob/master/libvips/deprecated/im_benchmark.c).
-This thing was originally processing images off a remote server over a 100
-MBit network. No attempt was made to make it quick (there was no point);
+This was originally processing images from a remote server over a 100
+Mbit/s network. No attempt was made to make it quick (there was no point);
 you could make `im_benchmark()` a lot faster very easily if that was your aim.
+In 2020 the time taken has reduced to less than 0.5s so it may become harder to measure from now
+without increasing its workload and scaling.
 
 Interesting things to learn from these include the fact that a slightly slower CPU with more cores is better (also less complex to keep cool!) -- for example the i7 6700K is slower than the 6 core 3930K. Also that Hyperthreading is not very useful for float-intensive tasks such as this.
+The speed-up in the table is the speed-up compared to running one thread (on one core). Most CPUs now clock faster in this case, which skews the results.
 
 After building and installing vips, try:
 
@@ -27,7 +30,7 @@ After building and installing vips, try:
 	cd benchmark
 	./benchmarkn.sh
 
-And see results for your system.
+And see results for your system. Feel free to email them to km@ecs.soton.ac.uk for inclusion here.
 
 ## Results summary 
 
