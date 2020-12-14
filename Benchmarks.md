@@ -63,6 +63,7 @@ i5-5200U | 2.20 | 2 (4 ht) | 3.75 | 1.9 x
 Opteron 850 (HP server) | 2.4  | 4 | 4.25 | 3.7 x
 Core 2 Duo (MacBook) | 2.26 | 2 | 5.81 | 1.9 x
 Opteron 254 (HP workstation) | 2.7  | 2 | 6.14 | 1.9 x
+Raspberry Pi4 (64bit Ubuntu20)| 1.5 | 4 | 6.26 | 2.5 x
 P4 Xeon (64 bit) | 3.6 | 2 (4 ht) | 7 | 2.4 x
 Core Duo (iMac) | 2.0  | 2 | 11.5 | 1.85 x
 ARM A15 [Exynos 5 Chromebook](http://en.wikipedia.org/wiki/Exynos_%28system_on_chip%29) | 1.7 | 2 | 12.6 | 1.7 x
