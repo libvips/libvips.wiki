@@ -35,19 +35,14 @@ development/optimisation:
 
 Get any packages you may have missing:
 
-	sudo apt-get install git build-essential libxml2-dev libfftw3-dev \
-		libmagickwand-dev libopenexr-dev liborc-0.4-0 \
-		gobject-introspection libgsf-1-dev \
-		libglib2.0-dev liborc-0.4-dev
+	sudo apt-get install git build-essential automake libtool swig  libxml2-dev libfftw3-dev \
+		libmagickwand-dev libopenexr-dev liborc-0.4-0 gobject-introspection libgsf-1-dev \
+		libglib2.0-dev liborc-0.4-dev gtk-doc-tools libopenslide-dev libmatio-dev libgif-dev \
+libwebp-dev libjpeg-turbo8-dev libexpat1-dev
 
 For the Python bindings, also install these:
 
     sudo apt-get install python-gi-dev libgirepository1.0-dev
-
-For a full build from the git sources, you probably need these packages:
-
-	sudo apt-get install automake libtool swig gtk-doc-tools libopenslide-dev \
-libmatio-dev libgif-dev libwebp-dev libjpeg-turbo8-dev libexpat1-dev gtk-doc-tools
 
 now you can build vips:
 
@@ -57,20 +52,9 @@ now you can build vips:
     make
     sudo make install
 
-Now you need to set up your environment or the things in `/usr/local`
-won't be found. Note that sudo is NOT needed if you build into your home area with "./autogen.sh --prefix=/home/yourid/vips".
- This can be added to the end of your `~/.bashrc` file in your home folder:
-
-For Python 2.7:
-
-	export VIPSHOME=/usr/local
-	export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$VIPSHOME/lib
-	export PATH=$PATH:$VIPSHOME/bin
-	export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:$VIPSHOME/lib/pkgconfig
-	export MANPATH=$MANPATH:$VIPSHOME/man
-	export PYTHONPATH=$VIPSHOME/lib/python2.7/site-packages
-
-For Python 3.x:
+Note that sudo is NOT needed if you build into your home area with "./autogen.sh --prefix=/home/yourid/vips".
+Now you need to set up your environment or the things in `/usr/local` or your area won't be found. 
+This can be added to the end of your `~/.bashrc` file in your home folder:
 
 	export VIPSHOME=/usr/local
 	export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$VIPSHOME/lib
@@ -79,8 +63,10 @@ For Python 3.x:
 	export MANPATH=$MANPATH:$VIPSHOME/man
 	export PYTHONPATH=$VIPSHOME/lib/python3.6/site-packages
 
-Run `source ~/.bashrc` after adding the exports
+Run `. ~/.bashrc` after adding the exports
+Test you have it all working by running "vips" which will say you didn't give args.
 
+## nip2 GUI
 To build nip2 from a fresh install of Ubuntu you typically need:
 
 	sudo apt-get install libgtk2.0-dev flex bison
