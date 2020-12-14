@@ -30,8 +30,8 @@ Or for Python 2.7:
 
 ## Building from source
 
-If you do need/want to build from source yourself, perhaps to get a more recent version or for
-development/optimisation, read on.
+If you want to build from source yourself, perhaps to get a more recent version or for
+development/optimisation:
 
 Get any packages you may have missing:
 
@@ -58,7 +58,8 @@ now you can build vips:
     sudo make install
 
 Now you need to set up your environment or the things in `/usr/local`
-won't be found. This can be added to the end of your `~/.bashrc` file in your home folder:
+won't be found. Note that sudo is NOT needed if you build into your home area with "./autogen.sh --prefix=/home/yourid/vips".
+ This can be added to the end of your `~/.bashrc` file in your home folder:
 
 For Python 2.7:
 
