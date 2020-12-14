@@ -31,7 +31,7 @@ Or for Python 2.7:
 ## Building from source
 
 If you do need/want to build from source yourself, perhaps to get a more recent version or for
-development, read on.
+development/optimisation, read on.
 
 Get any packages you may have missing:
 
@@ -44,18 +44,11 @@ For the Python bindings, also install these:
 
     sudo apt-get install python-gi-dev libgirepository1.0-dev
 
-If this fails you probably have an old Ubuntu (pre 14.04) and may need more:
-
-	sudo apt-get install build-essential libxml2-dev libfftw3-dev  \
-		gettext libgtk2.0-dev python-dev liblcms1-dev liboil-dev \
-		libmagickwand-dev libopenexr-dev libcfitsio3-dev \
-		gobject-introspection 
-
-For a full build from the git sources, you need more packages:
-
-	sudo apt-get install automake libtool swig gtk-doc-tools 
-Optionally: libopenslide-dev libmatio-dev libgif-dev libwebp-dev
-
+For a full build from the git sources, you probably need these packages:
+`
+	sudo apt-get install automake libtool swig gtk-doc-tools libopenslide-dev \
+libmatio-dev libgif-dev libwebp-dev libjpeg-turbo8-dev libexpat1-dev gtk-doc-tools
+`
 now you can build vips:
 
     git clone https://github.com/libvips/libvips.git
@@ -76,7 +69,7 @@ For Python 2.7:
 	export MANPATH=$MANPATH:$VIPSHOME/man
 	export PYTHONPATH=$VIPSHOME/lib/python2.7/site-packages
 
-For Python 3.6:
+For Python 3.x:
 
 	export VIPSHOME=/usr/local
 	export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$VIPSHOME/lib
