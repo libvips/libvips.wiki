@@ -22,7 +22,7 @@ In 2020 the time taken has reduced to less than 0.5s so it may become harder to 
 without increasing its workload and scaling.
 
 Interesting things to learn from these include the fact that a slightly slower CPU with more cores is better (also less complex to keep cool!) -- for example the i7 6700K is slower than the 6 core 3930K. Also that Hyperthreading is not very useful for float-intensive tasks such as this.
-The speed-up in the table is the speed-up compared to running one thread (on one core). Most CPUs now clock faster in this case, which skews the results.
+The speed-up in the table is the speed-up compared to running one thread (on one core). Most CPUs now clock faster in this case, which skews the results. On intel CPUs -O2 is slightly faster than -O3.
 
 After building and installing vips, try:
 
@@ -37,6 +37,7 @@ And see results for your system. Feel free to email them to km@ecs.soton.ac.uk f
 Processor | Clock (GHz) | Cores | Real Time (s) | Speedup
 --------- | ----------- | ----- | ---------------- | -------
 Ryzen Threadripper 3970x| 3.7 | 32 (64ht)| 0.2 | 10 x |
+i7-10700K| 4.7-5| 8 (16ht)| 0.42| 5.6 x|
 E5-2630V3 dual| 2.4 | 2x8 (32ht)| 0.44 |  8.4 x|
 Ryzen 7 3700X| 3.6 | 8 (16ht)| 0.44 | 5.6 |
 AMD EPYC 7401P| 2 | 24 | 0.48 | 10.2 x|
