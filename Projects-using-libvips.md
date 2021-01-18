@@ -12,6 +12,10 @@ fast and documented.
 
 ### [MediaWiki](https://www.mediawiki.org/wiki/Extension:VipsScaler) in its VipsScaler extension
 
+### [sharp](https://www.npmjs.com/package/sharp) node.js image processing module which has millions of downloads/month
+
+### [Gatsby](https://www.gatsbyjs.com/) web framework used by hundreds of websites
+
 ### [PhotoFlow](https://github.com/aferrero2707/PhotoFlow)
 
 A somewhat Darktable-like RAW processor and photo editor.
@@ -54,3 +58,5 @@ Fast and secure standalone server for resizing and converting remote images
 [MUSA](http://www.ecs.soton.ac.uk/~km/projs/vasari/musa.html)
 SCULPTEUR, [eCHASE](https://eprints.soton.ac.uk/264265/), 
 [ARCOMEM](https://cordis.europa.eu/project/rcn/97303/factsheet/en)
+
+### To many websites to list: US FDA, Airbnb, Capital One, Braun, Pantene, New York Times, impossiblefoods, Creuna, signal.is, Napoli beer, hawainational bank...
