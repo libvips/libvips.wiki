@@ -37,7 +37,7 @@ And see results for your system. Feel free to email them to km@ecs.soton.ac.uk f
 Processor | Clock (GHz) | Cores | Real Time (s) | Speedup
 --------- | ----------- | ----- | ---------------- | -------
 Ryzen Threadripper 3970x| 3.7 | 32 (64ht)| 0.2 | 10 x |
-i7-10700K| 4.7-5| 8 (16ht)| 0.42| 5.6 x|
+i7-10700K| 4.8-5| 8 (16ht)| 0.40| 5.7 x|
 E5-2630V3 dual| 2.4 | 2x8 (32ht)| 0.44 |  8.4 x|
 Ryzen 7 3700X| 3.6 | 8 (16ht)| 0.44 | 5.6 |
 AMD EPYC 7401P| 2 | 24 | 0.48 | 10.2 x|
