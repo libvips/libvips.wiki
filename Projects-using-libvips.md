@@ -4,9 +4,7 @@ use of libvips. Please add more.
 The [[Language bindings]] page
 lists projects whose aim is to make libvips useable from various languages.
 
-### [nip2](https://github.com/jcupitt/nip2)
-
-The official libvips GUI. A very eccentric combination of a spreadsheet and
+### [nip2](https://github.com/jcupitt/nip2) The official libvips GUI. A very eccentric combination of a spreadsheet and
 a photo editor. Based on vips7 and gtk2 it needs updating, but is complete,
 fast and documented.
 
@@ -16,36 +14,23 @@ fast and documented.
 
 ### [Gatsby](https://www.gatsbyjs.com/) web framework used by hundreds of websites
 
-### [PhotoFlow](https://github.com/aferrero2707/PhotoFlow)
-
-A somewhat Darktable-like RAW processor and photo editor.
+### [PhotoFlow](https://github.com/aferrero2707/PhotoFlow) A somewhat Darktable-like RAW processor and photo editor.
 
 ### [AWSlabs serverless image resizing](https://github.com/awslabs/serverless-image-resizing)
 
-
 ### [IIPImage](http://iipimage.sourceforge.net), [OpenSlide](http://openslide.org/), [OpenSeadragon](https://openseadragon.github.io/)
 
-All suggest using vips to make image pyramids. 
+vips is typically used to make image pyramids for high resolution image browsing
 
 ### [PARSEC](http://parsec.cs.princeton.edu)
 
 A benchmark suite for parallel systems. It uses vips as one of its test cases.
 
-### [libfvs](http://sourceforge.net/projects/libfvs) 
+### [imaginary](https://github.com/h2non/imaginary) Simple and fast HTTP microservice for image resizing and format conversion
 
-A content-based retrieval package, uses VIPS.
+### [imagesweserv](https://github.com/andrieslouw/imagesweserv) Source code of images.weserv.nl, to be used on your own server(s).
 
-### [imaginary](https://github.com/h2non/imaginary)
-
-Simple and fast HTTP microservice for image resizing and format conversion
-
-### [imagesweserv](https://github.com/andrieslouw/imagesweserv)
-
-Source code of images.weserv.nl, to be used on your own server(s).
-
-### [imgproxy](https://github.com/DarthSim/imgproxy)
-
-Fast and secure standalone server for resizing and converting remote images
+### [imgproxy](https://github.com/DarthSim/imgproxy) Fast and secure standalone server for resizing and converting remote images
 
 ### Lots of EU projects we were involved in - which helped to grow VIPS
 
