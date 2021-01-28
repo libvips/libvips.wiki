@@ -34,11 +34,12 @@ If you want to build from source yourself, perhaps to get a more recent version 
 development/optimisation:
 
 Get any packages you may have missing:
-
-	sudo apt-get install git build-essential automake libtool swig  libxml2-dev libfftw3-dev \
-		libmagickwand-dev libopenexr-dev liborc-0.4-0 gobject-introspection libgsf-1-dev \
-		libglib2.0-dev liborc-0.4-dev gtk-doc-tools libopenslide-dev libmatio-dev libgif-dev \
-libwebp-dev libjpeg-turbo8-dev libexpat1-dev
+```
+sudo apt-get install git build-essential automake libtool swig libxml2-dev libfftw3-dev \
+	             libmagickwand-dev libopenexr-dev liborc-0.4-0 gobject-introspection \
+                     libgsf-1-dev libglib2.0-dev liborc-0.4-dev gtk-doc-tools libopenslide-dev \
+                     libmatio-dev libgif-dev libwebp-dev libjpeg-turbo8-dev libexpat1-dev
+```
 
 For the Python bindings, also install these:
 
