@@ -37,6 +37,7 @@ And see results for your system. Feel free to email them to km@ecs.soton.ac.uk f
 Processor | Clock (GHz) | Cores | Real Time (s) | Speedup
 --------- | ----------- | ----- | ---------------- | -------
 Ryzen Threadripper 3970x| 3.7 | 32 (64ht)| 0.2 | 10 x |
+Ryzen Threadripper 3955x| 4.3 | 16 (32ht)| 0.24 | 10 x |
 i7-10700K| 4.8-5| 8 (16ht)| 0.40| 5.7 x|
 E5-2630V3 dual| 2.4 | 2x8 (32ht)| 0.44 |  8.4 x|
 Ryzen 7 3700X| 3.6 | 8 (16ht)| 0.44 | 5.6 |
@@ -84,6 +85,54 @@ rather than just one. When we say CPUs - these days that really means "cores".
 The results we've collected. Please paste more here.
 
 For each one we've noted `uname -a`, `gcc --version` and `vips --version`.
+
+### AMD Ryzen Threadripper PRO 3955WX 16-Cores, 4.2 GHz
+
+```
+Linux banana 5.8.0-43-generic #49-Ubuntu SMP Fri Feb 5 03:01:28 UTC 2021 x86_64 x86_64 x86_64 GNU/Linux
+gcc (Ubuntu 10.2.0-13ubuntu1) 10.2.0
+vips-8.11.0-Fri Feb 12 15:28:38 UTC 2021
+building test image ...
+tile=13
+test image is 3770 by 5746 pixels
+max cpus = 32
+starting benchmark ...
+/usr/bin/time -f %e vips --vips-concurrency=xx im_benchmarkn temp.v temp2.v 1
+reported real-time is best of three runs
+cpus real-time
+1 2.36
+2 1.23
+3 0.86
+4 0.67
+5 0.55
+6 0.46
+7 0.40
+8 0.37
+9 0.34
+10 0.31
+11 0.29
+12 0.28
+13 0.27
+14 0.27
+15 0.25
+16 0.26
+17 0.26
+18 0.26
+19 0.25
+20 0.25
+21 0.24
+22 0.26
+23 0.25
+24 0.26
+25 0.25
+26 0.26
+27 0.26
+28 0.26
+29 0.27
+30 0.29
+31 0.29
+32 0.30
+```
 
 ### i7-6700, 3.2 GHz
 
