@@ -4,15 +4,14 @@ use of libvips. Please add more.
 The [[Language bindings]] page
 lists projects whose aim is to make libvips useable from various languages.
 
-### [nip2](https://github.com/jcupitt/nip2) The official libvips GUI. A very eccentric combination of a spreadsheet and
-a photo editor. Based on vips7 and gtk2 it needs updating, but is complete,
-fast and documented.
+### [nip2](https://github.com/jcupitt/nip2) The official libvips GUI. An ingenious combination of a spreadsheet and
+a photo editor.
 
-### [MediaWiki](https://www.mediawiki.org/wiki/Extension:VipsScaler) in its VipsScaler extension
+### [MediaWiki](https://www.mediawiki.org/wiki/Extension:VipsScaler) in its VipsScaler extension as used by WikiPedia(https://diff.wikimedia.org/2013/09/12/vipsscaler-implementation-wikimedia-sites/)
 
-### [sharp](https://www.npmjs.com/package/sharp) node.js image processing module which has millions of downloads/month
+### [sharp](https://www.npmjs.com/package/sharp) node.js image processing module which has 8 Million downloads/month. Because over 20,000 packages use it - Sharp has become the most used wrapper for libVIPS.
 
-### [Gatsby](https://www.gatsbyjs.com/) web framework used by hundreds of websites
+### [Gatsby](https://www.gatsbyjs.com/) web framework used by hundreds of websites including fda.gov, airbnb and Impossible Foods.
 
 ### [PhotoFlow](https://github.com/aferrero2707/PhotoFlow) A somewhat Darktable-like RAW processor and photo editor.
 
@@ -20,11 +19,9 @@ fast and documented.
 
 ### [IIPImage](http://iipimage.sourceforge.net), [OpenSlide](http://openslide.org/), [OpenSeadragon](https://openseadragon.github.io/)
 
-vips is typically used to make image pyramids for high resolution image browsing
+vips is typically used to make image pyramids for high resolution image browsing and is used by [hundreds of image archives](https://iipimage.sourceforge.io/links/).
 
-### [PARSEC](http://parsec.cs.princeton.edu)
-
-A benchmark suite for parallel systems. It uses vips as one of its test cases.
+### [PARSEC](http://parsec.cs.princeton.edu) A benchmark suite for parallel systems. It uses vips as one of its test cases. It helps to characterise CPU architectures and is used by Princeton, MIT and University of Cambridge.
 
 ### [imaginary](https://github.com/h2non/imaginary) Simple and fast HTTP microservice for image resizing and format conversion
 
@@ -44,4 +41,4 @@ A benchmark suite for parallel systems. It uses vips as one of its test cases.
 SCULPTEUR, [eCHASE](https://eprints.soton.ac.uk/264265/), 
 [ARCOMEM](https://cordis.europa.eu/project/rcn/97303/factsheet/en)
 
-### To many websites to list: US FDA, Airbnb, Capital One, Braun, Pantene, New York Times, impossiblefoods, Creuna, signal.is, Napoli beer, hawainational bank...
+### To many websites to list: Capital One, Braun, Pantene, New York Times, Creuna, signal.is, Napoli beer, hawainational bank, Tiktok, Staples, Deliveroo, Eurostar, Audible, Hilton, Migros, hoorayheroes
