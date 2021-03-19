@@ -29,7 +29,7 @@ vips is typically used to make image pyramids for high resolution image browsing
 
 ### [imgproxy](https://github.com/DarthSim/imgproxy) Fast and secure standalone server for resizing and converting remote images
 
-### [FitsLiberator] (https://fitsliberator.bitpointer.co) FITS Liberator is a free software program for processing and editing astronomical science data in the FITS format to reproduce images of the universe
+### [FitsLiberator](https://fitsliberator.bitpointer.co) FITS Liberator is a free software program for processing and editing astronomical science data in the FITS format to reproduce images of the universe
 
 ### Lots of EU projects we were involved in - which helped to grow VIPS
 
