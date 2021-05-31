@@ -10,41 +10,38 @@ explain why libvips does well on this test.
 
 ## Results
 
-### i7-6700 @ 3.4GHz (HP workstation), Ubuntu 18.10
+### AMD Ryzen Threadripper PRO 3955WX 16-Cores, Ubuntu 20.10
 
 Software | Run time<br/>(secs real) | Memory<br/>(peak RSS MB) | Times slower
 -------- | -------------------- | -------------------- | ------------
-tiffcp -s | 0.11 | 148 | 
-libvips C 8.8 | 0.15 | 40 | 1.0
-lua-vips 1.1-9 | 0.15 | 49 | 1.0
-pyvips 2.1.6 | 0.18 | 49 | 1.2
-ruby-vips 2.0.14 | 0.21 | 49 | 1.4
-libvips C 8.8, JPEG images | 0.26 | 48 | 1.7
-libvips command-line 8.8 | 0.33 | 38 | 2.2
-Pillow-SIMD 5.3 *see 1* | 0.36 | 230 | 2.4
-ymagine git master 15/12/15 *see 2* | 1.06 | 2.9 | 3.2 *compared to vips-c JPEG*
-libvips C 8.8, one thread | 0.52 | 33 | 3.5
-libvips nip2 8.8 | 0.57 | 77 | 3.8
-NetPBM 10.0-15.3 | 0.60 | 75 | 4
-sips 10.4.4 *see 6* | 0.7 *est.* | 268 | 4.1
-GraphicsMagick 1.3.28 | 0.64 | 493 | 4.3
-ImageMagick 6.9.7-4 | 0.82 | 463 | 5.5
-RMagick 2.16.0 *ImageMagick 6.9.7-4* | 0.83 | 720 | 5.5
-libgd 2.2.5 *see 2* | 1.46 | 193 | 5.6 *compared to vips-c JPEG*
-OpenCV 3.2 | 0.93 | 222 | 6.2
-Imlib2 1.4.10 *see 9* | 1.14 | 242 | 7.6
-ExactImage 1.0.1 *see 3* | 1.15 | 122 | 7.7
-FreeImage 3.17 *see 7* | 1.28 | 185 | 8.5
-OpenImageIO 1.7.17 *see 10* | 1.36 | 604 | 9.1
-ImageMagick 7.0.8 *see 11* | 1.37 | 733 | 9.1 
-ImageScience 1.3.0 *based on FreeImage 3.17, see 7, 8* | 1.45 | 387 | 9.6
-imagick 3.4.3 | 1.86 | 515 | 12
-pike 8.0.498 | 1.94 | 339 | 13
-gmic 1.7.9 | 2.86 | 750 | 19
-ImageJ 1.51 | 2.84 | 770 | 19
-GEGL 0.3.30 *see 4* | 3.86 | 1016 | 26
-scipy 1.2, numpy 1.15.4, pillow  | 4.33 | 361 | 29
-Octave 4.2.2 *see 5* | 13.93 | 6146 | 93
+tiffcp | 0.31 | 581.37109375 | 0.86
+libvips C 8.11 | 0.36 | 99.84765625 | 1.00
+libvips Lua 8.11 | 0.36 | 99.97265625 | 1.00    
+libvips PHP 8.11 | 0.37 | 114.43359375 | 1.03   
+libvips Python 8.11 | 0.38 | 108.54296875 | 1.06
+libvips Ruby 8.11 | 0.42 | 121.83203125 | 1.17  
+libvips C 8.11, single-threaded | 1.49 | 51.0546875 | 4.14
+libvips C 8.11, JPEG images | 0.82 | 238.25390625 | 2.28 
+pillow-simd 7.0 *see 1* | 0.95 | 1006.44140625 | 2.64
+vips CLI 8.11 | 1.54 | 87.19140625 | 4.28
+GraphicsMagick 1.4 | 1.16 | 1855.28515625 | 3.22
+nip2 | 1.42 | 136.1640625 | 3.94
+NetPBM 1.13 | 1.68 | 293.171875 | 4.67  
+rmagick 6.9.10-23 | 2.03 | 2947.17578125 | 5.64
+convert 6.9.10-23 | 2.10 | 2005.36328125 | 5.83
+libgd 2.3.0-2, JPEG images *see 2* | 4.84 | 828.9765625 | 5.92
+imwand 6.9.10-23 | 2.25 | 2017.046875 | 6.25   
+opencv 4.2 | 2.67 | 793.86328125 | 7.42
+OpenImageIO 2.1.19 *see 10* | 2.71 | 2232.72265625 | 7.53
+imagej 1.52 | 2.82 | 589.3515625 | 7.83
+econvert 1.0.2-7 *see 3* | 3.53 | 495.06640625 | 9.81   
+imlib2 1.6.1-2 *see 9* | 3.90 | 1038.96484375 | 10.83
+freeimage 3.18.0 *see 7* | 3.97 | 752.43359375 | 11.03 
+imagick 6.9.10-23 | 5.70 | 2029.26953125 | 15.83
+GEGL 0.4.26-1, JPEG images *see 4* | 5.86 | 720.4765625 | 16.28   
+pike 8.0.702 | 5.72 | 1371.15625 | 15.89
+gmic 2.4.5-1 | 8.79 | 3002.37109375 | 24.42
+octave 5.2.0-3 *see 5* | 43.03 | 27746.6015625 | 119.53
 
 ### Graphically 
 
@@ -69,7 +66,7 @@ The benchmarks plus a simple driver program are in a
 [github repository](https://github.com/libvips/vips-bench). See the README
 for details.
 
-Except where noted, all timings are for a 5,000 by 5,000 pixel 8-bit RGB image
+Except where noted, all timings are for a 10,000 by 10,000 pixel 8-bit RGB image
 in uncompressed tiled TIFF format. Each test was run with something like:
 
     time ./vips.sh tmp/x.tif tmp/x2.tif
@@ -79,11 +76,11 @@ no attempt to clear the disc cache, so disc speed should not be a factor. The
 peak memory column was found by sampling RES with `ps` using [this
 script](https://github.com/libvips/vips-bench/blob/master/benchmark.sh).
 I used the systems as packaged for Ubuntu unless otherwise indicated. I
-last ran these tests on 8 January 2019 and used the current stable
+last ran these tests on 31 May 2021 and used the current stable
 version of every package except where otherwise noted. [Tracker was
 disabled](https://wiki.ubuntu.com/Tracker).
 
-The benchmark hardware has four hyperthreaded cores, so systems like Pillow,
+The benchmark hardware has 16 hyperthreaded cores, so systems like Pillow,
 ymagine, OpenCV and ImageScience, which do not thread automatically, are
 lower in the table than they should be. On a single-core machine the table
 would look quite different. There's a separate entry for libvips with a
@@ -93,7 +90,7 @@ a single worker libvips will still use a separate write-behind thread.
 This test does a lot of file IO and relatively little processing, which
 flatters libvips.
 
-Some systems, like ImageScience, ImageJ, GEGL and nip2, have relatively
+Some systems, like ImageJ, GEGL and nip2, have relatively
 long start-up times and this hurts their position in the table.
 
 The libvips command-line version generates a huge amount of disc traffic which
@@ -103,7 +100,7 @@ in this table.
 1) Pillow is single-threaded, so the fairest comparison for raw processing
 speed would be against vips-1thread.
 
-2) libgd and ymagine will not read tiff, so I used jpeg. Their "times slower"
+2) libgd will not read tiff, so I used jpeg. Their "times slower"
 column is against libvips with a jpeg source. A lot of time is therefore being
 spent in libjpeg, which is slightly unfair to libvips.
 
@@ -116,27 +113,13 @@ interactive applications, like paint programs.
 5) Octave aims to be a very high-level prototyping language and is not
 primarily targeting speed.
 
-6) sips was run on a different OS X machine. On that machine, vips-c took
-0.28s and sips 1.03s, so I scaled the vips time up by the ratio of 0.28 /
-1.03. Not very realistic, unfortunately. sips only supports crop and resize,
-so I didn't time sharpen. The sips resize algorithm is unknown and is probably
-much fancier than the simple bilinear interpolation used in the other tests.
-
 7) FreeImage does not have a sharpening or convolution operation so I
 skipped that part of the benchmark.
-
-8) ImageScience is based on FreeImage and therefore does not support
-sharpening, so I've skipped that part of the test. The `resize()`
-method is always bicubic which is a little unfair as the other benchmarks
-here use bilinear.
 
 9) Imlib2 is spending almost all its time in image input and output. 
 
 10) The OpenImageIO test uses `oiiotool`, which may not be the best way to
 test the library.
-
-11) ImageMagick 7 is rather new and no doubt speed will improve. I built
-it with the default configuration and `-O3`.
 
 ## Implementations 
 
