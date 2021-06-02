@@ -14,34 +14,34 @@ explain why libvips does well on this test.
 
 Software | Run time<br/>(secs real) | Memory<br/>(peak RSS MB) | Times slower
 -------- | -------------------- | -------------------- | ------------
-tiffcp | 0.31 | 580 | 0.86
-libvips C 8.11 | 0.36 | 100 | 1.00
-libvips Lua 8.11 | 0.36 | 100 | 1.00    
-libvips PHP 8.11 | 0.37 | 115 | 1.03   
-libvips Python 8.11 | 0.38 | 110 | 1.06
-libvips Ruby 8.11 | 0.42 | 125 | 1.17  
-libvips C 8.11, JPEG images | 0.82 | 240 | 2.28 
-pillow-simd 7.0 *see 1* | 0.95 | 1010 | 2.64
-GraphicsMagick 1.4 | 1.16 | 1900 | 3.22
-nip2 | 1.42 | 140 | 3.94
-libvips C 8.11, single-threaded | 1.49 | 50 | 4.14
-vips CLI 8.11 | 1.54 | 90 | 4.28
-NetPBM 1.13 | 1.68 | 300 | 4.67  
-rmagick 6.9.10-23 | 2.03 | 3000 | 5.64
-convert 6.9.10-23 | 2.10 | 2010 | 5.83
-libgd 2.3.0-2, JPEG images *see 2* | 4.84 | 830 | 5.92
-imwand 6.9.10-23 | 2.25 | 2020 | 6.25   
-opencv 4.2 | 2.67 | 800 | 7.42
-OpenImageIO 2.1.19 *see 10* | 2.71 | 2240 | 7.53
-imagej 1.52 | 2.82 | 600 | 7.83
-econvert 1.0.2-7 *see 3* | 3.53 | 500 | 9.81   
-imlib2 1.6.1-2 *see 9* | 3.90 | 1040 | 10.83
-freeimage 3.18.0 *see 7* | 3.97 | 760 | 11.03 
-imagick 6.9.10-23 | 5.70 | 2030 | 15.83
-pike 8.0.702 | 5.72 | 1380 | 15.89
-GEGL 0.4.26-1, JPEG images *see 4* | 5.86 | 720 | 16.28   
-gmic 2.4.5-1 | 8.79 | 3000 | 24.42
-octave 5.2.0-3 *see 5* | 43.03 | 27800 | 119.53
+tiffcp | 0.32 | 581 | 0.97
+libvips 8.11 C/C++ | 0.33 | 76 | 1.00
+libvips 8.11 Lua | 0.35 | 76 | 1.06
+libvips 8.11 PHP | 0.35 | 90 | 1.06
+libvips 8.11 Python | 0.37 | 85 | 1.12
+libvips 8.11 Ruby | 0.40 | 98 | 1.21
+libvips 8.11, JPEG images | 0.84 | 240 | 2.55
+Pillow-SIMD 7.0.3 *see 1* | 1.02 | 985 | 3.09
+GraphicsMagick 1.4 | 1.26 | 2007 | 3.82
+nip2 | 1.44 | 137 | 4.36
+libvips 8.11, one thread | 1.48 | 53 | 4.48
+GEGL 0.4.26-1, JPEG images *see 4* | 3.96 | 751 | 4.71
+libvips 8.11 CLI | 1.65 | 83 | 5.00
+NetPBM 1.13 | 1.70 | 289 | 5.15
+libgd 2.3.0-2, JPEG images *see 2* | 4.84 | 850 | 5.76
+rmagick 6.9.10-23 | 2.20 | 2947 | 6.67
+convert 6.9.10-23 | 2.24 | 2004 | 6.79
+imwand.py 6.9.10-23 | 2.40 | 2017 | 7.27
+OpenCV 4.2 | 2.71 | 794 | 8.21
+OpenImageIO 2.1.19 *see 10* | 2.79 | 2232 | 8.45
+ImageJ  1.52 | 2.94 | 589 | 8.91
+ExactImage 1.0.2-7 *see 3* | 3.60 | 486 | 10.91
+Imlib2 1.6.1-2 *see 9*  | 3.90 | 1035 | 11.82
+FreeImage 3.18.0 *see 7*  | 4.02 | 753 | 12.18
+imagick 6.9.10-23 | 5.86 | 2031 | 17.76
+Pike 8.0.702 | 5.90 | 1376 | 17.88
+GMIC 2.4.5-1 | 9.07 | 3003 | 27.48
+Octave 5.2.0-3 *see 5* | 43.36 | 27759 | 131.39
 
 ### Graphically 
 
@@ -80,7 +80,7 @@ last ran these tests on 31 May 2021 and used the current stable
 version of every package except where otherwise noted. [Tracker was
 disabled](https://wiki.ubuntu.com/Tracker).
 
-The benchmark hardware has 16 hyperthreaded cores, so systems like Pillow,
+The benchmark hardware has 16 cores, so systems like Pillow,
 ymagine, OpenCV and ImageScience, which do not thread automatically, are
 lower in the table than they should be. On a single-core machine the table
 would look quite different. There's a separate entry for libvips with a
@@ -108,7 +108,8 @@ spent in libjpeg, which is slightly unfair to libvips.
 for this test.
 
 4) GEGL does not really focus on batch-style processing -- it targets
-interactive applications, like paint programs.
+interactive applications, like paint programs. It was run with JPEG images, with 16 threads, and timed against a 
+pyvips program which exactly matches GEGL's processing.
 
 5) Octave aims to be a very high-level prototyping language and is not
 primarily targeting speed.
