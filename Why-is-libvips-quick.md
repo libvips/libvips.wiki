@@ -13,7 +13,7 @@ which goes into some detail, but briefly:
 
 * Threaded image input-output (IO) system: Most image processing libraries
   have threaded operations. Each operation has code, generally using
-  a framework like OpenMP, to allocate a section of each image to a each available processor. 
+  a framework like OpenMP, to allocate a section of each image to a thread. 
   libvips instead puts the threading into the image IO system
   and gives each thread a separate (very light-weight) copy of the entire
   image pipeline to work on. This style of horizontal threading makes better
