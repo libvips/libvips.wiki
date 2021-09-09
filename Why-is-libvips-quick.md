@@ -36,8 +36,8 @@ which goes into some detail, but briefly:
   minimum.
 
 * libvips is (almost) lock-less: Threads need to talk to each other to
-  coordinate their work. On systems with a large number of processors this
-  can become very expensive. Because libvips gives each thread a private copy of the entire 
+  coordinate their work. On systems with a large number of threads, this
+  can become expensive. Because libvips gives each thread a private copy of the entire 
   image processing pipeline, it only needs one mutex on file read and
   one on file write. The whole of the rest of the system does not need
   any locking or synchronisation.
