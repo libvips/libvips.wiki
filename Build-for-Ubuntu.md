@@ -11,7 +11,7 @@ If you also need the `vips` and `vipsthumbnail` command line tools:
 If you need the Python 3.x typelib bindings and overrides (based on gobject-introspection):
 
     # Python 3 gi library and vips typelib
-    sudo apt-get install python3-gi gir1.2-vips-8.0
+    sudo apt install python3-gi gir1.2-vips-8.0
     # download and install typelib "overrides"
     sudo su
     wget https://raw.githubusercontent.com/jcupitt/libvips/8.4/python/packages/gi/overrides/Vips.py \
@@ -21,7 +21,7 @@ If you need the Python 3.x typelib bindings and overrides (based on gobject-intr
 Or for Python 2.7:
 
     # Python 2 gi library and vips typelib
-    sudo apt-get install python-gi gir1.2-vips-8.0
+    sudo apt install python-gi gir1.2-vips-8.0
     # download and install typelib "overrides"
     sudo su
     wget https://raw.githubusercontent.com/jcupitt/libvips/8.4/python/packages/gi/overrides/Vips.py \
