@@ -40,6 +40,15 @@ sudo apt-get install git build-essential automake libtool swig libxml2-dev libff
                      libgsf-1-dev libglib2.0-dev liborc-0.4-dev gtk-doc-tools libopenslide-dev \
                      libmatio-dev libgif-dev libwebp-dev libjpeg-turbo8-dev libexpat1-dev
 ```
+To use the new (much faster) meson builder (make sure you install meson)
+```
+meson setup build-dir --prefix=/usr/local --buildtype=release
+cd build-dir
+meson compile
+meson test
+sudo meson install
+```
+See the Vips README for more details (eg install in your home area and you don't need sudo for install)
 
 For the Python bindings, also install these:
 
