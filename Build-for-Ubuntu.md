@@ -80,4 +80,4 @@ To build nip2 from a fresh install of Ubuntu you typically need:
 
 Note that if you build libVips from source - the nip2 debian package may not work well with it (so build nip from src or use both as packages)
 
-*tested on Ubuntu 16.04, 18.04, 20.04, 21.04 and Pi OS Buster
+*tested on Ubuntu 16.04, 18.04, 20.04, 21.04 22.04beta and Pi OS Buster
