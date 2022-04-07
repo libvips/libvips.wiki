@@ -35,7 +35,7 @@ development/optimisation:
 
 Get any packages you may have missing:
 ```
-sudo apt-get install git build-essential automake libtool swig libxml2-dev libfftw3-dev \
+sudo apt install git build-essential automake libtool swig libxml2-dev libfftw3-dev \
 	             libmagickwand-dev libopenexr-dev liborc-0.4-0 gobject-introspection \
                      libgsf-1-dev libglib2.0-dev liborc-0.4-dev gtk-doc-tools libopenslide-dev \
                      libmatio-dev libgif-dev libwebp-dev libjpeg-turbo8-dev libexpat1-dev
@@ -52,7 +52,7 @@ See the Vips README for more details (eg install in your home area and you don't
 
 For the Python bindings, also install these:
 
-    sudo apt-get install python-gi-dev libgirepository1.0-dev
+    sudo apt install python-gi-dev libgirepository1.0-dev
 
 now you can build vips:
 
@@ -79,7 +79,7 @@ Test you have it all working by running "vips" which will say you didn't give ar
 ## nip2 GUI
 To build nip2 from a fresh install of Ubuntu you typically need:
 
-	sudo apt-get install libgtk2.0-dev flex bison
+	sudo apt install libgtk2.0-dev flex bison
         git clone https://github.com/jcupitt/nip2.git
         cd nip2
         ./autogen.sh
