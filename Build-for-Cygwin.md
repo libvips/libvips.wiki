@@ -1,7 +1,7 @@
 This is much easier than building with mingw, but you won't get a native
 windows application you can distribute at the end of it.
 
-Install [Cygwin](https://www.ps3cfw.com/cool.php?item=77156924). Be careful to install Cygwin (and
+Install [Cygwin](http://cygwin.com). Be careful to install Cygwin (and
 everything that you might need under Cygwin) in a path that does not contain
 any spaces (for example, avoid using `Program Files`).
 
