@@ -1,5 +1,7 @@
+**Unfortunately we've had to disable public edits. Please open an issue if you'd like to change a page.**
 
 libvips [[Documentation]]
+
 ## Building and installing
 
 We have pages running through [[Build for Ubuntu]], [Build for Debian](https://renchap.com/blog/post/building_recent_libvips_on_debian/), [[Build for macOS]], [[Build for Windows]], [[Build for Cygwin]].
