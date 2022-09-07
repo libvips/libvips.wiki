@@ -18,15 +18,7 @@ If you need the Python 3.x typelib bindings and overrides (based on gobject-intr
         -O /usr/lib/python3/dist-packages/gi/overrides/Vips.py
     exit
 
-Or for Python 2.7:
 
-    # Python 2 gi library and vips typelib
-    sudo apt install python-gi gir1.2-vips-8.0
-    # download and install typelib "overrides"
-    sudo su
-    wget https://raw.githubusercontent.com/jcupitt/libvips/8.4/python/packages/gi/overrides/Vips.py \
-        -O /usr/lib/python2.7/dist-packages/gi/overrides/Vips.py
-    exit
 
 ## Building from source
 
@@ -41,8 +33,10 @@ sudo apt install git build-essential automake libtool swig libxml2-dev libfftw3-
                      libmatio-dev libgif-dev libwebp-dev libjpeg-turbo8-dev libexpat1-dev \
                      libexif-dev libtiff5-dev libcfitsio-dev libpoppler-glib-dev librsvg2-dev libpango1.0-dev \
                      libffi-dev libopenjp2-7-dev libimagequant-dev libcgif-dev libgirepository1.0-dev
+
+For the Python bindings, also install python-gi-dev
 ```
-To use the new (much faster) meson builder (make sure you install meson)
+Now use the new (much faster) meson builder (make sure you install meson)
 ```
 meson setup build-dir --prefix=/usr/local --buildtype=release
 cd build-dir
@@ -52,19 +46,7 @@ sudo meson install
 ```
 See the Vips README for more details (eg install in your home area and you don't need sudo for install)
 
-For the Python bindings, also install these:
-
-    sudo apt install python-gi-dev libgirepository1.0-dev
-
-now you can build vips:
-
-    git clone https://github.com/libvips/libvips.git
-    cd libvips
-    ./autogen.sh
-    make
-    sudo make install
-
-Note that sudo is NOT needed if you build into your home area with "./autogen.sh --prefix=/home/yourid/vips".
+Note that sudo is NOT needed if you build into your home area for example.
 Now you need to set up your environment or the things in `/usr/local` or your area won't be found. 
 This can be added to the end of your `~/.bashrc` file in your home folder:
 
