@@ -40,7 +40,7 @@ sudo apt install git build-essential automake libtool swig libxml2-dev libfftw3-
                      libgsf-1-dev libglib2.0-dev liborc-0.4-dev gtk-doc-tools libopenslide-dev \
                      libmatio-dev libgif-dev libwebp-dev libjpeg-turbo8-dev libexpat1-dev \
                      libexif-dev libtiff5-dev libcfitsio-dev libpoppler-glib-dev librsvg2-dev libpango1.0-dev \
-                     libffi-dev libopenjp2-7-dev libimagequant-dev libcgif-dev
+                     libffi-dev libopenjp2-7-dev libimagequant-dev libcgif-dev libgirepository1.0-dev
 ```
 To use the new (much faster) meson builder (make sure you install meson)
 ```
