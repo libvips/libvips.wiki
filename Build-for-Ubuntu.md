@@ -30,17 +30,27 @@ sudo apt-get update
 sudo apt-get install libcgif-dev
 ```
 
-Install the dependencies:
+Install the build tools:
 
 ```
 sudo apt install \
     build-essential \
+    ninja-build \
+    python3-pip \
+    bc \
+    wget
+pip3 install meson
+```
+
+Install the dependencies:
+
+```
+sudo apt install \
     libfftw3-dev \
-    libmagickwand-dev \
     libopenexr-dev \
     libgsf-1-dev \
     libglib2.0-dev \
-    liborc-0.4-dev \
+    liborc-dev \
     libopenslide-dev \
     libmatio-dev \
     libwebp-dev \
@@ -53,15 +63,7 @@ sudo apt install \
     librsvg2-dev \
     libpango1.0-dev \
     libopenjp2-7-dev \
-    libimagequant-dev \
-    libgirepository1.0-dev \
-```
-
-Install a modern version of meson:
-
-```
-sudo apt-get install python3-pip
-sudo pip3 install meson
+    libimagequant-dev
 ```
 
 Compile VIPS:
@@ -70,8 +72,8 @@ Compile VIPS:
 wget https://github.com/libvips/libvips/releases/download/v8.13.3/vips-8.13.3.tar.gz
 tar xf vips-8.13.3.tar.gz
 cd vips-8.13.3
-meson setup build-dir --prefix=/usr/local --libdir=lib --buildtype=release
-cd build-dir
+meson build --libdir=lib --buildtype=release -Dintrospection=false
+cd build
 meson compile
 meson test
 sudo meson install
