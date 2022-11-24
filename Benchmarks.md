@@ -38,6 +38,7 @@ Processor | Clock (GHz) | Cores | Real Time (s) | Speedup
 --------- | ----------- | ----- | ---------------- | -------
 Ryzen Threadripper 3970x| 3.7 | 32 (64ht)| 0.20 | 10 x |
 Ryzen Threadripper 3955x| 4.3 | 16 (32ht)| 0.22 | 10 x |
+Ryzen 7900x | ~5 | 12 (24ht) | 0.25 | | 
 i7-10700K| 4.8-5| 8 (16ht)| 0.40| 5.7 x|
 E5-2630V3 dual| 2.4 | 2x8 (32ht)| 0.44 |  8.4 x|
 Ryzen 7 3700X| 3.6 | 8 (16ht)| 0.44 | 5.6 |
