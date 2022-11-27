@@ -36,9 +36,9 @@ And see results for your system. Feel free to email them to km@ecs.soton.ac.uk f
 
 Processor | Clock (GHz) | Cores | Real Time (s) | Speedup
 --------- | ----------- | ----- | ---------------- | -------
+Ryzen 7900x | 5.4 | 12 (24ht) | 0.18 | 7.8 x | 
 Ryzen Threadripper 3970x| 3.7 | 32 (64ht)| 0.20 | 10 x |
 Ryzen Threadripper 3955x| 4.3 | 16 (32ht)| 0.22 | 10 x |
-Ryzen 7900x | ~5 | 12 (24ht) | 0.25 | | 
 i7-10700K| 4.8-5| 8 (16ht)| 0.40| 5.7 x|
 E5-2630V3 dual| 2.4 | 2x8 (32ht)| 0.44 |  8.4 x|
 Ryzen 7 3700X| 3.6 | 8 (16ht)| 0.44 | 5.6 |
@@ -86,6 +86,8 @@ rather than just one. When we say CPUs - these days that really means "cores".
 The results we've collected. Please paste more here.
 
 For each one we've noted `uname -a`, `gcc --version` and `vips --version`.
+
+### AMD Ryzen 9 7900x 12 cores boosted to 5.4GHz, ran Ubuntu 22.04 with November distrib of libvips
 
 ### AMD Ryzen Threadripper PRO 3955WX 16-Cores, 4.2 GHz
 
