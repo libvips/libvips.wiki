@@ -36,6 +36,7 @@ And see results for your system. Feel free to email them to km@ecs.soton.ac.uk f
 
 Processor | Clock (GHz) | Cores | Real Time (s) | Speedup
 --------- | ----------- | ----- | ---------------- | -------
+Ryzen 7950x | 5.4 | 16 (32ht) | 0.15 | 9.5 x | 
 Ryzen 7900x | 5.4 | 12 (24ht) | 0.18 | 7.8 x | 
 Ryzen Threadripper 3970x| 3.7 | 32 (64ht)| 0.20 | 10 x |
 Ryzen Threadripper 3955x| 4.3 | 16 (32ht)| 0.22 | 10 x |
