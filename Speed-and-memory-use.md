@@ -22,26 +22,26 @@ libvips 8.14 Python | 0.47 | 133 | 1.24
 libvips 8.14 Ruby | 0.49 | 107 | 1.29
 libvips 8.14, JPEG images | 0.98 | 177 | 2.57
 libvips 8.14 CLI | 1.08 | 83 | 2.84
-Pillow-SIMD 7.0.3 *see 1* | 1.1 | 985 | 2.89
+Pillow-SIMD 9.0.0 *see 1* | 1.1 | 985 | 2.89
 GraphicsMagick 1.4 | 1.42 | 1982 | 3.73
 libvips 8.14, one thread | 1.49 | 52 | 3.92
 nip2 | 1.59 | 158 | 4.18
-libgd 2.3.0-2, JPEG images *see 2* | 4.9 | 1040 | 5.00
+libgd 2.3.3-6, JPEG images *see 2* | 4.9 | 1040 | 5.00
 NetPBM 1.13 | 1.70 | 289 | 5.15
-GEGL 0.4.26-1, JPEG images *see 4* | 6.13 | 751 | 6.26
-ImageJ  1.52 | 2.59 | 542 | 6.82
-OpenCV 4.2 | 2.85 | 791 | 7.5
-rmagick 6.9.10-23 | 2.87 | 2785 | 7.55
-OpenImageIO 2.1.19 *see 10* | 2.91 | 2223 | 7.65
-convert 6.9.10-23 | 2.99 | 2002 | 7.86
-imwand.py 6.9.10-23 | 3.08 | 2015 | 8.11
-ExactImage 1.0.2-7 *see 3* | 3.21 | 475 | 8.44
-Imlib2 1.6.1-2 *see 9*  | 3.39 | 1018 | 8.92
+GEGL 0.4.38-1, JPEG images *see 4* | 6.13 | 751 | 6.26
+ImageJ  1.53 | 2.59 | 542 | 6.82
+OpenCV 4.6 | 2.85 | 791 | 7.5
+rmagick 6.9.11-60 | 2.87 | 2785 | 7.55
+OpenImageIO 2.3.18 *see 10* | 2.91 | 2223 | 7.65
+convert 6.9.11-60 | 2.99 | 2002 | 7.86
+imwand.py 6.9.11-60 | 3.08 | 2015 | 8.11
+ExactImage 1.0.2-9 *see 3* | 3.21 | 475 | 8.44
+Imlib2 1.7.4-2 *see 9*  | 3.39 | 1018 | 8.92
 FreeImage 3.18.0 *see 7*  | 4.21 | 752 | 11.08
-imagick 6.9.10-23 | 6.61 | 2018 | 17.39
+imagick 6.9.11-60 | 6.61 | 2018 | 17.39
 Pike 8.0.702 | 5.90 | 1376 | 17.88
-GMIC 2.4.5-1 | 9.87 | 2995 | 25.97
-Octave 5.2.0-3 *see 5* | 27.08 | 6505 | 71.26
+GMIC 2.9.4-4 | 9.87 | 2995 | 25.97
+Octave 7.2.0-1 *see 5* | 27.08 | 6505 | 71.26
 
 ### Graphically 
 
