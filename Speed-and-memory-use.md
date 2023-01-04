@@ -10,38 +10,38 @@ explain why libvips does well on this test.
 
 ## Results
 
-### AMD Ryzen Threadripper PRO 3955WX 16-Cores, Ubuntu 20.10
+### AMD Ryzen Threadripper PRO 3955WX 16-Cores, Ubuntu 22.10
 
 Software | Run time<br/>(secs real) | Memory<br/>(peak RSS MB) | Times slower
 -------- | -------------------- | -------------------- | ------------
-tiffcp | 0.32 | 581 | 0.97
-libvips 8.11 C/C++ | 0.33 | 76 | 1.00
-libvips 8.11 Lua | 0.35 | 76 | 1.06
-libvips 8.11 PHP | 0.35 | 90 | 1.06
-libvips 8.11 Python | 0.37 | 85 | 1.12
-libvips 8.11 Ruby | 0.40 | 98 | 1.21
-libvips 8.11, JPEG images | 0.84 | 240 | 2.55
-Pillow-SIMD 7.0.3 *see 1* | 1.02 | 985 | 3.09
-GraphicsMagick 1.4 | 1.26 | 2007 | 3.82
-nip2 | 1.44 | 137 | 4.36
-libvips 8.11, one thread | 1.48 | 53 | 4.48
-GEGL 0.4.26-1, JPEG images *see 4* | 3.96 | 751 | 4.71
-libvips 8.11 CLI | 1.65 | 83 | 5.00
+libvips 8.14 Lua | 0.37 | 76 | 0.97
+libvips 8.14 C/C++ | 0.38 | 84 | 1.00
+libvips 8.14 PHP | 0.41 | 103 | 1.07
+tiffcp | 0.45 | 581 | 1.18
+libvips 8.14 Python | 0.47 | 133 | 1.24
+libvips 8.14 Ruby | 0.49 | 107 | 1.29
+libvips 8.14, JPEG images | 0.98 | 177 | 2.57
+libvips 8.14 CLI | 1.08 | 83 | 2.84
+Pillow-SIMD 7.0.3 *see 1* | 1.1 | 985 | 2.89
+GraphicsMagick 1.4 | 1.42 | 1982 | 3.73
+libvips 8.14, one thread | 1.49 | 52 | 3.92
+nip2 | 1.59 | 158 | 4.18
+libgd 2.3.0-2, JPEG images *see 2* | 4.9 | 1040 | 5.00
 NetPBM 1.13 | 1.70 | 289 | 5.15
-libgd 2.3.0-2, JPEG images *see 2* | 4.84 | 850 | 5.76
-rmagick 6.9.10-23 | 2.20 | 2947 | 6.67
-convert 6.9.10-23 | 2.24 | 2004 | 6.79
-imwand.py 6.9.10-23 | 2.40 | 2017 | 7.27
-OpenCV 4.2 | 2.71 | 794 | 8.21
-OpenImageIO 2.1.19 *see 10* | 2.79 | 2232 | 8.45
-ImageJ  1.52 | 2.94 | 589 | 8.91
-ExactImage 1.0.2-7 *see 3* | 3.60 | 486 | 10.91
-Imlib2 1.6.1-2 *see 9*  | 3.90 | 1035 | 11.82
-FreeImage 3.18.0 *see 7*  | 4.02 | 753 | 12.18
-imagick 6.9.10-23 | 5.86 | 2031 | 17.76
+GEGL 0.4.26-1, JPEG images *see 4* | 6.13 | 751 | 6.26
+ImageJ  1.52 | 2.59 | 542 | 6.82
+OpenCV 4.2 | 2.85 | 791 | 7.5
+rmagick 6.9.10-23 | 2.87 | 2785 | 7.55
+OpenImageIO 2.1.19 *see 10* | 2.91 | 2223 | 7.65
+convert 6.9.10-23 | 2.99 | 2002 | 7.86
+imwand.py 6.9.10-23 | 3.08 | 2015 | 8.11
+ExactImage 1.0.2-7 *see 3* | 3.21 | 475 | 8.44
+Imlib2 1.6.1-2 *see 9*  | 3.39 | 1018 | 8.92
+FreeImage 3.18.0 *see 7*  | 4.21 | 752 | 11.08
+imagick 6.9.10-23 | 6.61 | 2018 | 17.39
 Pike 8.0.702 | 5.90 | 1376 | 17.88
-GMIC 2.4.5-1 | 9.07 | 3003 | 27.48
-Octave 5.2.0-3 *see 5* | 43.36 | 27759 | 131.39
+GMIC 2.4.5-1 | 9.87 | 2995 | 25.97
+Octave 5.2.0-3 *see 5* | 27.08 | 6505 | 71.26
 
 ### Graphically 
 
