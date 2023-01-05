@@ -26,9 +26,9 @@ Pillow-SIMD 9.0.0 *see 1* | 1.1 | 985 | 2.89
 GraphicsMagick 1.4 | 1.42 | 1982 | 3.73
 libvips 8.14, one thread | 1.49 | 52 | 3.92
 nip2 | 1.59 | 158 | 4.18
+GEGL 0.4.38-1, JPEG images *see 4* | 6.13 | 751 | 5.0
 libgd 2.3.3-6, JPEG images *see 2* | 4.9 | 1040 | 5.00
 NetPBM 1.13 | 1.70 | 289 | 5.15
-GEGL 0.4.38-1, JPEG images *see 4* | 6.13 | 751 | 6.26
 ImageJ  1.53 | 2.59 | 542 | 6.82
 OpenCV 4.6 | 2.85 | 791 | 7.5
 rmagick 6.9.11-60 | 2.87 | 2785 | 7.55
@@ -76,7 +76,7 @@ no attempt to clear the disc cache, so disc speed should not be a factor. The
 peak memory column was found by sampling RES with `ps` using [this
 script](https://github.com/libvips/vips-bench/blob/master/benchmark.sh).
 I used the systems as packaged for Ubuntu unless otherwise indicated. I
-last ran these tests on 31 May 2021 and used the current stable
+last ran these tests on 34 Jan 2023 and used the current stable
 version of every package except where otherwise noted. [Tracker was
 disabled](https://wiki.ubuntu.com/Tracker).
 
