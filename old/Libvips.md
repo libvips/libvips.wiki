@@ -6,13 +6,13 @@ permalink: /Libvips/
 Main features
 -------------
 
-libvips is a fully demand-driven, threaded image processing library with no image size limits and with good support for colour. It is mature and documented. We have a [How it works](/How_it_works "wikilink") page with a technical explanation of how the VIPS evaluation system works, but in bullet-point form:
+libvips is a fully demand-driven, threaded image processing library with no image size limits and with good support for colour. It is mature and documented. We have a [How it works](https://www.libvips.org/API/current/How-it-works.html) page with a technical explanation of how the VIPS evaluation system works, but in bullet-point form:
 
 Designed to process large images : You can comfortably work with images much larger than the RAM available on your machine. There is no upper size limit on images: you can easily manipulate 10GB images on a 32-bit machine (although note that some file formats (such as TIFF) do have size limits).
 
 <!-- -->
 
-Fast and memory-efficient : We have a page of [Speed and Memory Use](/Speed_and_Memory_Use "wikilink") tests where, at least for that benchmark on that hardware, libvips is the fastest image processing library tested and uses the smallest amount of memory.
+Fast and memory-efficient : We have a page of [Speed and Memory Use](Speed-and-memory-use "wikilink") tests where, at least for that benchmark on that hardware, libvips is the fastest image processing library tested and uses the smallest amount of memory.
 
 <!-- -->
 
@@ -44,7 +44,7 @@ Completely demand-driven : Images are not pushed through the system in single la
 
 <!-- -->
 
-Threaded : If you have more than one CPU in your computer, work is automatically spread over them, increasing processing speed. We have some [Benchmarks](/Benchmarks "wikilink").
+Threaded : If you have more than one CPU in your computer, work is automatically spread over them, increasing processing speed. We have some [Benchmarks](Benchmarks "wikilink").
 
 <!-- -->
 
@@ -60,7 +60,7 @@ Supports ICC colour management with liblcms : The PNG, JPEG and TIFF read operat
 
 <!-- -->
 
-(reasonably) reliable : The library has been around in some form since 1991, so most of the bugs have been found and fixed. libvips includes a [fairly comprehensive test suite](https://github.com/jcupitt/libvips/tree/master/test) which should pass with no memory leaks.
+(reasonably) reliable : The library has been around in some form since 1991, so most of the bugs have been found and fixed. libvips includes a [fairly comprehensive test suite](https://github.com/libvips/libvips/tree/master/test) which should pass with no memory leaks.
 
 <!-- -->
 
@@ -218,9 +218,9 @@ prints
        background   - Colour for new pixels, input VipsArrayDouble
     operation flags: sequential-unbuffered
 
-[nip2](/nip2 "wikilink") also has a command-line interface. It is more complicated to use, but can be faster, as it is able to exploit libvips's chaining.
+[nip2](nip2) also has a command-line interface. It is more complicated to use, but can be faster, as it is able to exploit libvips's chaining.
 
 Further reading
 ---------------
 
-The [Documentation](/Documentation "wikilink") page has all the manuals on-line. See the [Documentation\#Publications](/Documentation#Publications "wikilink") section for a list of publications about VIPS.
+The [Documentation](Documentation) page has all the manuals on-line. See the [Documentation\#Publications](Documentation#publications) section for a list of publications about VIPS.
