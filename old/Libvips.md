@@ -72,7 +72,7 @@ Full introspection : VIPS operations are GObject classes. You can use the usual 
 
 <!-- -->
 
-Around 200 image-processing operations : There are packages for filtering (various spatial and fourier), pixel arithmetic, histogram operations, morphological operations, compositing, 0-, 1- and 2-order resampling, mosaicing, and statistics. There's limited amounts of other stuff. The [VIPS API docs](http://www.vips.ecs.soton.ac.uk/supported/current/doc/html/libvips/index.html) summarise the available operations.
+Around 200 image-processing operations : There are packages for filtering (various spatial and fourier), pixel arithmetic, histogram operations, morphological operations, compositing, 0-, 1- and 2-order resampling, mosaicing, and statistics. There's limited amounts of other stuff. The [VIPS API docs](https://www.libvips.org/API/current/) summarise the available operations.
 
 Simple examples
 ---------------
