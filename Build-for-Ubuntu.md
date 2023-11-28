@@ -72,7 +72,7 @@ Compile VIPS:
 wget https://github.com/libvips/libvips/releases/download/v8.13.3/vips-8.13.3.tar.gz
 tar xf vips-8.13.3.tar.gz
 cd vips-8.13.3
-meson build --libdir=lib --buildtype=release -Dintrospection=false
+meson build --libdir=lib --buildtype=release -Dintrospection=disabled
 cd build
 meson compile
 meson test
