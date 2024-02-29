@@ -63,6 +63,7 @@ sudo apt install \
     librsvg2-dev \
     libpango1.0-dev \
     libopenjp2-7-dev \
+    liblcms2-dev \
     libimagequant-dev
 
 if you want to try SIMD code using highway download and install that from https://github.com/google/highway
@@ -73,7 +74,7 @@ Compile VIPS:
 wget https://github.com/libvips/libvips/releases/download/v8.13.3/vips-8.13.3.tar.gz
 tar xf vips-8.13.3.tar.gz
 cd vips-8.13.3
-meson build --libdir=lib --buildtype=release -Dintrospection=disabled
+meson setup build --libdir=lib --buildtype=release -Dintrospection=disabled
 cd build
 meson compile
 meson test
