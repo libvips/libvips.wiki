@@ -85,7 +85,7 @@ sudo meson install
 
 To build nip2 from a fresh install of Ubuntu you typically need:
 
-	sudo apt install libgtk2.0-dev flex bison
+	sudo apt install libgtk2.0-dev flex bison librsvg2-dev
         git clone https://github.com/libvips/nip2.git
         cd nip2
         ./autogen.sh
