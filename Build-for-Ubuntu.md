@@ -93,6 +93,9 @@ To build nip2 from a fresh install of Ubuntu you typically need:
         make
         sudo make install
 
+## nip4 - if you really need to build from source old-style - you need these packages:
+    sudo apt install libgtk-4-dev libgsl-dev flex bison
+
 Note that if you build libvips from source - the nip2 debian package may not work well with it (so build nip from src or use both as packages)
 
 *tested on Ubuntu 16.04, 18.04, 20.04, 21.04 22.04 24.04 and Pi OS Buster
