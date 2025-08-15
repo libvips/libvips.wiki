@@ -10,38 +10,44 @@ explain why libvips does well on this test.
 
 ## Results
 
-### AMD Ryzen Threadripper PRO 3955WX 16-Cores, Ubuntu 22.10
+### AMD Ryzen Threadripper PRO 3955WX 16-Cores, Ubuntu 25.04
 
-Software | Run time<br/>(secs real) | Memory<br/>(peak RSS MB) | Times slower
--------- | -------------------- | -------------------- | ------------
-libvips 8.14 Lua | 0.37 | 76 | 0.97
-libvips 8.14 C/C++ | 0.38 | 84 | 1.00
-libvips 8.14 PHP | 0.41 | 103 | 1.07
-tiffcp | 0.45 | 581 | 1.18
-libvips 8.14 Python | 0.47 | 133 | 1.24
-libvips 8.14 Ruby | 0.49 | 107 | 1.29
-libvips 8.14, JPEG images | 0.98 | 177 | 2.57
-libvips 8.14 CLI | 1.08 | 83 | 2.84
-Pillow-SIMD 9.0.0 *see 1* | 1.1 | 985 | 2.89
-GraphicsMagick 1.4 | 1.42 | 1982 | 3.73
-libvips 8.14, one thread | 1.49 | 52 | 3.92
-nip2 | 1.59 | 158 | 4.18
-GEGL 0.4.38-1, JPEG images *see 4* | 6.13 | 751 | 5.0
-libgd 2.3.3-6, JPEG images *see 2* | 4.9 | 1040 | 5.00
-NetPBM 1.13 | 1.70 | 289 | 5.15
-ImageJ  1.53 | 2.59 | 542 | 6.82
-OpenCV 4.6 | 2.85 | 791 | 7.5
-rmagick 6.9.11-60 | 2.87 | 2785 | 7.55
-OpenImageIO 2.3.18 *see 10* | 2.91 | 2223 | 7.65
-convert 6.9.11-60 | 2.99 | 2002 | 7.86
-imwand.py 6.9.11-60 | 3.08 | 2015 | 8.11
-ExactImage 1.0.2-9 *see 3* | 3.21 | 475 | 8.44
-Imlib2 1.7.4-2 *see 9*  | 3.39 | 1018 | 8.92
-FreeImage 3.18.0 *see 7*  | 4.21 | 752 | 11.08
-imagick 6.9.11-60 | 6.61 | 2018 | 17.39
-Pike 8.0.702 | 5.90 | 1376 | 17.88
-GMIC 2.9.4-4 | 9.87 | 2995 | 25.97
-Octave 7.2.0-1 *see 5* | 27.08 | 6505 | 71.26
+program       | version   | time (s)  | peak mem  | times slower  | notes
+------------- | --------- | --------- | --------- | ------------- | -----
+ppm-vips-c    | 8.18      | 0.28      | 338.23    | 0.49
+tiffcp        | 4.4       | 0.54      | 582.71    | 0.95
+lua-vips.lua  | 8.18      | 0.53      | 95.36     | 0.93
+vips-cc       | 8.18      | 0.55      | 94.77     | 0.96
+vips-c        | 8.18      | 0.57      | 94.28     | 1.00
+ruby-vips     | 8.18      | 0.63      | 112.75    | 1.11
+vips.php      | 8.18      | 0.71      | 148.33    | 1.25
+vips.py       | 8.18      | 0.69      | 109.08    | 1.21
+1thr-vips-c   | 8.18      | 0.77      | 52.53     | 1.35
+jpg-vips-c    | 8.18      | 0.82      | 285.95    | 1.44
+vips-gegl.py  | 8.18      | 1.06      | 520.38    | 1.86
+pillow-simd   | 9.5.0     | 1.51      | 1040.11   | 1.96          | see 1
+vips-cli      | 8.18      | 1.25      | 330.76    | 2.19
+ppm-gm        | 1.4       | 1.58      | 1962.72   | 2.77
+nip2          | 8.9.2     | 1.84      | 177.02    | 3.23
+gm            | 1.4       | 2.05      | 1975.81   | 3.60
+jpg-gm        | 1.4       | 2.49      | 1992.41   | 4.37
+imagej        | 1.54g     | 2.7       | 555.23    | 4.74
+jpg-gegl      | 0.4.58    | 5.29      | 680.10    | 4.99          | see 4
+opencv        | 4.10      | 3.15      | 797.67    | 5.53
+imlib2        | 1.12.3    | 3.43      | 1041.07   | 6.02          | see 9
+oiio          | 2.5.18    | 3.46      | 2236.57   | 6.07          | see 10
+econvert      | 1.2.1     | 3.49      | 453.13    | 6.12          | see 3
+jpg-gd        | 2.3.3     | 5.47      | 761.68    | 6.67          | see 2
+imwand.py     | 7.1.1     | 4.33      | 1513.99   | 7.60
+rmagick       | 7.1.1     | 4.37      | 1523.37   | 7.67
+jpg-convert   | 7.1.1     | 4.38      | 1499.17   | 7.68
+convert       | 7.1.1     | 4.44      | 1499.29   | 7.79
+magick        | 7.1.1     | 4.41      | 1500.52   | 7.74
+freeimage     | 3.18      | 4.65      | 752.81    | 8.16          | see 7
+pnm           | 11.09.02  | 6.06      | 684.64    | 10.63
+imagick       | 7.1.1     | 10.53     | 1527.00   | 18.47
+gmic          | 2.9.4     | 11.63     | 2996.87   | 20.40
+octave        | 9.4.0     | 35.1      | 6515.14   | 61.58         | see 5
 
 ### Graphically 
 
