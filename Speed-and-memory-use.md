@@ -82,7 +82,7 @@ no attempt to clear the disc cache, so disc speed should not be a factor. The
 peak memory column was found by sampling RES with `ps` using [this
 script](https://github.com/libvips/vips-bench/blob/master/benchmark.sh).
 I used the systems as packaged for Ubuntu unless otherwise indicated. I
-last ran these tests on 4 Jan 2023 and used the current stable
+last ran these tests on 12 Aug 2025 and used the current stable
 version of every package except where otherwise noted. [Tracker was
 disabled](https://wiki.ubuntu.com/Tracker).
 
