@@ -1,6 +1,6 @@
 ---
-title: Hardware Software for Digital Imaging
-permalink: /Hardware/Software_for_Digital_Imaging/
+title: Hardware and Software for Digital Imaging
+permalink: /Hardware_and_Software_for_Digital_Imaging/
 ---
 
 Origin
