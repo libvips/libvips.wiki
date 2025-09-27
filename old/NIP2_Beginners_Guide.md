@@ -87,7 +87,7 @@ Sections
 
 ### [Batch Processing with Nip2](Batch_Processing_with_Nip2 "wikilink")
 
-### [Work in Progress: How to Find Gold with FLOSS](Work_in_Progress:_How_to_Find_Gold_with_FLOSS "wikilink")
+### [Work in Progress: How to Find Gold with FLOSS](Work_in_Progress%3A_How_to_Find_Gold_with_FLOSS "wikilink")
 
 ### [Random Generation of Mildly Irregular Shapes for Cognitive Experiments](Random_Generation_of_Mildly_Irregular_Shapes_for_Cognitive_Experiments "wikilink")
 
