@@ -69,7 +69,7 @@ When entering commands directly into a command line window it is important to en
 Sections
 --------
 
-### [Hardware/Software for Digital Imaging](/Hardware/Software_for_Digital_Imaging "wikilink")
+### [Hardware and Software for Digital Imaging](Hardware_and_Software_for_Digital_Imaging "wikilink")
 
 ### [Basic Digital Imaging](/Basic_Digital_Imaging "wikilink")
 
