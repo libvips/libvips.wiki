@@ -69,27 +69,27 @@ When entering commands directly into a command line window it is important to en
 Sections
 --------
 
-### [Hardware and Software for Digital Imaging](Hardware/Software_for_Digital_Imaging "wikilink")
+### [Hardware and Software for Digital Imaging](Hardware%2fSoftware_for_Digital_Imaging "wikilink")
 
-### [Basic Digital Imaging](/Basic_Digital_Imaging "wikilink")
+### [Basic Digital Imaging](Basic_Digital_Imaging "wikilink")
 
-### [Downloading, Installation and Startup of Nip2](/Downloading,_Installation_and_Startup_of_Nip2 "wikilink")
+### [Downloading, Installation and Startup of Nip2](Downloading,_Installation_and_Startup_of_Nip2 "wikilink")
 
-### [Beginning to work with Nip2](/Beginning_to_work_with_Nip2 "wikilink")
+### [Beginning to work with Nip2](Beginning_to_work_with_Nip2 "wikilink")
 
-### [Mosaicing Digital Images](/Mosaicing_Digital_Images "wikilink")
+### [Mosaicing Digital Images](Mosaicing_Digital_Images "wikilink")
 
-### [Processing Digitised X-ray Images](/Processing_Digitised_X-ray_Images "wikilink")
+### [Processing Digitised X-ray Images](Processing_Digitised_X-ray_Images "wikilink")
 
-### [Digital Image Registration and Comparison](/Digital_Image_Registration_and_Comparison "wikilink")
+### [Digital Image Registration and Comparison](Digital_Image_Registration_and_Comparison "wikilink")
 
-### [Digitally framing paintings](/Digitally_framing_paintings "wikilink")
+### [Digitally framing paintings](Digitally_framing_paintings "wikilink")
 
-### [Batch Processing with Nip2](/Batch_Processing_with_Nip2 "wikilink")
+### [Batch Processing with Nip2](Batch_Processing_with_Nip2 "wikilink")
 
-### [Work in Progress: How to Find Gold with FLOSS](/Work_in_Progress:_How_to_Find_Gold_with_FLOSS "wikilink")
+### [Work in Progress: How to Find Gold with FLOSS](Work_in_Progress:_How_to_Find_Gold_with_FLOSS "wikilink")
 
-### [Random Generation of Mildly Irregular Shapes for Cognitive Experiments](/Random_Generation_of_Mildly_Irregular_Shapes_for_Cognitive_Experiments "wikilink")
+### [Random Generation of Mildly Irregular Shapes for Cognitive Experiments](Random_Generation_of_Mildly_Irregular_Shapes_for_Cognitive_Experiments "wikilink")
 
 References
 ----------
