@@ -71,14 +71,15 @@ if you want to try SIMD code using highway download and install that from https:
 Compile VIPS:
 
 ```
-wget https://github.com/libvips/libvips/releases/download/v8.13.3/vips-8.13.3.tar.gz
-tar xf vips-8.13.3.tar.gz
-cd vips-8.13.3
-meson setup build --libdir=lib --buildtype=release -Dintrospection=false
+wget https://github.com/libvips/libvips/releases/download/v8.18.0/vips-8.18.0.tar.xz
+tar xf vips-8.18.0.tar.xz
+cd vips-8.18.0
+meson setup build --libdir=lib --buildtype=release -Dintrospection=disabled
 cd build
 meson compile
 meson test
 sudo meson install
+sudo ldconfig
 ```
 
 ## nip2 GUI
@@ -99,4 +100,4 @@ To build nip2 from a fresh install of Ubuntu you typically need:
 Note that if you build libvips from source - the nip2 debian package may not work well with it (so build nip from src or use both as packages)
 
 *tested on Ubuntu 16.04, 18.04, 20.04, 21.04 22.04 24.04 and Pi OS Buster
-on Ubuntu 24 you need to run "sudo ldconfig" after installing.
+on Ubuntu 24 you need to run "sudo ldconfig" after installing to reload the linker cache.
