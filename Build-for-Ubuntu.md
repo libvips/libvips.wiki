@@ -16,18 +16,12 @@ If you will be doing C, C++ or python development, install the headers with:
 
 You might need to build from source yourself to get a more recent version or for development of libvips itself. 
 
-First, remove the system libvips:
+First, remove the system libvips if you ever installed it with apt before:
 
 ```
 sudo apt-get remove libvips42
 ```
 
-Add the PPA for `libcgif-dev`, per https://github.com/lovell/cgif-packaging
-
-```
-sudo add-apt-repository ppa:lovell/cgif
-sudo apt-get update
-sudo apt-get install libcgif-dev
 ```
 
 Install the build tools:
@@ -60,6 +54,9 @@ sudo apt install \
     libexif-dev \
     libtiff5-dev \
     libpng-dev \
+    libarchive-dev \
+    libcgif-dev \
+    libjxl-dev \
     libcfitsio-dev \
     libpoppler-glib-dev \
     librsvg2-dev \
