@@ -66,13 +66,13 @@ sudo apt install \
     libimagequant-dev
 ```
 if you want to try SIMD code using highway download and install that from https://github.com/google/highway
-
+There are various other nice options listed in the README.
 Compile VIPS:
 
 ```
-wget https://github.com/libvips/libvips/releases/download/v8.18.0/vips-8.18.0.tar.xz
-tar xf vips-8.18.0.tar.xz
-cd vips-8.18.0
+git clone git@github.com:libvips/libvips.git
+
+cd libvips
 meson setup build --libdir=lib --buildtype=release -Dintrospection=disabled
 cd build
 meson compile
