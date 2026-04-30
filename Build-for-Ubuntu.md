@@ -22,8 +22,6 @@ First, remove the system libvips if you ever installed it with apt before:
 sudo apt-get remove libvips42
 ```
 
-```
-
 Install the build tools:
 
 ```
