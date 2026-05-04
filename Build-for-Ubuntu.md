@@ -68,7 +68,7 @@ There are various other nice options listed in the README.
 Compile VIPS:
 
 ```
-git clone git@github.com:libvips/libvips.git
+git clone https://github.com/libvips/libvips.git
 
 cd libvips
 meson setup build --libdir=lib --buildtype=release -Dintrospection=disabled
