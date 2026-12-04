@@ -61,7 +61,11 @@ sudo apt install \
     libpango1.0-dev \
     libopenjp2-7-dev \
     liblcms2-dev \
-    libimagequant-dev
+    libimagequant-dev \
+    libheif-dev \
+    libuhd-dev \
+    libraw-dev
+
 ```
 if you want to try SIMD code using highway download and install that from https://github.com/google/highway
 There are various other nice options listed in the README.
