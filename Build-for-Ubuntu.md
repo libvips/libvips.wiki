@@ -29,9 +29,9 @@ sudo apt install \
     build-essential \
     ninja-build \
     python3-pip \
+    meson \
     bc \
     wget
-pip3 install meson
 ```
 
 Install the dependencies:
