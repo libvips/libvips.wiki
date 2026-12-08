@@ -67,8 +67,8 @@ sudo apt install \
     libraw-dev
 
 ```
-libuhd seemed pretty heavy - maybe remove if you are not dealing with HDR. If you want to try SIMD code using highway package (https://github.com/google/highway)
-There are various other nice options listed in the README.
+
+There are various other nice options listed in the [[text](url)](https://github.com/libvips/libvips/blob/master/README.md).
 Fetch and Compile VIPS:
 
 ```
